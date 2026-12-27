@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ciqytvg0fvjw8"]
+
+[ext_resource type="Script" uid="uid://cgeyfugym2745" path="res://Framework/Objects/InvisibleSolid.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dqboajvu7ouhg" path="res://Assets/Sprites/spr_invisible_solid/sprite_frames.tres" id="2_frames"]
+
+[node name="InvisibleSolid" type="AnimatedSprite2D" unique_id=675225878]
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

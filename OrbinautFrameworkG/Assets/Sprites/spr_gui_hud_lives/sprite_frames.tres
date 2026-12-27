@@ -1,0 +1,41 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://dfcoce0wfef6g"]
+
+[ext_resource type="Texture2D" uid="uid://b7hudatlas01a" path="res://Assets/Sprites/spr_gui_hud_atlas.png" id="1_atlas"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lives_0"]
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 0, 48, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lives_1"]
+atlas = ExtResource("1_atlas")
+region = Rect2(48, 0, 48, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lives_2"]
+atlas = ExtResource("1_atlas")
+region = Rect2(96, 0, 48, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lives_3"]
+atlas = ExtResource("1_atlas")
+region = Rect2(144, 0, 48, 16)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lives_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lives_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lives_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lives_3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")

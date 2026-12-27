@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cgphsmck5o2ps"]
+
+[ext_resource type="Script" uid="uid://djbr3og0o27yo" path="res://Framework/Objects/Capsule/CapsuleLock.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cxiw8lb2af2bi" path="res://Assets/Sprites/spr_capsule_lock/sprite_frames.tres" id="2_frames"]
+
+[node name="CapsuleLock" type="AnimatedSprite2D" unique_id=1169514302]
+z_index = -39
+use_parent_material = true
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(0, 0.5)
+script = ExtResource("1_script")

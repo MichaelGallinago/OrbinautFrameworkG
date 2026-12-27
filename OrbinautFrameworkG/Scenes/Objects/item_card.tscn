@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://c1j3mfq0arue0"]
+
+[ext_resource type="Script" uid="uid://85om4j32c4ue" path="res://Framework/Objects/ItemBox/ItemCard.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dbliuag68eyrq" path="res://Assets/Sprites/spr_item_card/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://cb01tn8ysysry" path="res://Assets/Sounds/snd_ring_right.wav" id="3_ring_right"]
+[ext_resource type="AudioStream" uid="uid://bupywhm05rk52" path="res://Assets/Sounds/snd_ring_left.wav" id="4_ring_left"]
+[ext_resource type="AudioStream" uid="uid://q1j4ig2hpb58" path="res://Assets/Sounds/snd_shield.wav" id="5_shield"]
+[ext_resource type="AudioStream" uid="uid://bsevl4ixwp8eq" path="res://Assets/Sounds/snd_shield_bubble.wav" id="6_shield_bubble"]
+[ext_resource type="AudioStream" uid="uid://boq01dtf3ps8j" path="res://Assets/Sounds/snd_shield_fire.wav" id="7_shield_fire"]
+[ext_resource type="AudioStream" uid="uid://c8pqw68oouc1n" path="res://Assets/Sounds/snd_shield_lightning.wav" id="8_shield_lightning"]
+[ext_resource type="AudioStream" uid="uid://bkbpk4l102leb" path="res://Assets/Sounds/snd_bgm_extra_life.ogg" id="9_extra_life"]
+[ext_resource type="PackedScene" uid="uid://d3um1ynxu5j2e" path="res://Scenes/Objects/invincibility_star.tscn" id="10_inv"]
+[ext_resource type="PackedScene" uid="uid://dxyoybrfhl3sn" path="res://Scenes/Objects/shield.tscn" id="11_shield"]
+
+[node name="ItemCard" type="AnimatedSprite2D" unique_id=894207063]
+z_index = -39
+use_parent_material = true
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+_ringRightSound = ExtResource("3_ring_right")
+_ringLeftSound = ExtResource("4_ring_left")
+_shieldSound = ExtResource("5_shield")
+_shieldBubbleSound = ExtResource("6_shield_bubble")
+_shieldFireSound = ExtResource("7_shield_fire")
+_shieldLightningSound = ExtResource("8_shield_lightning")
+_extraLifeBgm = ExtResource("9_extra_life")
+_invincibilityStarPrefab = ExtResource("10_inv")
+_shieldPrefab = ExtResource("11_shield")

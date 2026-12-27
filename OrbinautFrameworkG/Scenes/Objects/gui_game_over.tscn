@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bqcw4gootp2bi"]
+
+[ext_resource type="Script" uid="uid://bpjpkk8sknx4m" path="res://Framework/Objects/Gui/GuiGameOver.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dgwqulcfa057d" path="res://Assets/Sprites/spr_gui_gameover_left/sprite_frames.tres" id="2_left"]
+[ext_resource type="SpriteFrames" uid="uid://dng0csk1om1ty" path="res://Assets/Sprites/spr_gui_gameover_right/sprite_frames.tres" id="3_right"]
+[ext_resource type="AudioStream" uid="uid://cuyyvholug8j2" path="res://Assets/Sounds/snd_bgm_game_over.ogg" id="4_bgm"]
+
+[node name="GuiGameOver" type="Node2D" unique_id=1322945612 node_paths=PackedStringArray("LeftIcon", "RightIcon")]
+z_index = -25
+z_as_relative = false
+script = ExtResource("1_script")
+_continueRoomScene = "uid://b5qqgieucdgts"
+_leftFrames = ExtResource("2_left")
+_rightFrames = ExtResource("3_right")
+_gameOverBgm = ExtResource("4_bgm")
+LeftIcon = NodePath("LeftIcon")
+RightIcon = NodePath("RightIcon")
+
+[node name="LeftIcon" type="Sprite2D" parent="." unique_id=1322945613]
+
+[node name="RightIcon" type="Sprite2D" parent="." unique_id=1322945614]

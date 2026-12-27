@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://v53goxf56gjq"]
+
+[ext_resource type="Script" uid="uid://em1vpfegbp2s" path="res://Framework/Objects/WallNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://pji8iovbvso0" path="res://Assets/Sprites/spr_wall/sprite_frames.tres" id="2_frames"]
+
+[node name="Wall" type="AnimatedSprite2D" unique_id=1053541662]
+z_index = -60
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+BoundsMode = 3
+BoundsLocal = Rect2(-8, -40, 16, 80)

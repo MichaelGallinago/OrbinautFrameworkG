@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dtqxyqk1gxk6x"]
+
+[ext_resource type="Script" uid="uid://dxrvdr4vj7hbb" path="res://Framework/Rooms/Stages/ContinueRoom.cs" id="1_cr"]
+[ext_resource type="Texture2D" uid="uid://tot7oau85ulj" path="res://Assets/Sprites/spr_continue_stars/frame_0.png" id="2_stars"]
+[ext_resource type="AudioStream" uid="uid://b51nayilvqmm2" path="res://Assets/Sounds/snd_bgm_continue.wav" id="3_bgm"]
+[ext_resource type="FontFile" uid="uid://dn2dfj64v45q7" path="res://Assets/Fonts/spr_font_large/spr_font_large.fnt" id="4_large"]
+[ext_resource type="FontFile" uid="uid://eokplesrcyx" path="res://Assets/Fonts/spr_font_digits/spr_font_digits.fnt" id="5_digits"]
+[ext_resource type="PackedScene" uid="uid://ctg8ogh71rg2t" path="res://Scenes/Objects/continue_sonic.tscn" id="6_sonic"]
+[ext_resource type="PackedScene" uid="uid://bdkghurnyl4cc" path="res://Scenes/Objects/continue_tails.tscn" id="7_tails"]
+[ext_resource type="PackedScene" uid="uid://360h45lr35ey" path="res://Scenes/Objects/continue_knuckles.tscn" id="8_knux"]
+[ext_resource type="PackedScene" uid="uid://bjkdnmk57yt0q" path="res://Scenes/Objects/continue_amy.tscn" id="9_amy"]
+[ext_resource type="PackedScene" uid="uid://cphdp1rt7emip" path="res://Scenes/Objects/continue_tails_buddy.tscn" id="10_buddy"]
+[ext_resource type="PackedScene" uid="uid://bn5ggowi0mu2x" path="res://Scenes/Objects/continue_icon.tscn" id="11_icon"]
+
+[node name="ContinueRoom" type="Node2D" unique_id=994858863]
+script = ExtResource("1_cr")
+_bgmContinue = ExtResource("3_bgm")
+_largeFont = ExtResource("4_large")
+_digitsFont = ExtResource("5_digits")
+_sonicPrefab = ExtResource("6_sonic")
+_tailsPrefab = ExtResource("7_tails")
+_knucklesPrefab = ExtResource("8_knux")
+_amyPrefab = ExtResource("9_amy")
+_tailsBuddyPrefab = ExtResource("10_buddy")
+_continueIconPrefab = ExtResource("11_icon")
+StarsTexture = ExtResource("2_stars")

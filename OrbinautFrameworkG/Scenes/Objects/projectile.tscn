@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ccwr1gc5ox81k"]
+
+[ext_resource type="Script" uid="uid://c81ci68cmkkri" path="res://Framework/Objects/Projectile.cs" id="1_script"]
+
+[node name="Projectile" type="AnimatedSprite2D" unique_id=1603097708]
+script = ExtResource("1_script")

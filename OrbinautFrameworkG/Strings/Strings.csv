@@ -1,0 +1,137 @@
+locale,en-US
+BonusStage.PressAction1,PRESS ACTION 1 TO RECEIVE 10 RINGS
+BonusStage.PressAction2,PRESS ACTION 2 TO GET A RANDOM SHIELD
+BonusStage.PressStart,PRESS START TO LEAVE
+BonusStage.Title,* BONUS STAGE *
+Character.Amy,AMY
+Character.Knuckles,KNUCKLES
+Character.Sonic,SONIC
+Character.Tails,TAILS
+ContinueRoom.Title,CONTINUE
+DevMenu.CloseGame,CLOSE GAME
+DevMenu.CompletedGame,COMPLETED GAME {0}
+DevMenu.LanLobbyTitle,NETWORK CO-OP LOBBY
+DevMenu.MainMenuSubtitle,Default Menu
+DevMenu.MainMenuTitle,ORBINAUT FRAMEWORK
+DevMenu.NetworkCoOp,NETWORK CO-OP
+DevMenu.NoPlayer2,NO PLAYER 2
+DevMenu.NoSave,NO SAVE
+DevMenu.Player1SelectTitle,PLAYER 1 SELECT
+DevMenu.Player2SelectTitle,PLAYER 2 SELECT
+DevMenu.RoomSelect,ROOM SELECT
+DevMenu.RoomSelectTitle,ROOM SELECT
+DevMenu.SaveSlot,SAVE {0}
+DevMenu.SaveSlotHeader,save slot: {0}
+DevMenu.SavedGame,SAVED GAME {0}
+DevMenu.Settings,SETTINGS
+DevMenu.SettingsTitle,SETTINGS
+DevMenu.StartGame,START GAME
+DevMenu.StartGameHint,Press action 3 to delete a save file
+DevMenu.StartGameTitle,START GAME
+DevMenu.You,YOU
+DevMenuControls.Action1,ACTION 1
+DevMenuControls.Action2,ACTION 2
+DevMenuControls.Action3,ACTION 3
+DevMenuControls.ActionDown,DOWN
+DevMenuControls.ActionLeft,LEFT
+DevMenuControls.ActionRight,RIGHT
+DevMenuControls.ActionStart,START
+DevMenuControls.ActionUp,UP
+DevMenuControls.Apply,APPLY
+DevMenuControls.Cancel,CANCEL
+DevMenuControls.Default,DEFAULT
+DevMenuControls.DeviceGamepad,GAMEPAD
+DevMenuControls.DeviceGamepadIndexFormat,GAMEPAD {0}
+DevMenuControls.DeviceKeyboard,KEYBOARD
+DevMenuControls.DeviceMouse,MOUSE
+DevMenuControls.ErrorGamepadDisconnected,CONNECT A GAMEPAD TO BIND
+DevMenuControls.ErrorMissingRequired,BIND ALL ACTIONS ON KB/MOUSE
+DevMenuControls.HeaderAction,ACTION
+DevMenuControls.HeaderSlot1,SLOT 1
+DevMenuControls.HeaderSlot2,SLOT 2
+DevMenuControls.HeaderSlot3,SLOT 3
+DevMenuControls.ListeningPromptFormat,PRESS INPUT... ({0})
+DevMenuControls.PopupBind,BIND
+DevMenuControls.PopupCancel,CANCEL
+DevMenuControls.PopupClear,CLEAR
+DevMenuControls.StatusConnected,CONNECTED
+DevMenuControls.StatusDisconnected,DISCONNECTED
+DevMenuControls.Title,CONTROL SETTINGS
+DevMenuLan.AddressEditorHint,Action 3: Paste from Clipboard
+DevMenuLan.AddressEditorTitle,SET TARGET ADDRESS
+DevMenuLan.Cancel,CANCEL
+DevMenuLan.CancelHost,CANCEL HOST
+DevMenuLan.CancelSearch,CANCEL SEARCH
+DevMenuLan.CharacterFormat,CHARACTER: {0}
+DevMenuLan.Connect,CONNECT
+DevMenuLan.InviteFriends,INVITE FRIENDS
+DevMenuLan.JoinViaSteam,JOIN VIA STEAM
+DevMenuLan.ModeLan,MODE: LAN
+DevMenuLan.ModeSteamNotRunning,MODE: STEAM (NOT RUNNING)
+DevMenuLan.ModeSteamSdr,MODE: STEAM (SDR)
+DevMenuLan.PortFormat,PORT: {0}
+DevMenuLan.ResolvedFormat,RESOLVED: {0}.{1}.{2}.{3}:{4}
+DevMenuLan.RoleClient,ROLE: CLIENT
+DevMenuLan.RoleHost,ROLE: HOST
+DevMenuLan.StageFormat,STAGE: {0}
+DevMenuLan.StageFromHost,STAGE: FROM HOST
+DevMenuLan.StartGame,START GAME
+DevMenuLan.StartHost,START HOST
+DevMenuLan.StatusConnectedClientFormat,STATUS: CONNECTED (P{0})
+DevMenuLan.StatusConnectedHostFormat,STATUS: CONNECTED ({0}/4)
+DevMenuLan.StatusCreatingLobby,STATUS: CREATING LOBBY...
+DevMenuLan.StatusIdle,STATUS: IDLE
+DevMenuLan.StatusSearching,STATUS: SEARCHING...
+DevMenuLan.StatusSteamOffline,STATUS: STEAM OFFLINE
+DevMenuLan.StatusWaitingFormat,STATUS: WAITING ({0}/4)...
+DevMenuLan.SteamOffline,STEAM OFFLINE
+DevMenuLan.TargetAutoLan,TARGET: AUTO (LAN)
+DevMenuLan.TargetFormat,TARGET: {0}:{1}
+DevMenuLan.WaitingForHost,WAITING FOR HOST...
+DevMenuSettings.AspectRatio,ASPECT RATIO
+DevMenuSettings.Auto,AUTO
+DevMenuSettings.BgmVolume,BGM VOLUME
+DevMenuSettings.Borderless,BORDERLESS
+DevMenuSettings.Controls,CONTROLS
+DevMenuSettings.False,FALSE
+DevMenuSettings.FrameLimit,FRAME LIMIT
+DevMenuSettings.Fullscreen,FULLSCREEN
+DevMenuSettings.GamepadRumble,GAMEPAD RUMBLE
+DevMenuSettings.ScaleMode,SCALE MODE
+DevMenuSettings.ScaleModeFit,FIT
+DevMenuSettings.ScaleModeInteger,INTEGER
+DevMenuSettings.ScaleModeStretch,STRETCH
+DevMenuSettings.SfxVolume,SFX VOLUME
+DevMenuSettings.SimulationRate,SIMULATION RATE
+DevMenuSettings.Sync,SYNC
+DevMenuSettings.TouchOpacity,TOUCH OPACITY
+DevMenuSettings.True,TRUE
+DevMenuSettings.Unlimited,UNLIMITED
+DevMenuSettings.Vsync,VSYNC
+DevMenuSettings.WindowMode,WINDOW MODE
+DevMenuSettings.WindowScale,WINDOW SCALE
+DevMenuSettings.Windowed,WINDOWED
+Discord.Act,Act {0}
+Discord.BonusStage,BONUS STAGE
+Discord.InMenus,In Menus
+Discord.LevelSelect,LEVEL SELECT
+Discord.SingleAct,Single Act
+Discord.SpecialStage,SPECIAL STAGE
+Gui.Zone,ZONE
+GuiResults.Got,GOT
+GuiResults.ThroughAct,THROUGH ACT
+GuiResults.ThroughZone,THROUGH ZONE
+GuiResultsSpecial.ChaosEmerald,CHAOS EMERALD
+GuiResultsSpecial.ChaosEmeralds,CHAOS EMERALDS
+GuiResultsSpecial.GotA,{0} GOT A
+GuiResultsSpecial.HasAllThe,{0} HAS ALL THE
+GuiResultsSpecial.NowCanBe,NOW {0} CAN BE
+GuiResultsSpecial.SpecialStage,SPECIAL STAGE
+GuiResultsSpecial.SuperName,SUPER {0}
+SpecialStage.GotAllEmeralds,YOU GOT ALL CHAOS EMERALDS!
+SpecialStage.GotEmerald,YOU GOT A CHAOS EMERALD!
+SpecialStage.PressAction,PRESS ACTION 1 TO GET A CHAOS EMERALD
+SpecialStage.PressStart,PRESS START TO LEAVE
+SpecialStage.Title,* SPECIAL STAGE *
+Window.Title,ORBINAUT FRAMEWORK GAME
+Window.TitleDevSuffix, (Developer Mode)

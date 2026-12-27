@@ -1,0 +1,59 @@
+[gd_resource type="Shader" format=3 uid="uid://b7pl1t0a4mpw0"]
+
+[resource]
+code = "shader_type canvas_item;
+render_mode unshaded;
+
+uniform int u_indices[256];
+uniform sampler2D u_texture_a : filter_nearest;
+uniform sampler2D u_texture_b : filter_nearest;
+uniform sampler2D u_lut_a : filter_nearest;
+uniform sampler2D u_lut_b : filter_nearest;
+uniform int u_max_probes_a = 0;
+uniform int u_max_probes_b = 0;
+uniform float u_bound_y = 1.0;
+
+varying vec4 v_colour;
+
+void vertex()
+{
+	v_colour = COLOR;
+}
+
+vec4 get_swapped_colour(vec4 src, sampler2D tex, sampler2D lut, int max_probes)
+{
+	if (src.a == 0.0 || max_probes <= 0) return src;
+
+	ivec3 c = ivec3(src.rgb * 255.0 + 0.5);
+	int raw = c.r * 3313 + c.g * 757 + c.b * 67;
+	int h = ((raw >> 6) ^ raw) & 511;
+
+	for (int probe = 0; probe < max_probes; probe++)
+	{
+		vec4 entry = texelFetch(lut, ivec2((h + probe) & 511, 0), 0);
+		if (entry.a == 0.0) return src;
+
+		vec3 diff = entry.rgb - src.rgb;
+		if (dot(diff, diff) < 0.000001)
+		{
+			int row = int(entry.a * 255.0 + 0.5) - 1;
+			int pal_index = u_indices[row];
+			vec4 replacement = texelFetch(tex, ivec2(pal_index, row), 0);
+
+			return vec4(replacement.rgb, replacement.a == 0.0 ? 0.0 : src.a);
+		}
+	}
+
+	return src;
+}
+
+void fragment()
+{
+	vec4 base = texture(TEXTURE, UV);
+	vec4 swapped = SCREEN_UV.y < u_bound_y
+		? get_swapped_colour(base, u_texture_a, u_lut_a, u_max_probes_a)
+		: get_swapped_colour(base, u_texture_b, u_lut_b, u_max_probes_b);
+
+	COLOR = swapped * v_colour;
+}
+"

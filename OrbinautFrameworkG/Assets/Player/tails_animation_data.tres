@@ -1,0 +1,64 @@
+[gd_resource type="Resource" format=3 uid="uid://c1fod2e0tattd"]
+
+[ext_resource type="Script" uid="uid://bbxhoprinwfcb" path="res://Framework/Player/Animation/TailsAnimationData.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://ctrsr706nl2ag" path="res://Assets/Sprites/spr_tails_idle/sprite_frames.tres" id="2_idle"]
+[ext_resource type="SpriteFrames" uid="uid://5v4whdcr2agr" path="res://Assets/Sprites/spr_tails_wait/sprite_frames.tres" id="3_wait"]
+[ext_resource type="SpriteFrames" uid="uid://bhoao2oe6hoy5" path="res://Assets/Sprites/spr_tails_walk/sprite_frames.tres" id="4_walk"]
+[ext_resource type="SpriteFrames" uid="uid://c8s8ul5so48dv" path="res://Assets/Sprites/spr_tails_run/sprite_frames.tres" id="5_run"]
+[ext_resource type="SpriteFrames" uid="uid://lj0gww4ov7h0" path="res://Assets/Sprites/spr_tails_dash/sprite_frames.tres" id="6_dash"]
+[ext_resource type="SpriteFrames" uid="uid://epius44nhvju" path="res://Assets/Sprites/spr_tails_spin/sprite_frames.tres" id="7_spin"]
+[ext_resource type="SpriteFrames" uid="uid://exhyqusu7hkb" path="res://Assets/Sprites/spr_tails_spin_dash/sprite_frames.tres" id="8_spin_dash"]
+[ext_resource type="SpriteFrames" uid="uid://c21x8r1kja7yi" path="res://Assets/Sprites/spr_tails_push/sprite_frames.tres" id="9_push"]
+[ext_resource type="SpriteFrames" uid="uid://dstd1wd4okj3u" path="res://Assets/Sprites/spr_tails_duck/sprite_frames.tres" id="10_duck"]
+[ext_resource type="SpriteFrames" uid="uid://dihsctl6ue1wi" path="res://Assets/Sprites/spr_tails_look_up/sprite_frames.tres" id="11_look_up"]
+[ext_resource type="SpriteFrames" uid="uid://bkrf5a3g5k4tn" path="res://Assets/Sprites/spr_tails_grab/sprite_frames.tres" id="12_grab"]
+[ext_resource type="SpriteFrames" uid="uid://csdnd3q1f1kcd" path="res://Assets/Sprites/spr_tails_hurt/sprite_frames.tres" id="13_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://cji6quwne5ojw" path="res://Assets/Sprites/spr_tails_death/sprite_frames.tres" id="14_death"]
+[ext_resource type="SpriteFrames" uid="uid://bq325wfpw8po5" path="res://Assets/Sprites/spr_tails_skid/sprite_frames.tres" id="15_skid"]
+[ext_resource type="SpriteFrames" uid="uid://ce82pyn0nomxf" path="res://Assets/Sprites/spr_tails_transform/sprite_frames.tres" id="16_transform"]
+[ext_resource type="SpriteFrames" uid="uid://bp34busry2by" path="res://Assets/Sprites/spr_tails_breathe/sprite_frames.tres" id="17_breathe"]
+[ext_resource type="SpriteFrames" uid="uid://d3lro2njr1cv4" path="res://Assets/Sprites/spr_tails_bounce/sprite_frames.tres" id="18_bounce"]
+[ext_resource type="SpriteFrames" uid="uid://cxgd0jmwpsk8d" path="res://Assets/Sprites/spr_tails_twirl/sprite_frames.tres" id="19_twirl"]
+[ext_resource type="SpriteFrames" uid="uid://b0aclau0m5i07" path="res://Assets/Sprites/spr_tails_balance/sprite_frames.tres" id="20_balance"]
+[ext_resource type="SpriteFrames" uid="uid://bigfueogv4eas" path="res://Assets/Sprites/spr_tails_flip/sprite_frames.tres" id="21_flip"]
+[ext_resource type="SpriteFrames" uid="uid://bxceh8abhs47u" path="res://Assets/Sprites/spr_tails_flip_flipped/sprite_frames.tres" id="22_flip_flipped"]
+[ext_resource type="SpriteFrames" uid="uid://cqw1afjtupglr" path="res://Assets/Sprites/spr_tails_fly/sprite_frames.tres" id="23_fly"]
+[ext_resource type="SpriteFrames" uid="uid://cnxelhtdmjja2" path="res://Assets/Sprites/spr_tails_fly_carry/sprite_frames.tres" id="24_fly_carry"]
+[ext_resource type="SpriteFrames" uid="uid://cjp7yims0hxd8" path="res://Assets/Sprites/spr_tails_fly_tired/sprite_frames.tres" id="25_fly_tired"]
+[ext_resource type="SpriteFrames" uid="uid://dakar0540j70r" path="res://Assets/Sprites/spr_tails_fly_carry_tired/sprite_frames.tres" id="26_fly_carry_tired"]
+[ext_resource type="SpriteFrames" uid="uid://d1gd2iyoeye5i" path="res://Assets/Sprites/spr_tails_swim/sprite_frames.tres" id="27_swim"]
+[ext_resource type="SpriteFrames" uid="uid://ddd023ao14rb4" path="res://Assets/Sprites/spr_tails_swim_carry/sprite_frames.tres" id="28_swim_carry"]
+[ext_resource type="SpriteFrames" uid="uid://wofyw2g7qqed" path="res://Assets/Sprites/spr_tails_swim_tired/sprite_frames.tres" id="29_swim_tired"]
+[ext_resource type="SpriteFrames" uid="uid://b7mgorpyn2uxe" path="res://Assets/Sprites/spr_tails_act_clear/sprite_frames.tres" id="30_act_clear"]
+
+[resource]
+script = ExtResource("1_script")
+FlyFrames = ExtResource("23_fly")
+FlyCarryFrames = ExtResource("24_fly_carry")
+FlyTiredFrames = ExtResource("25_fly_tired")
+FlyCarryTiredFrames = ExtResource("26_fly_carry_tired")
+SwimFrames = ExtResource("27_swim")
+SwimCarryFrames = ExtResource("28_swim_carry")
+SwimTiredFrames = ExtResource("29_swim_tired")
+IdleFrames = ExtResource("2_idle")
+WaitFrames = ExtResource("3_wait")
+WalkFrames = ExtResource("4_walk")
+RunFrames = ExtResource("5_run")
+DashFrames = ExtResource("6_dash")
+SpinFrames = ExtResource("7_spin")
+SpinDashFrames = ExtResource("8_spin_dash")
+PushFrames = ExtResource("9_push")
+DuckFrames = ExtResource("10_duck")
+LookUpFrames = ExtResource("11_look_up")
+GrabFrames = ExtResource("12_grab")
+HurtFrames = ExtResource("13_hurt")
+DeathFrames = ExtResource("14_death")
+SkidFrames = ExtResource("15_skid")
+TransformFrames = ExtResource("16_transform")
+BreatheFrames = ExtResource("17_breathe")
+BounceFrames = ExtResource("18_bounce")
+TwirlFrames = ExtResource("19_twirl")
+BalanceFrames = ExtResource("20_balance")
+FlipFrames = ExtResource("21_flip")
+FlipFlippedFrames = ExtResource("22_flip_flipped")
+ActClearFrames = ExtResource("30_act_clear")

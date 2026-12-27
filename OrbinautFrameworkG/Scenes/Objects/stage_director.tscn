@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c66t1xe1vqjjt"]
+
+[ext_resource type="Script" uid="uid://cifotmo0reejo" path="res://Framework/Rooms/StageDirectors/StageDirector.cs" id="1_sd"]
+[ext_resource type="Shader" uid="uid://b7pl1t0a4mpw0" path="res://Assets/Shaders/palette_multimap_shader.tres" id="2_pal_shader"]
+[ext_resource type="PackedScene" uid="uid://4ynvsnttuprd" path="res://Scenes/Objects/gui_hud.tscn" id="3_hud"]
+[ext_resource type="PackedScene" uid="uid://xif5wacfi8i1" path="res://Scenes/Objects/gui_title_card.tscn" id="4_title_card"]
+
+[node name="StageDirector" type="Node2D" unique_id=386484168]
+script = ExtResource("1_sd")
+_hudPrefab = ExtResource("3_hud")
+_titleCardPrefab = ExtResource("4_title_card")
+PaletteShader = ExtResource("2_pal_shader")

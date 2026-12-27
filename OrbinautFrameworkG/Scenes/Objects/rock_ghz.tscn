@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b84fw6rqf45ks"]
+
+[ext_resource type="Script" uid="uid://rrg32ddkkwtw" path="res://Framework/Objects/RockGhz.cs" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://c2pigxquij4ab" path="res://Assets/Sprites/spr_rock_ghz/frame_0.png" id="2_texture"]
+
+[node name="RockGhz" type="Sprite2D" unique_id=398809546]
+z_index = -40
+texture = ExtResource("2_texture")
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-16, -16, 32, 32)

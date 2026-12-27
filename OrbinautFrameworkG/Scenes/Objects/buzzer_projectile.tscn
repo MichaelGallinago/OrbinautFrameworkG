@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ctr4jh7a1gxsr"]
+
+[ext_resource type="Script" uid="uid://bkida62ag6jgx" path="res://Framework/Objects/Buzzer/BuzzerProjectile.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://by1uit12t8ebe" path="res://Assets/Sprites/spr_buzzer_projectile/sprite_frames.tres" id="2_frames"]
+
+[node name="BuzzerProjectile" type="AnimatedSprite2D" unique_id=870183376]
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-4, -4, 8, 8)

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://d3um1ynxu5j2e"]
+
+[ext_resource type="Script" uid="uid://g1bsowso8i5h" path="res://Framework/Player/Effects/InvincibilityStar.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://ddj215k3egdr5" path="res://Assets/Sprites/spr_invincibility_star/sprite_frames.tres" id="2_frames"]
+
+[node name="InvincibilityStar" type="AnimatedSprite2D" unique_id=18155043]
+z_index = -10
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

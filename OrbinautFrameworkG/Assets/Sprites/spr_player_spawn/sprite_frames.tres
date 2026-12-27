@@ -1,0 +1,29 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://ui4e3m5tgbf5"]
+
+[ext_resource type="Texture2D" uid="uid://026wxsibbojy" path="res://Assets/Sprites/spr_player_spawn/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://cn20hfwh3ncrn" path="res://Assets/Sprites/spr_player_spawn/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://b3twjw2p6xkow" path="res://Assets/Sprites/spr_player_spawn/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://dqtauko7d7r4j" path="res://Assets/Sprites/spr_player_spawn/frame_3.png" id="1_3"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")
+CenterOffset = Vector2(-1, -20)

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bchlul1pd2tmg"]
+
+[ext_resource type="Script" uid="uid://b4qfb3uk37586" path="res://Framework/Objects/HelixPole.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://umiqi63s1utq" path="res://Assets/Sprites/spr_helix_pole/sprite_frames.tres" id="2_frames"]
+
+[node name="HelixPole" type="AnimatedSprite2D" unique_id=1651131004]
+z_index = -40
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

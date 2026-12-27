@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://cib23nw4mr31n"]
+
+[ext_resource type="Script" uid="uid://dedenis7k1syu" path="res://Framework/Objects/Gui/GuiResultsSpecial.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://djbrk56gonxjw" path="res://Assets/Sprites/spr_gui_results_score_special/sprite_frames.tres" id="2_score"]
+[ext_resource type="SpriteFrames" uid="uid://bkw5d421ils2b" path="res://Assets/Sprites/spr_gui_results_rings_special/sprite_frames.tres" id="3_rings"]
+[ext_resource type="SpriteFrames" uid="uid://ddfbklx6iqj4d" path="res://Assets/Sprites/spr_gui_emerald/sprite_frames.tres" id="4_emerald"]
+[ext_resource type="AudioStream" uid="uid://d04cfw1mecpx" path="res://Assets/Sounds/snd_bgm_act_clear.ogg" id="5_act_clear"]
+[ext_resource type="AudioStream" uid="uid://b8kv6tew7e4m8" path="res://Assets/Sounds/snd_warp_enter.wav" id="6_warp_enter"]
+[ext_resource type="AudioStream" uid="uid://bw43hj0cwxelq" path="res://Assets/Sounds/snd_beep.wav" id="7_beep"]
+[ext_resource type="AudioStream" uid="uid://qch8htxu62mj" path="res://Assets/Sounds/snd_tally.wav" id="8_tally"]
+[ext_resource type="AudioStream" uid="uid://cgyyxnk6c640s" path="res://Assets/Sounds/snd_bgm_all_emeralds.ogg" id="9_all_emeralds"]
+[ext_resource type="FontFile" uid="uid://dj01oa15hfvm7" path="res://Assets/Fonts/spr_font_large_alt/spr_font_large_alt.fnt" id="10_large_alt"]
+[ext_resource type="FontFile" uid="uid://bvds70yirr2fv" path="res://Assets/Fonts/spr_font_digits_alt/spr_font_digits_alt.fnt" id="11_digits_alt"]
+
+[node name="GuiResultsSpecial" type="Node2D" unique_id=388932043 node_paths=PackedStringArray("_line1", "_line2", "_scoreIcon", "_scoreText", "_ringsIcon", "_ringsText", "_emeralds")]
+z_index = 25
+z_as_relative = false
+script = ExtResource("1_script")
+_line1 = NodePath("Line1")
+_line2 = NodePath("Line2")
+_scoreIcon = NodePath("ScoreIcon")
+_scoreText = NodePath("ScoreText")
+_ringsIcon = NodePath("RingsIcon")
+_ringsText = NodePath("RingsText")
+_emeralds = [NodePath("Emerald0"), NodePath("Emerald1"), NodePath("Emerald2"), NodePath("Emerald3"), NodePath("Emerald4"), NodePath("Emerald5"), NodePath("Emerald6")]
+_scoreFrames = ExtResource("2_score")
+_ringsFrames = ExtResource("3_rings")
+_emeraldFrames = ExtResource("4_emerald")
+_actClearBgm = ExtResource("5_act_clear")
+_warpEnterSound = ExtResource("6_warp_enter")
+_beepSound = ExtResource("7_beep")
+_tallySound = ExtResource("8_tally")
+_allEmeraldsBgm = ExtResource("9_all_emeralds")
+_largeAlternateFont = ExtResource("10_large_alt")
+_digitsAlternateFont = ExtResource("11_digits_alt")
+
+[node name="Line1" type="Label" parent="." unique_id=228364784]
+
+[node name="Line2" type="Label" parent="." unique_id=1767376105]
+
+[node name="ScoreIcon" type="Sprite2D" parent="." unique_id=1558459533]
+
+[node name="RingsIcon" type="Sprite2D" parent="." unique_id=811874065]
+
+[node name="Emerald0" type="Sprite2D" parent="." unique_id=992921649]
+
+[node name="Emerald1" type="Sprite2D" parent="." unique_id=726630022]
+
+[node name="Emerald2" type="Sprite2D" parent="." unique_id=588517614]
+
+[node name="Emerald3" type="Sprite2D" parent="." unique_id=1260766934]
+
+[node name="Emerald4" type="Sprite2D" parent="." unique_id=1858588615]
+
+[node name="Emerald5" type="Sprite2D" parent="." unique_id=1296717097]
+
+[node name="Emerald6" type="Sprite2D" parent="." unique_id=599716142]
+
+[node name="ScoreText" type="Label" parent="." unique_id=1466918333]
+
+[node name="RingsText" type="Label" parent="." unique_id=659180854]

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://krp62mvkj6rr"]
+
+[ext_resource type="Script" uid="uid://bf0y5ntqsupf6" path="res://Framework/Objects/Bubble/BubblesPlayer.cs" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://cji7j4s6s1dvy" path="res://Scenes/Objects/bubble.tscn" id="2_bubble"]
+
+[node name="BubblesPlayer" type="Node2D" unique_id=1758593733]
+script = ExtResource("1_script")
+_bubblePrefab = ExtResource("2_bubble")

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bkenjnk3nsvn7"]
+
+[ext_resource type="Script" uid="uid://bfm5k6xr486c2" path="res://Framework/Objects/Spikes/SpikesNode.cs" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://la0mrjwbwore" path="res://Assets/Sprites/spr_spikes_h/frame_0.png" id="2_texture"]
+[ext_resource type="AudioStream" uid="uid://dobbqicjw0t2k" path="res://Assets/Sounds/snd_spikes.wav" id="3_spikes"]
+[ext_resource type="AudioStream" uid="uid://81b61uv27m5h" path="res://Assets/Sounds/snd_hurt_spikes.wav" id="4_hurt"]
+
+[node name="Spikes" type="Sprite2D" unique_id=92986359]
+z_index = -50
+texture_repeat = 2
+use_parent_material = true
+texture = ExtResource("2_texture")
+region_enabled = true
+region_rect = Rect2(0, 0, 32, 32)
+script = ExtResource("1_script")
+_spikesSound = ExtResource("3_spikes")
+_hurtSound = ExtResource("4_hurt")

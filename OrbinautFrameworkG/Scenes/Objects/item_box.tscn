@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://khpbrutj8qh"]
+
+[ext_resource type="Script" uid="uid://ddqvmdvk67pp1" path="res://Framework/Objects/ItemBox/ItemBoxNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://b6sv2turyodb3" path="res://Assets/Sprites/spr_item_box/sprite_frames.tres" id="2_box"]
+[ext_resource type="SpriteFrames" uid="uid://cg2qa7vx0rfpa" path="res://Assets/Sprites/spr_item_box_destroyed/sprite_frames.tres" id="3_destroyed"]
+[ext_resource type="SpriteFrames" uid="uid://dbliuag68eyrq" path="res://Assets/Sprites/spr_item_card/sprite_frames.tres" id="4_card"]
+[ext_resource type="PackedScene" uid="uid://c1j3mfq0arue0" path="res://Scenes/Objects/item_card.tscn" id="5_card_scene"]
+[ext_resource type="AudioStream" uid="uid://cbrn5k6vdh38c" path="res://Assets/Sounds/snd_destroy.wav" id="6_sound"]
+
+[node name="ItemBox" type="AnimatedSprite2D" unique_id=496114317 node_paths=PackedStringArray("_embeddedCard", "CardSprite")]
+z_index = -40
+use_parent_material = true
+sprite_frames = ExtResource("2_box")
+script = ExtResource("1_script")
+_destroyedFrames = ExtResource("3_destroyed")
+_destroySound = ExtResource("6_sound")
+_cardPrefab = ExtResource("5_card_scene")
+_embeddedCard = NodePath("ItemCard")
+BoxFrames = ExtResource("2_box")
+CardFrames = ExtResource("4_card")
+CardSprite = NodePath("Card")
+
+[node name="Card" type="Sprite2D" parent="." unique_id=808513545]
+visible = false
+
+[node name="ItemCard" parent="." unique_id=1462870623 instance=ExtResource("5_card_scene")]
+visible = false
+z_index = 1

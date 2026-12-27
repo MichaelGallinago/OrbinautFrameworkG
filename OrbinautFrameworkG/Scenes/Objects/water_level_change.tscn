@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c6w8sgj3t7iny"]
+
+[ext_resource type="Script" uid="uid://xkudnedaehqg" path="res://Framework/Objects/Water/WaterLevelChange.cs" id="1_script"]
+
+[node name="WaterLevelChange" type="Node2D" unique_id=1384661766]
+script = ExtResource("1_script")
+BoundsMode = 3
+BoundsLocal = Rect2(0, 0, 48, 24)

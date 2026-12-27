@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://d058ihoe3uo7f"]
+
+[ext_resource type="Script" uid="uid://bb8nxid6b5gjr" path="res://Framework/Objects/ForceRoll/ForceRollNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cbd0ndvlbkrw7" path="res://Assets/Sprites/spr_force_roll_h/sprite_frames.tres" id="2_frames"]
+
+[node name="ForceRollH" type="Node2D" unique_id=597794386]
+use_parent_material = true
+script = ExtResource("1_script")
+Frames = ExtResource("2_frames")

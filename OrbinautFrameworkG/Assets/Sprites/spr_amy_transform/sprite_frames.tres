@@ -1,0 +1,57 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://b80b5bsocvodj"]
+
+[ext_resource type="Texture2D" uid="uid://dplnxyg620s3n" path="res://Assets/Sprites/spr_amy_transform/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://cd1s5y6pkb4go" path="res://Assets/Sprites/spr_amy_transform/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://cybntwc4tq6cb" path="res://Assets/Sprites/spr_amy_transform/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://bdj0yd7s6x3tl" path="res://Assets/Sprites/spr_amy_transform/frame_3.png" id="1_3"]
+[ext_resource type="Texture2D" uid="uid://djlru4sc6db7x" path="res://Assets/Sprites/spr_amy_transform/frame_4.png" id="1_4"]
+[ext_resource type="Texture2D" uid="uid://c8l465054f5xy" path="res://Assets/Sprites/spr_amy_transform/frame_5.png" id="1_5"]
+[ext_resource type="Texture2D" uid="uid://dt1llxuj3r0yc" path="res://Assets/Sprites/spr_amy_transform/frame_6.png" id="1_6"]
+[ext_resource type="Texture2D" uid="uid://b2ct46bf75gs4" path="res://Assets/Sprites/spr_amy_transform/frame_7.png" id="1_7"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")
+CenterOffset = Vector2(0.5, -3.5)

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://kh2421a6sr"]
+
+[ext_resource type="Script" uid="uid://bjcxugvmtabeh" path="res://Framework/Objects/PlayerSpawn/PlayerSpawnNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://ui4e3m5tgbf5" path="res://Assets/Sprites/spr_player_spawn/sprite_frames.tres" id="2_frames"]
+
+[node name="PlayerSpawn" type="Node2D" unique_id=131984128]
+script = ExtResource("1_script")
+Frames = ExtResource("2_frames")

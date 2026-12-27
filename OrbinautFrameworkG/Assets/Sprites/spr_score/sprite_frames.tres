@@ -1,0 +1,40 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://bduc8ybl271ba"]
+
+[ext_resource type="Texture2D" uid="uid://4ge5whjbr3na" path="res://Assets/Sprites/spr_score/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://cowy7d0l2bixd" path="res://Assets/Sprites/spr_score/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://brgfktgxg55n2" path="res://Assets/Sprites/spr_score/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://6sa6ij6n5xga" path="res://Assets/Sprites/spr_score/frame_3.png" id="1_3"]
+[ext_resource type="Texture2D" uid="uid://ddaue55qq605h" path="res://Assets/Sprites/spr_score/frame_4.png" id="1_4"]
+[ext_resource type="Texture2D" uid="uid://dvbvbovcwwlch" path="res://Assets/Sprites/spr_score/frame_5.png" id="1_5"]
+[ext_resource type="Texture2D" uid="uid://c53cgjt5btb7s" path="res://Assets/Sprites/spr_score/frame_6.png" id="1_6"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")

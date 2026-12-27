@@ -1,0 +1,79 @@
+[gd_resource type="Shader" format=3 uid="uid://c8prlx1nscrlp"]
+
+[resource]
+code = "shader_type canvas_item;
+render_mode unshaded;
+
+uniform vec4 u_atlas_params = vec4(0.5, 0.5, 1.0, 1.0);
+uniform vec4 u_sprite_params = vec4(1.0, 1.0, 1.0, 1.0);
+uniform vec4 u_quad_params = vec4(0.0, 1.0, 0.0, 1.0);
+uniform vec4 u_scroll_params = vec4(0.0, 0.0, 0.0, 0.0);
+
+uniform int u_indices[256];
+uniform sampler2D u_texture_a : filter_nearest;
+uniform sampler2D u_texture_b : filter_nearest;
+uniform sampler2D u_lut_a : filter_nearest;
+uniform sampler2D u_lut_b : filter_nearest;
+uniform int u_max_probes_a = 0;
+uniform int u_max_probes_b = 0;
+uniform float u_bound_y = 1.0;
+
+varying vec4 v_colour;
+varying vec2 v_local_pos;
+
+void vertex()
+{
+    v_colour = COLOR;
+    v_local_pos = vec2(
+        u_quad_params.x + UV.x * u_quad_params.y,
+        u_quad_params.z + UV.y * u_quad_params.w
+    );
+}
+
+vec4 get_swapped_colour(vec4 src, sampler2D tex, sampler2D lut, int max_probes)
+{
+    if (src.a == 0.0 || max_probes <= 0) return src;
+
+    ivec3 c = ivec3(src.rgb * 255.0 + 0.5);
+    int raw = c.r * 3313 + c.g * 757 + c.b * 67;
+    int h = ((raw >> 6) ^ raw) & 511;
+
+    for (int probe = 0; probe < max_probes; probe++)
+    {
+        vec4 entry = texelFetch(lut, ivec2((h + probe) & 511, 0), 0);
+        if (entry.a == 0.0) return src;
+
+        vec3 diff = entry.rgb - src.rgb;
+        if (dot(diff, diff) < 0.000001)
+        {
+            int row = int(entry.a * 255.0 + 0.5) - 1;
+            int pal_index = u_indices[row];
+            vec4 replacement = texelFetch(tex, ivec2(pal_index, row), 0);
+
+            return vec4(replacement.rgb, replacement.a == 0.0 ? 0.0 : src.a);
+        }
+    }
+
+    return src;
+}
+
+void fragment()
+{
+    float sprite_y = clamp(v_local_pos.y, 0.0, u_sprite_params.y - 0.001);
+    float line_index = floor(sprite_y * u_sprite_params.w);
+    float anchor_x = floor(u_scroll_params.x + line_index * u_scroll_params.y)
+                   + u_scroll_params.z
+                   + floor(line_index * u_scroll_params.w);
+
+    float fx = floor(v_local_pos.x - anchor_x);
+    float pixel_x = clamp(fx - u_sprite_params.x * floor((fx + 0.5) * u_sprite_params.z), 0.0, u_sprite_params.x - 1.0);
+    float pixel_y = clamp(floor(sprite_y), 0.0, u_sprite_params.y - 1.0);
+    vec2 atlas_uv = u_atlas_params.xy + vec2(pixel_x, pixel_y) * u_atlas_params.zw;
+    vec4 base = texture(TEXTURE, atlas_uv);
+    vec4 swapped = SCREEN_UV.y < u_bound_y
+        ? get_swapped_colour(base, u_texture_a, u_lut_a, u_max_probes_a)
+        : get_swapped_colour(base, u_texture_b, u_lut_b, u_max_probes_b);
+
+    COLOR = swapped * v_colour;
+}
+"

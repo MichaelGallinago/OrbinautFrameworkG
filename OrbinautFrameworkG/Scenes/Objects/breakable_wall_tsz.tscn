@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bgwvbpif3s7ta"]
+
+[ext_resource type="Script" uid="uid://bhbhogpoy1ncj" path="res://Framework/Objects/BreakableWall/BreakableWallNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://bhn18jlsle03" path="res://Assets/Sprites/spr_breakable_wall_tsz/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://dhrlovsi4553i" path="res://Assets/Sounds/snd_break_block.wav" id="3_sound"]
+
+[node name="BreakableWallTsz" type="AnimatedSprite2D" unique_id=421062116]
+z_index = -50
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+_sound = ExtResource("3_sound")

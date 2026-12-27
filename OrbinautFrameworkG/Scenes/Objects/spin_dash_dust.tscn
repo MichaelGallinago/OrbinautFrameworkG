@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://5v4d21e1475d"]
+
+[ext_resource type="Script" uid="uid://e6q0bnst5yed" path="res://Framework/Player/Effects/SpinDashDust.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://d3e5wpjh2x2p8" path="res://Assets/Sprites/spr_spin_dash_dust/sprite_frames.tres" id="2_frames"]
+
+[node name="SpinDashDust" type="AnimatedSprite2D" unique_id=255372691]
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

@@ -1,0 +1,14 @@
+[gd_resource type="TileSet" format=3 uid="uid://qf7gpf23gl3t"]
+
+[ext_resource type="Texture2D" uid="uid://b0a3x1u7tlv58" path="res://Assets/TileSets/ts_collision_types/output_tileset.png" id="1_tex"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_00000"]
+texture = ExtResource("1_tex")
+margins = Vector2i(2, 2)
+separation = Vector2i(4, 4)
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+
+[resource]
+sources/0 = SubResource("TileSetAtlasSource_00000")

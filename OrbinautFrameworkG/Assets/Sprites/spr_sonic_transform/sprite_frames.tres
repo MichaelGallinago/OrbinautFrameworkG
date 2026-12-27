@@ -1,0 +1,61 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://bmuvbaad188tc"]
+
+[ext_resource type="Texture2D" uid="uid://u54iowj6qr76" path="res://Assets/Sprites/spr_sonic_transform/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://cuifle0xlyhb1" path="res://Assets/Sprites/spr_sonic_transform/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://mrgwntdrcfa5" path="res://Assets/Sprites/spr_sonic_transform/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://ci8ttydi1luvp" path="res://Assets/Sprites/spr_sonic_transform/frame_3.png" id="1_3"]
+[ext_resource type="Texture2D" uid="uid://biqee1itp4mur" path="res://Assets/Sprites/spr_sonic_transform/frame_4.png" id="1_4"]
+[ext_resource type="Texture2D" uid="uid://bwgii6ii75vw" path="res://Assets/Sprites/spr_sonic_transform/frame_5.png" id="1_5"]
+[ext_resource type="Texture2D" uid="uid://dbr11odkjbtu" path="res://Assets/Sprites/spr_sonic_transform/frame_6.png" id="1_6"]
+[ext_resource type="Texture2D" uid="uid://cgomemq42hbxq" path="res://Assets/Sprites/spr_sonic_transform/frame_7.png" id="1_7"]
+[ext_resource type="Texture2D" uid="uid://glpfchcpa0b2" path="res://Assets/Sprites/spr_sonic_transform/frame_8.png" id="1_8"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_8")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")
+CenterOffset = Vector2(-1.5, -4)

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://jjd8exyyuxce"]
+
+[ext_resource type="Script" uid="uid://imoctipifivq" path="res://Framework/Objects/Chopchop/ChopchopNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://tx71c31m3ocr" path="res://Assets/Sprites/spr_chopchop/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://cbrn5k6vdh38c" path="res://Assets/Sounds/snd_destroy.wav" id="3_destroy"]
+[ext_resource type="PackedScene" uid="uid://cji7j4s6s1dvy" path="res://Scenes/Objects/bubble.tscn" id="4_bubble"]
+
+[node name="Chopchop" type="AnimatedSprite2D" unique_id=192966147]
+z_index = -40
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(0.5, 0)
+script = ExtResource("1_script")
+_bubblePrefab = ExtResource("4_bubble")
+BoundsMode = 1
+BoundsLocal = Rect2(-20, -12, 40, 24)
+DestroySound = ExtResource("3_destroy")

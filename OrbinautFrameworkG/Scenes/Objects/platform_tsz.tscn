@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://toagodhgiusp"]
+
+[ext_resource type="Script" uid="uid://5t5jn78bv8tb" path="res://Framework/Objects/Platform/PlatformNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://c7whimdnx06rw" path="res://Assets/Sprites/spr_platform_tsz/sprite_frames.tres" id="2_frames"]
+
+[node name="PlatformTsz" type="AnimatedSprite2D" unique_id=1978539013]
+z_index = -50
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(0, 6)
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-32, -8, 64, 16)
+Theme = 4

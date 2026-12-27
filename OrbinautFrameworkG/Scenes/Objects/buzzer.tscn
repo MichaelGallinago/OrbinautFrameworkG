@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cpqblulw2u1ay"]
+
+[ext_resource type="Script" uid="uid://b6gswui5qb5t" path="res://Framework/Objects/Buzzer/BuzzerNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dif2d6p47va8r" path="res://Assets/Sprites/spr_buzzer/sprite_frames.tres" id="2_frames"]
+[ext_resource type="SpriteFrames" uid="uid://bh8v0m38ucvlx" path="res://Assets/Sprites/spr_buzzer_flame/sprite_frames.tres" id="3_flame"]
+[ext_resource type="AudioStream" uid="uid://cbrn5k6vdh38c" path="res://Assets/Sounds/snd_destroy.wav" id="4_destroy"]
+[ext_resource type="PackedScene" uid="uid://ctr4jh7a1gxsr" path="res://Scenes/Objects/buzzer_projectile.tscn" id="5_proj"]
+
+[node name="Buzzer" type="AnimatedSprite2D" unique_id=1957803478 node_paths=PackedStringArray("FlameSprite")]
+z_index = -40
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(0, 7.5)
+script = ExtResource("1_script")
+_projectilePrefab = ExtResource("5_proj")
+FlameSprite = NodePath("Flame")
+BoundsMode = 1
+BoundsLocal = Rect2(-16, -8, 32, 16)
+DestroySound = ExtResource("4_destroy")
+
+[node name="Flame" type="AnimatedSprite2D" parent="." unique_id=1957803479]
+sprite_frames = ExtResource("3_flame")

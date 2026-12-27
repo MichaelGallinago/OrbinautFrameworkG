@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://nx3txm44bfbo"]
+
+[ext_resource type="Script" uid="uid://b2ul7w3fdw7fl" path="res://Framework/Objects/Gui/GuiResults.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://becl1ghanieto" path="res://Assets/Sprites/spr_gui_act/sprite_frames.tres" id="2_act"]
+[ext_resource type="SpriteFrames" uid="uid://cg745on3p3hlp" path="res://Assets/Sprites/spr_gui_results_time/sprite_frames.tres" id="3_time"]
+[ext_resource type="SpriteFrames" uid="uid://crk2yra5tnqpo" path="res://Assets/Sprites/spr_gui_results_rings/sprite_frames.tres" id="4_rings"]
+[ext_resource type="SpriteFrames" uid="uid://dyvr47qvj6ugw" path="res://Assets/Sprites/spr_gui_results_score/sprite_frames.tres" id="5_score"]
+[ext_resource type="SpriteFrames" uid="uid://cy2rcdtntv6yn" path="res://Assets/Sprites/spr_gui_continue_sonic/sprite_frames.tres" id="6_csonic"]
+[ext_resource type="SpriteFrames" uid="uid://5ql53wbuve0a" path="res://Assets/Sprites/spr_gui_continue_tails/sprite_frames.tres" id="7_ctails"]
+[ext_resource type="SpriteFrames" uid="uid://bkjigjjhgtoga" path="res://Assets/Sprites/spr_gui_continue_knuckles/sprite_frames.tres" id="8_cknux"]
+[ext_resource type="SpriteFrames" uid="uid://b7y1qrytuqoo3" path="res://Assets/Sprites/spr_gui_continue_amy/sprite_frames.tres" id="9_camy"]
+[ext_resource type="AudioStream" uid="uid://d04cfw1mecpx" path="res://Assets/Sounds/snd_bgm_act_clear.ogg" id="10_bgm"]
+[ext_resource type="AudioStream" uid="uid://bw43hj0cwxelq" path="res://Assets/Sounds/snd_beep.wav" id="11_beep"]
+[ext_resource type="AudioStream" uid="uid://qch8htxu62mj" path="res://Assets/Sounds/snd_tally.wav" id="12_tally"]
+[ext_resource type="AudioStream" uid="uid://byl5kg30j4weq" path="res://Assets/Sounds/snd_continue.wav" id="13_continue"]
+[ext_resource type="FontFile" uid="uid://dn2dfj64v45q7" path="res://Assets/Fonts/spr_font_large/spr_font_large.fnt" id="14_large"]
+[ext_resource type="FontFile" uid="uid://eokplesrcyx" path="res://Assets/Fonts/spr_font_digits/spr_font_digits.fnt" id="15_digits"]
+
+[node name="GuiResults" type="Node2D" unique_id=1279150059 node_paths=PackedStringArray("_line1", "_line2", "_actIcon", "_timeIcon", "_timeText", "_ringsIcon", "_ringsText", "_scoreIcon", "_scoreText", "_continueIcon")]
+z_index = -25
+z_as_relative = false
+script = ExtResource("1_script")
+_line1 = NodePath("Line1")
+_line2 = NodePath("Line2")
+_actIcon = NodePath("ActIcon")
+_timeIcon = NodePath("TimeIcon")
+_timeText = NodePath("TimeText")
+_ringsIcon = NodePath("RingsIcon")
+_ringsText = NodePath("RingsText")
+_scoreIcon = NodePath("ScoreIcon")
+_scoreText = NodePath("ScoreText")
+_continueIcon = NodePath("ContinueIcon")
+_actFrames = ExtResource("2_act")
+_timeFrames = ExtResource("3_time")
+_ringsFrames = ExtResource("4_rings")
+_scoreFrames = ExtResource("5_score")
+_continueSonicFrames = ExtResource("6_csonic")
+_continueTailsFrames = ExtResource("7_ctails")
+_continueKnucklesFrames = ExtResource("8_cknux")
+_continueAmyFrames = ExtResource("9_camy")
+_actClearBgm = ExtResource("10_bgm")
+_beepSound = ExtResource("11_beep")
+_tallySound = ExtResource("12_tally")
+_continueSound = ExtResource("13_continue")
+_largeFont = ExtResource("14_large")
+_digitsFont = ExtResource("15_digits")
+
+[node name="Line1" type="Label" parent="." unique_id=494984793]
+horizontal_alignment = 1
+
+[node name="Line2" type="Label" parent="." unique_id=928918816]
+horizontal_alignment = 1
+
+[node name="ActIcon" type="Sprite2D" parent="." unique_id=1665596217]
+visible = false
+
+[node name="TimeIcon" type="Sprite2D" parent="." unique_id=833444550]
+
+[node name="RingsIcon" type="Sprite2D" parent="." unique_id=1317554272]
+
+[node name="ScoreIcon" type="Sprite2D" parent="." unique_id=1848449127]
+
+[node name="ContinueIcon" type="Sprite2D" parent="." unique_id=955141845]
+visible = false
+
+[node name="TimeText" type="Label" parent="." unique_id=289983723]
+horizontal_alignment = 2
+
+[node name="RingsText" type="Label" parent="." unique_id=257817055]
+horizontal_alignment = 2
+
+[node name="ScoreText" type="Label" parent="." unique_id=1322014049]
+horizontal_alignment = 2

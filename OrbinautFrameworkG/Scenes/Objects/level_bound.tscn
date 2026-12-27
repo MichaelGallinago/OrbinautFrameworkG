@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dagmn880810i4"]
+
+[ext_resource type="Script" uid="uid://c0m6a8u0e16ln" path="res://Framework/Objects/LevelBound/LevelBoundNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://byyio4nblc1dn" path="res://Assets/Sprites/spr_level_bound/sprite_frames.tres" id="2_frames"]
+
+[node name="LevelBound" type="Node2D" unique_id=394705457]
+use_parent_material = true
+script = ExtResource("1_script")
+Frames = ExtResource("2_frames")

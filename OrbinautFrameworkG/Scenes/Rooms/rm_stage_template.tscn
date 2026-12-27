@@ -1,0 +1,94 @@
+[gd_scene format=4 uid="uid://b47ox7s6iws45"]
+
+[ext_resource type="Script" uid="uid://or7w50kjse7v" path="res://Framework/Rooms/Room.cs" id="0_room"]
+[ext_resource type="TileSet" uid="uid://birkxmd224voi" path="res://Assets/TileSets/ts_collision_default/tile_set.tres" id="2_ts"]
+[ext_resource type="PackedScene" uid="uid://c66t1xe1vqjjt" path="res://Scenes/Objects/stage_director.tscn" id="4_stagedirector"]
+[ext_resource type="PackedScene" uid="uid://kh2421a6sr" path="res://Scenes/Objects/player_spawn.tscn" id="5_playerspawn"]
+[ext_resource type="PackedScene" uid="uid://dcrq8khok3rtj" path="res://Scenes/Objects/animal.tscn" id="ext_animal"]
+[ext_resource type="PackedScene" uid="uid://brjpq448u265" path="res://Scenes/Objects/explosion_dust.tscn" id="ext_dust"]
+[ext_resource type="PackedScene" uid="uid://c54p8iaiuwv46" path="res://Scenes/Objects/piece.tscn" id="ext_piece"]
+[ext_resource type="Script" uid="uid://cbamk8jkpklce" path="res://Framework/Objects/PoolEntry.cs" id="ext_pool_entry"]
+[ext_resource type="PackedScene" uid="uid://bcackifoiva8k" path="res://Scenes/Objects/ring.tscn" id="ext_ring"]
+[ext_resource type="PackedScene" uid="uid://iungc3nwwsls" path="res://Scenes/Objects/score.tscn" id="ext_score"]
+[ext_resource type="PackedScene" uid="uid://bxgnkle0jvxla" path="res://Scenes/Objects/moto_bug_smoke.tscn" id="ext_smoke"]
+[ext_resource type="PackedScene" uid="uid://vvarhi05j5xu" path="res://Scenes/Objects/sparkle.tscn" id="ext_sparkle"]
+
+[sub_resource type="Resource" id="pool_score"]
+script = ExtResource("ext_pool_entry")
+Prefab = ExtResource("ext_score")
+
+[sub_resource type="Resource" id="pool_animal"]
+script = ExtResource("ext_pool_entry")
+Prefab = ExtResource("ext_animal")
+
+[sub_resource type="Resource" id="pool_dust"]
+script = ExtResource("ext_pool_entry")
+Prefab = ExtResource("ext_dust")
+
+[sub_resource type="Resource" id="pool_sparkle"]
+script = ExtResource("ext_pool_entry")
+Prefab = ExtResource("ext_sparkle")
+InitialCapacity = 16
+
+[sub_resource type="Resource" id="pool_piece"]
+script = ExtResource("ext_pool_entry")
+Prefab = ExtResource("ext_piece")
+InitialCapacity = 64
+
+[sub_resource type="Resource" id="pool_smoke"]
+script = ExtResource("ext_pool_entry")
+Prefab = ExtResource("ext_smoke")
+InitialCapacity = 16
+
+[sub_resource type="Resource" id="pool_ring"]
+script = ExtResource("ext_pool_entry")
+Prefab = ExtResource("ext_ring")
+InitialCapacity = 32
+
+[node name="rm_stage_template" type="Node2D" unique_id=2143188136 node_paths=PackedStringArray("SystemContainer", "ObjectsContainer")]
+script = ExtResource("0_room")
+RoomWidth = 1366
+RoomHeight = 768
+BackgroundColour = Color(0, 0, 0, 1)
+SystemContainer = NodePath("System")
+ObjectsContainer = NodePath("Objects")
+Pools = [SubResource("pool_score"), SubResource("pool_animal"), SubResource("pool_dust"), SubResource("pool_sparkle"), SubResource("pool_piece"), SubResource("pool_smoke"), SubResource("pool_ring")]
+
+[node name="System" type="Node2D" parent="." unique_id=1922703621]
+
+[node name="StageDirector" parent="System" unique_id=1102651577 instance=ExtResource("4_stagedirector")]
+position = Vector2(32, -32)
+
+[node name="Collision" type="Node2D" parent="." unique_id=294278805]
+z_index = -100
+
+[node name="Collision_Main" type="TileMapLayer" parent="Collision" unique_id=425782452]
+modulate = Color(1, 0.28627452, 0.85882354, 1)
+z_index = -200
+tile_map_data = PackedByteArray("AAAAABcAAAABAAAAAAABABcAAAABAAAAAAACABcAAAABAAAAAAADABcAAAABAAAAAAAEABcAAAABAAAAAAAFABcAAAABAAAAAAAGABcAAAABAAAAAAAHABcAAAABAAAAAAAIABcAAAABAAAAAAAJABcAAAABAAAAAAA=")
+tile_set = ExtResource("2_ts")
+
+[node name="Collision_A" type="TileMapLayer" parent="Collision" unique_id=1273157769]
+modulate = Color(1, 0, 0, 1)
+z_index = -300
+tile_set = ExtResource("2_ts")
+
+[node name="Collision_B" type="TileMapLayer" parent="Collision" unique_id=1528801743]
+modulate = Color(0.14117648, 0.28627452, 0.85882354, 1)
+z_index = -400
+tile_set = ExtResource("2_ts")
+
+[node name="Triggers" type="Node2D" parent="." unique_id=110595789]
+z_index = -600
+
+[node name="Water" type="Node2D" parent="." unique_id=1008422681]
+z_index = -700
+
+[node name="Objects" type="Node2D" parent="." unique_id=468068247]
+z_index = -800
+
+[node name="PlayerSpawn" parent="Objects" unique_id=978485590 instance=ExtResource("5_playerspawn")]
+position = Vector2(80, 368)
+
+[node name="Background" type="Node2D" parent="." unique_id=1127959929]
+z_index = -900

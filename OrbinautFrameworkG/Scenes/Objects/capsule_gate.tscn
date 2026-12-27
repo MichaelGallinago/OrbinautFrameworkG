@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://w215fkxgtrfn"]
+
+[ext_resource type="Script" uid="uid://bl5nxgua3lyyl" path="res://Framework/Objects/Capsule/CapsuleGate.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://pq3mxosg275y" path="res://Assets/Sprites/spr_capsule_gate/sprite_frames.tres" id="2_frames"]
+
+[node name="CapsuleGate" type="AnimatedSprite2D" unique_id=1234467235]
+z_index = -39
+use_parent_material = true
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

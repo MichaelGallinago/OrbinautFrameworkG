@@ -1,0 +1,33 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://b4ag6ekuuhgb7"]
+
+[ext_resource type="Texture2D" uid="uid://bunid17g527dy" path="res://Assets/Sprites/spr_knuckles_twirl/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://b8rgya4ftea5i" path="res://Assets/Sprites/spr_knuckles_twirl/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://cdstst3twv83g" path="res://Assets/Sprites/spr_knuckles_twirl/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://cp0d5r3ax6b1m" path="res://Assets/Sprites/spr_knuckles_twirl/frame_3.png" id="1_3"]
+[ext_resource type="Texture2D" uid="uid://3710dj50uxpf" path="res://Assets/Sprites/spr_knuckles_twirl/frame_4.png" id="1_4"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")
+CenterOffset = Vector2(0.5, 1.5)

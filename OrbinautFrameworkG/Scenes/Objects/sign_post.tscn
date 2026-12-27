@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://yaykmmuucbf"]
+
+[ext_resource type="Script" uid="uid://lnjj4j2mcqmv" path="res://Framework/Objects/SignPost/SignPostNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cmqs7yl7df05m" path="res://Assets/Sprites/spr_sign_post/sprite_frames.tres" id="2_base"]
+[ext_resource type="SpriteFrames" uid="uid://famxhsowdumm" path="res://Assets/Sprites/spr_sign_post_sonic/sprite_frames.tres" id="3_sonic"]
+[ext_resource type="SpriteFrames" uid="uid://buo5f47h5vv80" path="res://Assets/Sprites/spr_sign_post_tails/sprite_frames.tres" id="4_tails"]
+[ext_resource type="SpriteFrames" uid="uid://djciugjuywwev" path="res://Assets/Sprites/spr_sign_post_knuckles/sprite_frames.tres" id="5_knuckles"]
+[ext_resource type="SpriteFrames" uid="uid://dq1cmwtjuxbo1" path="res://Assets/Sprites/spr_sign_post_amy/sprite_frames.tres" id="6_amy"]
+[ext_resource type="AudioStream" uid="uid://bj0xb2nhvghkm" path="res://Assets/Sounds/snd_sign_post.wav" id="7_sound"]
+[ext_resource type="PackedScene" uid="uid://nx3txm44bfbo" path="res://Scenes/Objects/gui_results.tscn" id="8_results"]
+
+[node name="SignPost" type="AnimatedSprite2D" unique_id=277414208]
+z_index = -50
+sprite_frames = ExtResource("2_base")
+script = ExtResource("1_script")
+_sonicFrames = ExtResource("3_sonic")
+_tailsFrames = ExtResource("4_tails")
+_knucklesFrames = ExtResource("5_knuckles")
+_amyFrames = ExtResource("6_amy")
+_resultsPrefab = ExtResource("8_results")
+_sound = ExtResource("7_sound")
+BaseFrames = ExtResource("2_base")

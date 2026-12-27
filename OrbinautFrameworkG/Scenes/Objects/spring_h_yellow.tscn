@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dpxoxsai1dima"]
+
+[ext_resource type="Script" uid="uid://c4mnlg8pug6kh" path="res://Framework/Objects/Spring/SpringNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dcgbbyhcf00ge" path="res://Assets/Sprites/spr_spring_h_yellow/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://cudikfrn6ihws" path="res://Assets/Sounds/snd_spring.wav" id="3_sound"]
+
+[node name="SpringHYellow" type="AnimatedSprite2D" unique_id=70540835]
+z_index = -60
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(8, 0)
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-8, -14, 16, 28)
+Sound = ExtResource("3_sound")

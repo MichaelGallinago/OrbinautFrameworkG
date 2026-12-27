@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://c27k4qqxlq71t"]
+
+[ext_resource type="Script" uid="uid://dde6ctra26hmn" path="res://Framework/Rooms/StageDirectors/StageDirectorTsz.cs" id="1_tsz"]
+[ext_resource type="AudioStream" uid="uid://denw4dagsbu2a" path="res://Assets/Sounds/snd_bgm_tsz.wav" id="2_bgm"]
+[ext_resource type="Texture2D" uid="uid://5a54ayukj2xq" path="res://Assets/Sprites/spr_pal_player/frame_0.png" id="5_pal_player"]
+[ext_resource type="Texture2D" uid="uid://dos7jx5tddtac" path="res://Assets/Sprites/spr_pal_player_tsz_b/frame_0.png" id="6_pal_player_b"]
+[ext_resource type="Texture2D" uid="uid://dn2l5qr1owqyd" path="res://Assets/Sprites/spr_pal_tsz_level_a/frame_0.png" id="7_pal_level_a"]
+[ext_resource type="Texture2D" uid="uid://b3e7of5xn83xx" path="res://Assets/Sprites/spr_pal_tsz_level_b/frame_0.png" id="8_pal_level_b"]
+[ext_resource type="Texture2D" uid="uid://d2qb1wo87sfqj" path="res://Assets/Sprites/spr_pal_tsz_objects_b/frame_0.png" id="9_pal_obj_b"]
+[ext_resource type="Shader" uid="uid://b7pl1t0a4mpw0" path="res://Assets/Shaders/palette_multimap_shader.tres" id="10_pal_shader"]
+[ext_resource type="Shader" uid="uid://drpxjvuofppgq" path="res://Assets/Shaders/screen_deformation_shader.tres" id="11_deform_shader"]
+[ext_resource type="Shader" uid="uid://c2df0rm4t10na" path="res://Assets/Shaders/deformation_shader.tres" id="12_layer_deform_shader"]
+[ext_resource type="PackedScene" uid="uid://4ynvsnttuprd" path="res://Scenes/Objects/gui_hud.tscn" id="13_hud"]
+[ext_resource type="PackedScene" uid="uid://xif5wacfi8i1" path="res://Scenes/Objects/gui_title_card.tscn" id="14_title_card"]
+
+[node name="StageDirectorTsz" type="Node2D" unique_id=663057061]
+script = ExtResource("1_tsz")
+_bgmTrackTsz = ExtResource("2_bgm")
+_playerPalette = ExtResource("5_pal_player")
+_playerPaletteB = ExtResource("6_pal_player_b")
+_levelPaletteA = ExtResource("7_pal_level_a")
+_levelPaletteB = ExtResource("8_pal_level_b")
+_objectPaletteB = ExtResource("9_pal_obj_b")
+ScreenDeformationShader = ExtResource("11_deform_shader")
+LayerDeformationShader = ExtResource("12_layer_deform_shader")
+_hudPrefab = ExtResource("13_hud")
+_titleCardPrefab = ExtResource("14_title_card")
+NextStageScene = "uid://cjl52jwcm51b0"
+PaletteShader = ExtResource("10_pal_shader")

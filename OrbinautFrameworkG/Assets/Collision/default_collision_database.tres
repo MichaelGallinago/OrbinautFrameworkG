@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="CollisionDatabase" format=3 uid="uid://df4xpjeayqf63"]
+
+[ext_resource type="Script" uid="uid://kmpvl1qmv5vp" path="res://Framework/Collision/CollisionEntry.cs" id="1_entry"]
+[ext_resource type="Script" uid="uid://cu0tpiba2e6k7" path="res://Framework/Collision/CollisionDatabase.cs" id="2_db"]
+[ext_resource type="TileSet" uid="uid://birkxmd224voi" path="res://Assets/TileSets/ts_collision_default/tile_set.tres" id="3_ts_def"]
+[ext_resource type="Resource" uid="uid://cpub7nrc2tx8x" path="res://Assets/Collision/ts_collision_default.tres" id="4_data_def"]
+[ext_resource type="TileSet" uid="uid://bdowyi8ksjbvd" path="res://Assets/TileSets/ts_collision_s1/tile_set.tres" id="5_ts_s1"]
+[ext_resource type="Resource" uid="uid://m0y4vu1eqkwo" path="res://Assets/Collision/ts_collision_s1.tres" id="6_data_s1"]
+[ext_resource type="TileSet" uid="uid://b2p8jcnhrducy" path="res://Assets/TileSets/ts_collision_s2/tile_set.tres" id="7_ts_s2"]
+[ext_resource type="Resource" uid="uid://drihrhyagdqiw" path="res://Assets/Collision/ts_collision_s2.tres" id="8_data_s2"]
+[ext_resource type="TileSet" uid="uid://ctu2cdh27gwyd" path="res://Assets/TileSets/ts_collision_s3/tile_set.tres" id="9_ts_s3"]
+[ext_resource type="Resource" uid="uid://dorkwq2pygw1v" path="res://Assets/Collision/ts_collision_s3.tres" id="10_data_s3"]
+[ext_resource type="TileSet" uid="uid://bglnnsqk7dirr" path="res://Assets/TileSets/ts_collision_tsz/tile_set.tres" id="11_ts_tsz"]
+[ext_resource type="Resource" uid="uid://bbbb2kh30twf2" path="res://Assets/Collision/ts_collision_tsz.tres" id="12_data_tsz"]
+
+[sub_resource type="Resource" id="sub_1"]
+script = ExtResource("1_entry")
+TileSet = ExtResource("3_ts_def")
+Data = ExtResource("4_data_def")
+
+[sub_resource type="Resource" id="sub_2"]
+script = ExtResource("1_entry")
+TileSet = ExtResource("5_ts_s1")
+Data = ExtResource("6_data_s1")
+
+[sub_resource type="Resource" id="sub_3"]
+script = ExtResource("1_entry")
+TileSet = ExtResource("7_ts_s2")
+Data = ExtResource("8_data_s2")
+
+[sub_resource type="Resource" id="sub_4"]
+script = ExtResource("1_entry")
+TileSet = ExtResource("9_ts_s3")
+Data = ExtResource("10_data_s3")
+
+[sub_resource type="Resource" id="sub_5"]
+script = ExtResource("1_entry")
+TileSet = ExtResource("11_ts_tsz")
+Data = ExtResource("12_data_tsz")
+
+[resource]
+script = ExtResource("2_db")
+Entries = [SubResource("sub_1"), SubResource("sub_2"), SubResource("sub_3"), SubResource("sub_4"), SubResource("sub_5")]

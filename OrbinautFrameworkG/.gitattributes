@@ -1,0 +1,6 @@
+# Normalize EOL for text files; keep Godot-generated scene/resource files as LF.
+* text=auto eol=crlf
+*.tscn text eol=lf
+*.tres text eol=lf
+*.import text eol=lf
+*.uid text eol=lf

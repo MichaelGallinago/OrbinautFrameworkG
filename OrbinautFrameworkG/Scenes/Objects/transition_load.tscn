@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bgymb71x6ykj5"]
+
+[ext_resource type="Script" uid="uid://lm07h3pyyaa5" path="res://Framework/Objects/Transition/TransitionLoad.cs" id="1_tl"]
+
+[node name="TransitionLoad" type="AnimatedSprite2D" unique_id=84033635]
+visible = false
+script = ExtResource("1_tl")

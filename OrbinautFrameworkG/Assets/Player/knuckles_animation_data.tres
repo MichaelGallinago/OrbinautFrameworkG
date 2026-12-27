@@ -1,0 +1,60 @@
+[gd_resource type="Resource" format=3 uid="uid://bh26meakmu18l"]
+
+[ext_resource type="Script" uid="uid://c60624hs0irlk" path="res://Framework/Player/Animation/KnucklesAnimationData.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dk3rbxh7twfd7" path="res://Assets/Sprites/spr_knuckles_idle/sprite_frames.tres" id="2_idle"]
+[ext_resource type="SpriteFrames" uid="uid://ci0ya8avtsbhr" path="res://Assets/Sprites/spr_knuckles_wait/sprite_frames.tres" id="3_wait"]
+[ext_resource type="SpriteFrames" uid="uid://dlarjbjxpoxx2" path="res://Assets/Sprites/spr_knuckles_walk/sprite_frames.tres" id="4_walk"]
+[ext_resource type="SpriteFrames" uid="uid://bf454sg3hc8dp" path="res://Assets/Sprites/spr_knuckles_run/sprite_frames.tres" id="5_run"]
+[ext_resource type="SpriteFrames" uid="uid://cv77h1hcs1wwj" path="res://Assets/Sprites/spr_knuckles_spin/sprite_frames.tres" id="6_spin"]
+[ext_resource type="SpriteFrames" uid="uid://cjbm717hiwlec" path="res://Assets/Sprites/spr_knuckles_spin_dash/sprite_frames.tres" id="7_spin_dash"]
+[ext_resource type="SpriteFrames" uid="uid://dbfhm82617xri" path="res://Assets/Sprites/spr_knuckles_push/sprite_frames.tres" id="8_push"]
+[ext_resource type="SpriteFrames" uid="uid://cyyoac65oautw" path="res://Assets/Sprites/spr_knuckles_duck/sprite_frames.tres" id="9_duck"]
+[ext_resource type="SpriteFrames" uid="uid://dhgsf6fspb3uu" path="res://Assets/Sprites/spr_knuckles_look_up/sprite_frames.tres" id="10_look_up"]
+[ext_resource type="SpriteFrames" uid="uid://c5be45haq6qm1" path="res://Assets/Sprites/spr_knuckles_grab/sprite_frames.tres" id="11_grab"]
+[ext_resource type="SpriteFrames" uid="uid://cg08334rakm4b" path="res://Assets/Sprites/spr_knuckles_hurt/sprite_frames.tres" id="12_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://chrvhumk2i2rn" path="res://Assets/Sprites/spr_knuckles_death/sprite_frames.tres" id="13_death"]
+[ext_resource type="SpriteFrames" uid="uid://b2mi1sinix07k" path="res://Assets/Sprites/spr_knuckles_drown/sprite_frames.tres" id="14_drown"]
+[ext_resource type="SpriteFrames" uid="uid://dccl3djdugm08" path="res://Assets/Sprites/spr_knuckles_skid/sprite_frames.tres" id="15_skid"]
+[ext_resource type="SpriteFrames" uid="uid://dxgf6lehnscb8" path="res://Assets/Sprites/spr_knuckles_transform/sprite_frames.tres" id="16_transform"]
+[ext_resource type="SpriteFrames" uid="uid://dq7uibh4hr5sd" path="res://Assets/Sprites/spr_knuckles_breathe/sprite_frames.tres" id="17_breathe"]
+[ext_resource type="SpriteFrames" uid="uid://w4trmfnq88fr" path="res://Assets/Sprites/spr_knuckles_bounce/sprite_frames.tres" id="18_bounce"]
+[ext_resource type="SpriteFrames" uid="uid://b4ag6ekuuhgb7" path="res://Assets/Sprites/spr_knuckles_twirl/sprite_frames.tres" id="19_twirl"]
+[ext_resource type="SpriteFrames" uid="uid://p2fkblpn1ghv" path="res://Assets/Sprites/spr_knuckles_balance/sprite_frames.tres" id="20_balance"]
+[ext_resource type="SpriteFrames" uid="uid://0ovtflaqfg1w" path="res://Assets/Sprites/spr_knuckles_flip/sprite_frames.tres" id="21_flip"]
+[ext_resource type="SpriteFrames" uid="uid://tas5sidud4q4" path="res://Assets/Sprites/spr_knuckles_flip_flipped/sprite_frames.tres" id="22_flip_flipped"]
+[ext_resource type="SpriteFrames" uid="uid://c1gm3kucr8wvo" path="res://Assets/Sprites/spr_knuckles_glide/sprite_frames.tres" id="23_glide"]
+[ext_resource type="SpriteFrames" uid="uid://bdej5g1xrrsps" path="res://Assets/Sprites/spr_knuckles_glide_fall/sprite_frames.tres" id="24_glide_fall"]
+[ext_resource type="SpriteFrames" uid="uid://dvx8087ac6onu" path="res://Assets/Sprites/spr_knuckles_slide/sprite_frames.tres" id="25_slide"]
+[ext_resource type="SpriteFrames" uid="uid://diivcepismg3c" path="res://Assets/Sprites/spr_knuckles_climb/sprite_frames.tres" id="26_climb"]
+[ext_resource type="SpriteFrames" uid="uid://j2ba6umx1rrt" path="res://Assets/Sprites/spr_knuckles_climb_ledge/sprite_frames.tres" id="27_climb_ledge"]
+[ext_resource type="SpriteFrames" uid="uid://dsj6xyg4h2ajh" path="res://Assets/Sprites/spr_knuckles_act_clear/sprite_frames.tres" id="28_act_clear"]
+
+[resource]
+script = ExtResource("1_script")
+GlideFrames = ExtResource("23_glide")
+GlideFallFrames = ExtResource("24_glide_fall")
+SlideFrames = ExtResource("25_slide")
+ClimbFrames = ExtResource("26_climb")
+ClimbLedgeFrames = ExtResource("27_climb_ledge")
+IdleFrames = ExtResource("2_idle")
+WaitFrames = ExtResource("3_wait")
+WalkFrames = ExtResource("4_walk")
+RunFrames = ExtResource("5_run")
+SpinFrames = ExtResource("6_spin")
+SpinDashFrames = ExtResource("7_spin_dash")
+PushFrames = ExtResource("8_push")
+DuckFrames = ExtResource("9_duck")
+LookUpFrames = ExtResource("10_look_up")
+GrabFrames = ExtResource("11_grab")
+HurtFrames = ExtResource("12_hurt")
+DeathFrames = ExtResource("13_death")
+DrownFrames = ExtResource("14_drown")
+SkidFrames = ExtResource("15_skid")
+TransformFrames = ExtResource("16_transform")
+BreatheFrames = ExtResource("17_breathe")
+BounceFrames = ExtResource("18_bounce")
+TwirlFrames = ExtResource("19_twirl")
+BalanceFrames = ExtResource("20_balance")
+FlipFrames = ExtResource("21_flip")
+FlipFlippedFrames = ExtResource("22_flip_flipped")
+ActClearFrames = ExtResource("28_act_clear")

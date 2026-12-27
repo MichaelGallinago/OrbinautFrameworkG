@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dcrq8khok3rtj"]
+
+[ext_resource type="Script" uid="uid://e2oonwya0h5d" path="res://Framework/Objects/Animals/AnimalNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://eh4nc5lugn6j" path="res://Assets/Sprites/spr_animal_flicky/sprite_frames.tres" id="2_flicky"]
+[ext_resource type="SpriteFrames" uid="uid://cx0pos45k8vu8" path="res://Assets/Sprites/spr_animal_pocky/sprite_frames.tres" id="3_pocky"]
+[ext_resource type="SpriteFrames" uid="uid://cbtv6jrhpkqjk" path="res://Assets/Sprites/spr_animal_cucky/sprite_frames.tres" id="4_cucky"]
+[ext_resource type="SpriteFrames" uid="uid://ce6rcvey060cg" path="res://Assets/Sprites/spr_animal_pecky/sprite_frames.tres" id="5_pecky"]
+[ext_resource type="SpriteFrames" uid="uid://d11gmgmw3g1y8" path="res://Assets/Sprites/spr_animal_picky/sprite_frames.tres" id="6_picky"]
+[ext_resource type="SpriteFrames" uid="uid://dfbbat7xd5vue" path="res://Assets/Sprites/spr_animal_ricky/sprite_frames.tres" id="7_ricky"]
+[ext_resource type="SpriteFrames" uid="uid://cwxee53v3sb20" path="res://Assets/Sprites/spr_animal_rocky/sprite_frames.tres" id="8_rocky"]
+
+[node name="Animal" type="AnimatedSprite2D" unique_id=84916600]
+z_index = -70
+use_parent_material = true
+sprite_frames = ExtResource("2_flicky")
+script = ExtResource("1_script")
+_flickyFrames = ExtResource("2_flicky")
+_pockyFrames = ExtResource("3_pocky")
+_cuckyFrames = ExtResource("4_cucky")
+_peckyFrames = ExtResource("5_pecky")
+_pickyFrames = ExtResource("6_picky")
+_rickyFrames = ExtResource("7_ricky")
+_rockyFrames = ExtResource("8_rocky")

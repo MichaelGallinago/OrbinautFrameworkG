@@ -1,0 +1,44 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://b2pmbldso5qrf"]
+
+[ext_resource type="Texture2D" uid="uid://cvfwb2xliwnsn" path="res://Assets/Sprites/spr_giant_ring_flash/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://c4eew7n8jbsos" path="res://Assets/Sprites/spr_giant_ring_flash/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://y0a0l0lgd1ss" path="res://Assets/Sprites/spr_giant_ring_flash/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://bkl74x1glnb0v" path="res://Assets/Sprites/spr_giant_ring_flash/frame_3.png" id="1_3"]
+[ext_resource type="Texture2D" uid="uid://d2w6y0d5lq7sy" path="res://Assets/Sprites/spr_giant_ring_flash/frame_4.png" id="1_4"]
+[ext_resource type="Texture2D" uid="uid://kkfj1d0wgbni" path="res://Assets/Sprites/spr_giant_ring_flash/frame_5.png" id="1_5"]
+[ext_resource type="Texture2D" uid="uid://cugjhoyyymcqa" path="res://Assets/Sprites/spr_giant_ring_flash/frame_6.png" id="1_6"]
+[ext_resource type="Texture2D" uid="uid://drhake4ehndiu" path="res://Assets/Sprites/spr_giant_ring_flash/frame_7.png" id="1_7"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")

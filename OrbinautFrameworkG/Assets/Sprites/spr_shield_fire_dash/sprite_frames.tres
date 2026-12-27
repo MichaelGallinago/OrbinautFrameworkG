@@ -1,0 +1,57 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://pjin3fsdnh4g"]
+
+[ext_resource type="Texture2D" uid="uid://dmcyim1ikxiw2" path="res://Assets/Sprites/spr_shield_fire_dash/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://cgxekqygnemor" path="res://Assets/Sprites/spr_shield_fire_dash/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://c575rjtwu8xku" path="res://Assets/Sprites/spr_shield_fire_dash/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://3a5kgkktlwyt" path="res://Assets/Sprites/spr_shield_fire_dash/frame_3.png" id="1_3"]
+[ext_resource type="Texture2D" uid="uid://6g4jyk1jv3rk" path="res://Assets/Sprites/spr_shield_fire_dash/frame_4.png" id="1_4"]
+[ext_resource type="Texture2D" uid="uid://cxqw3rmssx81d" path="res://Assets/Sprites/spr_shield_fire_dash/frame_5.png" id="1_5"]
+[ext_resource type="Texture2D" uid="uid://wjggvnx2rfth" path="res://Assets/Sprites/spr_shield_fire_dash/frame_6.png" id="1_6"]
+[ext_resource type="Texture2D" uid="uid://cj2ahwby835fa" path="res://Assets/Sprites/spr_shield_fire_dash/frame_7.png" id="1_7"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")
+CenterOffset = Vector2(-8, 0)

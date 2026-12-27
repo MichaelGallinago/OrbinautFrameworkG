@@ -1,0 +1,155 @@
+<Project Sdk="Godot.NET.Sdk/4.8.0">
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <AssemblyName>OrbinautFrameworkG</AssemblyName>
+        <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+        <Nullable>enable</Nullable>
+        <InvariantGlobalization>true</InvariantGlobalization>
+        <EnableDynamicLoading>true</EnableDynamicLoading>
+        <RootNamespace/>
+
+        <!-- For 2dog and steam -->
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+        <EmitCompilerGeneratedFiles>false</EmitCompilerGeneratedFiles>
+        <CompilerGeneratedFilesOutputPath>Framework/Generated</CompilerGeneratedFilesOutputPath>
+        <ProjectPath>$(MSBuildProjectDirectory)</ProjectPath>
+        <DeterministicMath Condition="'$(DeterministicMath)' == ''">true</DeterministicMath>
+        <DefineConstants Condition="'$(DeterministicMath)' == 'true'">$(DefineConstants);DETERMINISTIC_MATH</DefineConstants>
+
+        <Version>1.0.0</Version>
+        <Authors>MichaelGallinago</Authors>
+        <Company>Orbinaut Team</Company>
+    </PropertyGroup>
+
+    <PropertyGroup>
+        <_IsWindowsArm64>false</_IsWindowsArm64>
+        <_IsWindowsArm64 Condition="'$(RuntimeIdentifier)' == 'win-arm64'">true</_IsWindowsArm64>
+        <_IsWindowsArm64 Condition="'$(RuntimeIdentifier)' == '' And '$(GodotTargetPlatform)' == 'windows' And $([System.String]::Copy('$(NETCoreSdkRuntimeIdentifier)').EndsWith('-arm64'))">true</_IsWindowsArm64>
+
+        <_IsWindowsX86>false</_IsWindowsX86>
+        <_IsWindowsX86 Condition="'$(RuntimeIdentifier)' == 'win-x86'">true</_IsWindowsX86>
+        <_IsWindowsX86 Condition="'$(RuntimeIdentifier)' == '' And '$(GodotTargetPlatform)' == 'windows' And $([System.String]::Copy('$(NETCoreSdkRuntimeIdentifier)').EndsWith('-x86'))">true</_IsWindowsX86>
+
+        <_IsLinuxArm64>false</_IsLinuxArm64>
+        <_IsLinuxArm64 Condition="'$(RuntimeIdentifier)' == 'linux-arm64'">true</_IsLinuxArm64>
+        <_IsLinuxArm64 Condition="'$(RuntimeIdentifier)' == '' And '$(GodotTargetPlatform)' == 'linuxbsd' And $([System.String]::Copy('$(NETCoreSdkRuntimeIdentifier)').EndsWith('-arm64'))">true</_IsLinuxArm64>
+
+        <_IsLinux32Bit>false</_IsLinux32Bit>
+        <_IsLinux32Bit Condition="'$(RuntimeIdentifier)' == 'linux-arm' Or '$(RuntimeIdentifier)' == 'linux-x86'">true</_IsLinux32Bit>
+        <_IsLinux32Bit Condition="'$(RuntimeIdentifier)' == '' And '$(GodotTargetPlatform)' == 'linuxbsd' And ($([System.String]::Copy('$(NETCoreSdkRuntimeIdentifier)').EndsWith('-arm')) Or $([System.String]::Copy('$(NETCoreSdkRuntimeIdentifier)').EndsWith('-x86')))">true</_IsLinux32Bit>
+
+        <_SteamTarget>None</_SteamTarget>
+        <_SteamTarget Condition="'$(GodotTargetPlatform)' == 'windows' And '$(_IsWindowsArm64)' != 'true' And '$(_IsWindowsX86)' != 'true'">Win64</_SteamTarget>
+        <_SteamTarget Condition="'$(GodotTargetPlatform)' == 'linuxbsd' And '$(_IsLinux32Bit)' != 'true'">Posix</_SteamTarget>
+        <_SteamTarget Condition="'$(GodotTargetPlatform)' == 'macos'">Posix</_SteamTarget>
+        <DefineConstants Condition="'$(_SteamTarget)' != 'None'">$(DefineConstants);ENABLE_STEAMWORKS</DefineConstants>
+    </PropertyGroup>
+
+    <Import Project="..\Release.props" Condition="'$(Configuration)' != 'Debug'"/>
+
+    <ItemGroup>
+        <Compile Remove="obj\**"/>
+        <EmbeddedResource Remove="obj\**"/>
+        <Compile Remove="bin\**"/>
+        <EmbeddedResource Remove="bin\**"/>
+        <Compile Remove="android\**"/>
+        <EmbeddedResource Remove="android\**"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="ErrorProne.NET.CoreAnalyzers">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+        <PackageReference Include="ZLinq"/>
+        <PackageReference Include="ZLinq.Godot"/>
+        <PackageReference Include="2dog.godotsharp" Condition="'$(Configuration)' != 'ExportDebug' And '$(Configuration)' != 'ExportRelease'"/>
+        <PackageReference Include="2dog.godotsharp.editor" Condition="'$(Configuration)' == 'Debug' Or '$(Configuration)' == 'Editor'"/>
+    </ItemGroup>
+
+    <ItemGroup Condition="'$(_SteamTarget)' == 'Win64'">
+        <Reference Include="Facepunch.Steamworks.Win64">
+            <HintPath>..\ThirdParty\Steamworks\managed\Facepunch.Steamworks.Win64.dll</HintPath>
+        </Reference>
+    </ItemGroup>
+
+    <ItemGroup Condition="'$(_SteamTarget)' == 'Posix'">
+        <Reference Include="Facepunch.Steamworks.Posix">
+            <HintPath>..\ThirdParty\Steamworks\managed\Facepunch.Steamworks.Posix.dll</HintPath>
+        </Reference>
+    </ItemGroup>
+
+    <ItemGroup Condition="'$(_SteamTarget)' == 'Win64' And Exists('..\ThirdParty\Steamworks\native\win-x64\steam_api64.dll')">
+        <Content Include="..\ThirdParty\Steamworks\native\win-x64\steam_api64.dll" Link="steam_api64.dll">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+            <CopyToPublishDirectory>Never</CopyToPublishDirectory>
+        </Content>
+    </ItemGroup>
+
+    <ItemGroup Condition="'$(_SteamTarget)' == 'Posix' And '$(GodotTargetPlatform)' == 'linuxbsd' And '$(_IsLinuxArm64)' != 'true' And Exists('..\ThirdParty\Steamworks\native\linux-x64\libsteam_api.so')">
+        <Content Include="..\ThirdParty\Steamworks\native\linux-x64\libsteam_api.so" Link="libsteam_api.so">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+            <CopyToPublishDirectory>Never</CopyToPublishDirectory>
+        </Content>
+    </ItemGroup>
+
+    <ItemGroup Condition="'$(_SteamTarget)' == 'Posix' And '$(GodotTargetPlatform)' == 'linuxbsd' And '$(_IsLinuxArm64)' == 'true' And Exists('..\ThirdParty\Steamworks\native\linux-arm64\libsteam_api.so')">
+        <Content Include="..\ThirdParty\Steamworks\native\linux-arm64\libsteam_api.so" Link="libsteam_api.so">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+            <CopyToPublishDirectory>Never</CopyToPublishDirectory>
+        </Content>
+    </ItemGroup>
+
+    <ItemGroup Condition="'$(GodotTargetPlatform)' == 'macos' And Exists('..\ThirdParty\Steamworks\native\osx\libsteam_api.dylib')">
+        <Content Include="..\ThirdParty\Steamworks\native\osx\libsteam_api.dylib" Link="libsteam_api.dylib">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+            <CopyToPublishDirectory>Never</CopyToPublishDirectory>
+        </Content>
+    </ItemGroup>
+
+    <PropertyGroup>
+        <GeneratedPath>Framework\Generated</GeneratedPath>
+        <LocGenProject>$(MSBuildProjectDirectory)\..\LocalizationGenerator\LocalizationGenerator.csproj</LocGenProject>
+        <LocGenDll>$(MSBuildProjectDirectory)\..\LocalizationGenerator\bin\$(Configuration)\$(GlobalTargetFramework)\LocalizationGenerator.dll</LocGenDll>
+        <LocGenOutput>$(MSBuildProjectDirectory)\$(GeneratedPath)\Localization</LocGenOutput>
+        <GameObjectExportGenProject>$(MSBuildProjectDirectory)\..\GameObjectExportGenerator\GameObjectExportGenerator.csproj</GameObjectExportGenProject>
+        <GameObjectExportGenDll>$(MSBuildProjectDirectory)\..\GameObjectExportGenerator\bin\$(Configuration)\$(GlobalTargetFramework)\GameObjectExportGenerator.dll</GameObjectExportGenDll>
+        <GameObjectExportGenOutput>$(MSBuildProjectDirectory)\$(GeneratedPath)\GameObjects</GameObjectExportGenOutput>
+        <!-- properties 2dog hosts need -->
+        <DefineConstants>$(DefineConstants);TWODOG_WEB_BOOT</DefineConstants>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="$(LocGenProject)" ReferenceOutputAssembly="false" Private="false" GlobalPropertiesToRemove="RuntimeIdentifier;SelfContained"/>
+        <ProjectReference Include="$(GameObjectExportGenProject)" ReferenceOutputAssembly="false" Private="false" GlobalPropertiesToRemove="RuntimeIdentifier;SelfContained"/>
+        <ProjectReference Include="..\GameObjectGenerator\GameObjectGenerator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false"/>
+        <ProjectReference Include="..\ShaderParamGenerator\ShaderParamGenerator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false"/>
+        <AdditionalFiles Include="Assets\Shaders\*.tres"/>
+        <AdditionalFiles Include="Assets\Shaders\*.gdshader"/>
+        <ResxFile Include="Strings\**\*.resx"/>
+        <GameObjectSourceFile Include="Framework\**\*.cs" Exclude="Framework\Generated\**\*.cs"/>
+    </ItemGroup>
+
+    <Target Name="GenerateLocalization" BeforeTargets="IncludeLocalization" Condition="'$(DesignTimeBuild)' != 'true'" Inputs="@(ResxFile);$(LocGenDll)" Outputs="$(LocGenOutput)\Loc.g.cs;$(MSBuildProjectDirectory)\Strings\Strings.csv">
+        <Exec Command="dotnet exec &quot;$(LocGenDll)&quot; --project &quot;$(MSBuildProjectDirectory)&quot;"/>
+    </Target>
+
+    <Target Name="IncludeLocalization" BeforeTargets="BeforeCompile" DependsOnTargets="GenerateLocalization">
+        <ItemGroup>
+            <Compile Remove="$(GeneratedPath)\Localization\Loc.g.cs;$(LocGenOutput)\Loc.g.cs"/>
+            <Compile Include="$(GeneratedPath)\Localization\Loc.g.cs" Condition="Exists('$(LocGenOutput)\Loc.g.cs')"/>
+        </ItemGroup>
+    </Target>
+
+    <Target Name="GenerateGameObjectExports" BeforeTargets="IncludeGameObjectExports" Condition="'$(DesignTimeBuild)' != 'true'" Inputs="@(GameObjectSourceFile);$(GameObjectExportGenDll)" Outputs="$(GameObjectExportGenOutput)\GameObjectExports.g.cs">
+        <Exec Command="dotnet exec &quot;$(GameObjectExportGenDll)&quot; --project &quot;$(MSBuildProjectDirectory)&quot;"/>
+    </Target>
+
+    <Target Name="IncludeGameObjectExports" BeforeTargets="BeforeCompile" DependsOnTargets="GenerateGameObjectExports">
+        <ItemGroup>
+            <Compile Remove="$(GeneratedPath)\GameObjects\GameObjectExports.g.cs;$(GameObjectExportGenOutput)\GameObjectExports.g.cs"/>
+            <Compile Include="$(GeneratedPath)\GameObjects\GameObjectExports.g.cs" Condition="Exists('$(GameObjectExportGenOutput)\GameObjectExports.g.cs')"/>
+        </ItemGroup>
+    </Target>
+</Project>

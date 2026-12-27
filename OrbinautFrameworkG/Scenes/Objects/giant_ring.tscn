@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bnmcuax443ua2"]
+
+[ext_resource type="Script" uid="uid://dpn30vcnnkbem" path="res://Framework/Objects/GiantRing/GiantRingNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cotxs0qc1d2cf" path="res://Assets/Sprites/spr_giant_ring/sprite_frames.tres" id="2_frames"]
+[ext_resource type="SpriteFrames" uid="uid://b2pmbldso5qrf" path="res://Assets/Sprites/spr_giant_ring_flash/sprite_frames.tres" id="3_flash"]
+[ext_resource type="AudioStream" uid="uid://bhuccmudnt2nd" path="res://Assets/Sounds/snd_ring_giant.wav" id="4_ring"]
+[ext_resource type="AudioStream" uid="uid://b8kv6tew7e4m8" path="res://Assets/Sounds/snd_warp_enter.wav" id="5_warp"]
+
+[node name="GiantRing" type="AnimatedSprite2D" unique_id=742881777]
+z_index = -30
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-8, -16, 16, 32)
+_frames = ExtResource("2_frames")
+_flashFrames = ExtResource("3_flash")
+_ringSound = ExtResource("4_ring")
+_warpSound = ExtResource("5_warp")

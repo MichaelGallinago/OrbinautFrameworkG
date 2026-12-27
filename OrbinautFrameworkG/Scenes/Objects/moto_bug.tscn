@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bhtkhajy52moc"]
+
+[ext_resource type="Script" uid="uid://bbwigevmla6e" path="res://Framework/Objects/MotoBug/MotoBugNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://bx4f8sjprs5vt" path="res://Assets/Sprites/spr_moto_bug/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://cbrn5k6vdh38c" path="res://Assets/Sounds/snd_destroy.wav" id="3_destroy"]
+
+[node name="MotoBug" type="AnimatedSprite2D" unique_id=1769508750]
+z_index = -50
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(0, 0.5)
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-20, -14, 40, 28)
+DestroySound = ExtResource("3_destroy")

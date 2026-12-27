@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://d3y3tmdk758qh"]
+
+[ext_resource type="Script" uid="uid://cecv6fcdjmsu7" path="res://Framework/Objects/Water/WaterfallSound.cs" id="1_script"]
+[ext_resource type="AudioStream" uid="uid://b36t7u4jbxec5" path="res://Assets/Sounds/snd_waterfall.wav" id="2_sound"]
+
+[node name="WaterfallSound" type="Node2D" unique_id=1051411530]
+script = ExtResource("1_script")
+_sound = ExtResource("2_sound")

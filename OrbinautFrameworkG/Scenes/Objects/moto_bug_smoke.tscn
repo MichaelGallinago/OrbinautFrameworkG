@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bxgnkle0jvxla"]
+
+[ext_resource type="Script" uid="uid://cd502flm225bg" path="res://Framework/Objects/MotoBug/MotoBugSmoke.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://1xbxiv00jndd" path="res://Assets/Sprites/spr_moto_bug_smoke/sprite_frames.tres" id="2_frames"]
+
+[node name="MotoBugSmoke" type="AnimatedSprite2D" unique_id=583833140]
+z_index = -51
+use_parent_material = true
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

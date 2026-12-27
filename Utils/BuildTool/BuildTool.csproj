@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>$(GlobalTargetFramework)</TargetFramework>
+        <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+        <Nullable>enable</Nullable>
+        <RootNamespace>BuildTool</RootNamespace>
+        <AssemblyName>BuildTool</AssemblyName>
+        <IsPackable>false</IsPackable>
+        <PublishAot>false</PublishAot>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Remove="obj\**"/>
+        <EmbeddedResource Remove="obj\**"/>
+        <Compile Remove="bin\**"/>
+        <EmbeddedResource Remove="bin\**"/>
+    </ItemGroup>
+</Project>

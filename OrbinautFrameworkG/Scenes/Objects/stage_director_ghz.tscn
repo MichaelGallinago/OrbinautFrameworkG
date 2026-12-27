@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ci3frkp6m0njc"]
+
+[ext_resource type="Script" uid="uid://bhp1uy7jxiika" path="res://Framework/Rooms/StageDirectors/StageDirectorGhz.cs" id="1_ghz"]
+[ext_resource type="AudioStream" uid="uid://d3q66shwo6xnx" path="res://Assets/Sounds/snd_bgm_ghz.wav" id="2_bgm"]
+[ext_resource type="Texture2D" uid="uid://5a54ayukj2xq" path="res://Assets/Sprites/spr_pal_player/frame_0.png" id="5_pal_player"]
+[ext_resource type="Texture2D" uid="uid://b7pud0p8cs55" path="res://Assets/Sprites/spr_pal_ghz_level/frame_0.png" id="6_pal_level"]
+[ext_resource type="Shader" uid="uid://b7pl1t0a4mpw0" path="res://Assets/Shaders/palette_multimap_shader.tres" id="7_pal_shader"]
+[ext_resource type="PackedScene" uid="uid://4ynvsnttuprd" path="res://Scenes/Objects/gui_hud.tscn" id="8_hud"]
+[ext_resource type="PackedScene" uid="uid://xif5wacfi8i1" path="res://Scenes/Objects/gui_title_card.tscn" id="9_title_card"]
+
+[node name="StageDirectorGhz" type="Node2D" unique_id=1918260103]
+script = ExtResource("1_ghz")
+_bgmTrackGhz = ExtResource("2_bgm")
+_playerPalette = ExtResource("5_pal_player")
+_levelPalette = ExtResource("6_pal_level")
+_hudPrefab = ExtResource("8_hud")
+_titleCardPrefab = ExtResource("9_title_card")
+NextStageScene = "uid://b8aqiy838ua17"
+PaletteShader = ExtResource("7_pal_shader")

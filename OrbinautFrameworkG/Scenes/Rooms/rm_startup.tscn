@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cb75dj14lfx4"]
+
+[ext_resource type="Script" uid="uid://or7w50kjse7v" path="res://Framework/Rooms/Room.cs" id="1_room"]
+
+[node name="rm_startup" type="Node2D" unique_id=1902014232 node_paths=PackedStringArray("SystemContainer")]
+script = ExtResource("1_room")
+RoomWidth = 424
+RoomHeight = 240
+BackgroundColour = Color(0, 0, 0, 1)
+SystemContainer = NodePath("System")
+
+[node name="System" type="Node2D" parent="." unique_id=665169737]
+
+[node name="Background" type="Node2D" parent="." unique_id=1372975231]
+z_index = -100

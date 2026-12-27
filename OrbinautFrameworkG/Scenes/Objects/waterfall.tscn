@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://s2vlc4o6bfol"]
+
+[ext_resource type="Script" uid="uid://bmseikvlxv6ga" path="res://Framework/Objects/Water/Waterfall.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://bibejefhixcnh" path="res://Assets/Sprites/spr_waterfall_alpha/sprite_frames.tres" id="2_alpha"]
+[ext_resource type="SpriteFrames" uid="uid://bd41gj1n2gwne" path="res://Assets/Sprites/spr_waterfall/sprite_frames.tres" id="3_normal"]
+
+[node name="Waterfall" type="AnimatedSprite2D" unique_id=1536833686]
+z_index = -50
+z_as_relative = false
+sprite_frames = ExtResource("2_alpha")
+script = ExtResource("1_script")
+_alphaFrames = ExtResource("2_alpha")
+_normalFrames = ExtResource("3_normal")

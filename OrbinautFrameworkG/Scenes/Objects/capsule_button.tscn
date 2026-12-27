@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://7jvxjnen6rx0"]
+
+[ext_resource type="Script" uid="uid://pyshlibbop03" path="res://Framework/Objects/Capsule/CapsuleButton.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://chjw4trb8n62j" path="res://Assets/Sprites/spr_capsule_button/sprite_frames.tres" id="2_frames"]
+
+[node name="CapsuleButton" type="AnimatedSprite2D" unique_id=2061865805]
+z_index = -41
+use_parent_material = true
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

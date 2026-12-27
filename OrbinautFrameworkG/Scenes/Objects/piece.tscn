@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c54p8iaiuwv46"]
+
+[ext_resource type="Script" uid="uid://cmgxs7f5tfo7e" path="res://Framework/Objects/Piece/PieceNode.cs" id="1_script"]
+
+[node name="Piece" type="Node2D" unique_id=1921698094 node_paths=PackedStringArray("_sprite")]
+use_parent_material = true
+script = ExtResource("1_script")
+_sprite = NodePath("Sprite")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1921698095]

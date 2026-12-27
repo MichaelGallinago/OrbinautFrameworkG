@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ctg8ogh71rg2t"]
+
+[ext_resource type="Script" uid="uid://cdvslrpvawxhd" path="res://Framework/Objects/Continue/ContinueSonic.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://hkk6dtqf30yu" path="res://Assets/Sprites/spr_sonic_continue/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://c0xj15qt6ioy3" path="res://Assets/Sounds/snd_spin_charge.wav" id="3_sound"]
+[ext_resource type="Resource" uid="uid://cvos6nunxhqme" path="res://Assets/Player/sonic_animation_data.tres" id="4_anim"]
+
+[node name="ContinueSonic" type="AnimatedSprite2D" unique_id=1297638960]
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+_animations = ExtResource("4_anim")
+_spinChargeSound = ExtResource("3_sound")

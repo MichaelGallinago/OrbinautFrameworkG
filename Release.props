@@ -1,0 +1,65 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <ItemGroup>
+        <Compile Remove="**\Tool\**\*.cs" />
+        <Compile Remove="**\*Tool.cs" />
+    </ItemGroup>
+
+    <PropertyGroup>
+        <_HostIsArm64 Condition="$([System.String]::Copy('$(NETCoreSdkRuntimeIdentifier)').EndsWith('-arm64'))">true</_HostIsArm64>
+        <_HostIsX64 Condition="$([System.String]::Copy('$(NETCoreSdkRuntimeIdentifier)').EndsWith('-x64'))">true</_HostIsX64>
+        <_HostIsX86 Condition="$([System.String]::Copy('$(NETCoreSdkRuntimeIdentifier)').EndsWith('-x86'))">true</_HostIsX86>
+        <_HostIsArm Condition="$([System.String]::Copy('$(NETCoreSdkRuntimeIdentifier)').EndsWith('-arm'))">true</_HostIsArm>
+        <_TargetIsArm64 Condition="$([System.String]::Copy('$(RuntimeIdentifier)').EndsWith('-arm64'))">true</_TargetIsArm64>
+        <_TargetIsX64 Condition="$([System.String]::Copy('$(RuntimeIdentifier)').EndsWith('-x64'))">true</_TargetIsX64>
+        <_TargetIsX86 Condition="$([System.String]::Copy('$(RuntimeIdentifier)').EndsWith('-x86'))">true</_TargetIsX86>
+        <_TargetIsArm Condition="$([System.String]::Copy('$(RuntimeIdentifier)').EndsWith('-arm'))">true</_TargetIsArm>
+        <_IsSameArchitecture Condition="'$(RuntimeIdentifier)' == ''">true</_IsSameArchitecture>
+        <_IsSameArchitecture Condition="'$(_HostIsArm64)' == 'true' And '$(_TargetIsArm64)' == 'true'">true</_IsSameArchitecture>
+        <_IsSameArchitecture Condition="'$(_HostIsX64)' == 'true' And '$(_TargetIsX64)' == 'true'">true</_IsSameArchitecture>
+        <_IsSameArchitecture Condition="'$(_HostIsX86)' == 'true' And '$(_TargetIsX86)' == 'true'">true</_IsSameArchitecture>
+        <_IsSameArchitecture Condition="'$(_HostIsArm)' == 'true' And '$(_TargetIsArm)' == 'true'">true</_IsSameArchitecture>
+        <_CanPublishWindowsX86FromX64 Condition="'$(_HostIsX64)' == 'true' And '$(_TargetIsX86)' == 'true'">true</_CanPublishWindowsX86FromX64>
+
+        <_CanPublishAot Condition="'$(GodotTargetPlatform)' == 'windows' And $([MSBuild]::IsOSPlatform('Windows')) And ('$(_IsSameArchitecture)' == 'true' Or '$(_CanPublishWindowsX86FromX64)' == 'true')">true</_CanPublishAot>
+        <_CanPublishAot Condition="'$(GodotTargetPlatform)' == 'linuxbsd' And $([MSBuild]::IsOSPlatform('Linux')) And '$(_IsSameArchitecture)' == 'true'">true</_CanPublishAot>
+        <_CanPublishAot Condition="'$(GodotTargetPlatform)' == 'macos' And $([MSBuild]::IsOSPlatform('OSX'))">true</_CanPublishAot>
+        <_CanPublishAot Condition="'$(GodotTargetPlatform)' == 'ios' And $([MSBuild]::IsOSPlatform('OSX'))">true</_CanPublishAot>
+        <PublishAot Condition="'$(PublishAot)' == '' And '$(_CanPublishAot)' == 'true'">true</PublishAot>
+        <PublishAot Condition="'$(PublishAot)' == ''">false</PublishAot>
+
+        <PublishTrimmed Condition="'$(PublishAot)' == 'true'">true</PublishTrimmed>
+        <PublishTrimmed Condition="'$(PublishAot)' != 'true'">false</PublishTrimmed>
+        <SelfContained>true</SelfContained>
+        <IlcFoldIdenticalMethodBodies>true</IlcFoldIdenticalMethodBodies>
+        <DebugType>none</DebugType>
+        <StackTraceSupport>false</StackTraceSupport>
+        <OptimizationPreference>Size</OptimizationPreference>
+        <InvariantGlobalization>true</InvariantGlobalization>
+        <UseSystemResourceKeys>true</UseSystemResourceKeys>
+        <EventSourceSupport>false</EventSourceSupport>
+        <HttpActivityPropagationSupport>false</HttpActivityPropagationSupport>
+        <DebuggerSupport>false</DebuggerSupport>
+        <MetadataUpdaterSupport>false</MetadataUpdaterSupport>
+        <EnableUnsafeBinaryFormatterSerialization>false</EnableUnsafeBinaryFormatterSerialization>
+        <EnableUnsafeUTF7Encoding>false</EnableUnsafeUTF7Encoding>
+        <IlcGenerateCompleteTypeMetadata>false</IlcGenerateCompleteTypeMetadata>
+        <IlcTrimReflection>true</IlcTrimReflection>
+        <IlcDisableUnhandledExceptionExperience>true</IlcDisableUnhandledExceptionExperience>
+        <TrimMode Condition="'$(PublishAot)' == 'true'">full</TrimMode>
+
+        <IlcGenerateMstatFile>true</IlcGenerateMstatFile>
+        <IlcGenerateDgmlFile>true</IlcGenerateDgmlFile>
+        <IlcGenerateMapFile>true</IlcGenerateMapFile>
+        <IlcDumpGeneratedIL>true</IlcDumpGeneratedIL>
+        <IlcTreatWarningsAsErrors>false</IlcTreatWarningsAsErrors>
+        <NoWarn>$(NoWarn);IL2026;IL2104;IL3000;IL3053</NoWarn>
+    </PropertyGroup>
+
+    <ItemGroup Condition="'$(PublishAot)' == 'true'">
+        <!-- Root the assemblies to avoid trimming. -->
+        <TrimmerRootDescriptor Include="$(MSBuildThisFileDirectory)TrimmerRoots.xml" />
+        <TrimmerRootAssembly Include="$(TargetName)" />
+        <TrimmerRootAssembly Include="Facepunch.Steamworks.Win64" Condition="'$(_SteamTarget)' == 'Win64'" />
+        <TrimmerRootAssembly Include="Facepunch.Steamworks.Posix" Condition="'$(_SteamTarget)' == 'Posix'" />
+    </ItemGroup>
+</Project>

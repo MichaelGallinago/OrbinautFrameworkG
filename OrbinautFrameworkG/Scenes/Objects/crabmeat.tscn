@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dhd6c2wvkl3uq"]
+
+[ext_resource type="Script" uid="uid://b4d8imcxffu87" path="res://Framework/Objects/Crabmeat/CrabmeatNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://evhvai0uvdcr" path="res://Assets/Sprites/spr_crabmeat_idle/sprite_frames.tres" id="2_idle"]
+[ext_resource type="SpriteFrames" uid="uid://bl6mkf3ptbqhv" path="res://Assets/Sprites/spr_crabmeat_move/sprite_frames.tres" id="3_move"]
+[ext_resource type="SpriteFrames" uid="uid://dm6h48ff5p2uv" path="res://Assets/Sprites/spr_crabmeat_move_angled/sprite_frames.tres" id="4_move_angled"]
+[ext_resource type="SpriteFrames" uid="uid://xgrjsdm1advw" path="res://Assets/Sprites/spr_crabmeat_fire/sprite_frames.tres" id="5_fire"]
+[ext_resource type="AudioStream" uid="uid://cbrn5k6vdh38c" path="res://Assets/Sounds/snd_destroy.wav" id="6_destroy"]
+[ext_resource type="PackedScene" uid="uid://gjw73vypdjxr" path="res://Scenes/Objects/crabmeat_projectile.tscn" id="7_proj"]
+
+[node name="Crabmeat" type="AnimatedSprite2D" unique_id=1701598259]
+z_index = -30
+sprite_frames = ExtResource("2_idle")
+offset = Vector2(0, -3)
+script = ExtResource("1_script")
+_idleFrames = ExtResource("2_idle")
+_moveFrames = ExtResource("3_move")
+_moveAngledFrames = ExtResource("4_move_angled")
+_fireFrames = ExtResource("5_fire")
+_projectilePrefab = ExtResource("7_proj")
+BoundsMode = 1
+BoundsLocal = Rect2(-16, -17, 32, 33)
+DestroySound = ExtResource("6_destroy")

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bc1xu1xfsph0m"]
+
+[ext_resource type="Script" uid="uid://bmndiyvwla7ip" path="res://Framework/Player/Effects/SkidDust.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://bd5gmme8cwg7q" path="res://Assets/Sprites/spr_skid_dust/sprite_frames.tres" id="2_frames"]
+
+[node name="SkidDust" type="AnimatedSprite2D" unique_id=892369284]
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

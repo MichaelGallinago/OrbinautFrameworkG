@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://drb30s1jqgbbp"]
+
+[ext_resource type="Script" uid="uid://dcdeidwi05ynl" path="res://Framework/Objects/Gui/GuiPause.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dhq5uqresty15" path="res://Assets/Sprites/spr_gui_pause/sprite_frames.tres" id="2_pause"]
+[ext_resource type="SpriteFrames" uid="uid://k1fwlsiogc74" path="res://Assets/Sprites/spr_gui_pause_selection/sprite_frames.tres" id="3_selection"]
+[ext_resource type="AudioStream" uid="uid://cmx4vh4j4d140" path="res://Assets/Sounds/snd_bumper.wav" id="4_bumper"]
+[ext_resource type="AudioStream" uid="uid://bw43hj0cwxelq" path="res://Assets/Sounds/snd_beep.wav" id="5_beep"]
+[ext_resource type="AudioStream" uid="uid://dm0e4sjtuc4gf" path="res://Assets/Sounds/snd_star_post.wav" id="6_resume"]
+[ext_resource type="AudioStream" uid="uid://8ik380efyoth" path="res://Assets/Sounds/snd_fail.wav" id="7_fail"]
+
+[node name="GuiPause" type="Node2D" unique_id=1817365437 node_paths=PackedStringArray("_pauseIcon", "_selectionIcon")]
+z_as_relative = false
+script = ExtResource("1_script")
+_pauseIcon = NodePath("PauseIcon")
+_selectionIcon = NodePath("SelectionIcon")
+_pauseFrames = ExtResource("2_pause")
+_selectionFrames = ExtResource("3_selection")
+_bumperSound = ExtResource("4_bumper")
+_beepSound = ExtResource("5_beep")
+_resumeSound = ExtResource("6_resume")
+_failSound = ExtResource("7_fail")
+
+[node name="PauseIcon" type="Sprite2D" parent="." unique_id=1652132023]
+
+[node name="SelectionIcon" type="Sprite2D" parent="." unique_id=1320472680]

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bn5ggowi0mu2x"]
+
+[ext_resource type="Script" uid="uid://d0mkua71cpuy8" path="res://Framework/Objects/Continue/ContinueIcon.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cy2rcdtntv6yn" path="res://Assets/Sprites/spr_gui_continue_sonic/sprite_frames.tres" id="2_sonic"]
+[ext_resource type="SpriteFrames" uid="uid://5ql53wbuve0a" path="res://Assets/Sprites/spr_gui_continue_tails/sprite_frames.tres" id="3_tails"]
+[ext_resource type="SpriteFrames" uid="uid://bkjigjjhgtoga" path="res://Assets/Sprites/spr_gui_continue_knuckles/sprite_frames.tres" id="4_knux"]
+[ext_resource type="SpriteFrames" uid="uid://b7y1qrytuqoo3" path="res://Assets/Sprites/spr_gui_continue_amy/sprite_frames.tres" id="5_amy"]
+
+[node name="ContinueIcon" type="AnimatedSprite2D" unique_id=647968399]
+script = ExtResource("1_script")
+SonicFrames = ExtResource("2_sonic")
+TailsFrames = ExtResource("3_tails")
+KnucklesFrames = ExtResource("4_knux")
+AmyFrames = ExtResource("5_amy")

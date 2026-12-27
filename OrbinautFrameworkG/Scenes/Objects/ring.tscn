@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bcackifoiva8k"]
+
+[ext_resource type="Script" uid="uid://ug4a5cy032qx" path="res://Framework/Objects/Ring/RingNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://crxlvpn266v86" path="res://Assets/Sprites/spr_ring/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://cb01tn8ysysry" path="res://Assets/Sounds/snd_ring_right.wav" id="3_ring_right"]
+[ext_resource type="AudioStream" uid="uid://bupywhm05rk52" path="res://Assets/Sounds/snd_ring_left.wav" id="4_ring_left"]
+
+[node name="Ring" type="AnimatedSprite2D" unique_id=495033568]
+z_index = -10
+use_parent_material = true
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-6, -6, 12, 12)
+_ringRightSound = ExtResource("3_ring_right")
+_ringLeftSound = ExtResource("4_ring_left")

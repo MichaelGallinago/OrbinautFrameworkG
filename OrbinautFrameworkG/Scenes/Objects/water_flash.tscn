@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dy2h6htiqqp8"]
+
+[ext_resource type="Script" uid="uid://dlfxpfhnjsj2f" path="res://Framework/Objects/Water/WaterFlash.cs" id="1_script"]
+
+[node name="WaterFlash" type="Node2D" unique_id=628288642]
+z_index = -15
+z_as_relative = false
+script = ExtResource("1_script")

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bdm4epe4pw5pb"]
+
+[ext_resource type="Script" uid="uid://bo5t6470j7s6r" path="res://Framework/Objects/Bridge/BridgeNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://bv528mdwj2q4r" path="res://Assets/Sprites/spr_bridge_ghz/sprite_frames.tres" id="2_frames"]
+
+[node name="BridgeGhz" type="Node2D" unique_id=203688892]
+z_index = -40
+use_parent_material = true
+script = ExtResource("1_script")
+Frames = ExtResource("2_frames")

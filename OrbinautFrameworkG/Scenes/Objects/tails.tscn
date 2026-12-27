@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://wgkabiamtedx"]
+
+[ext_resource type="Script" uid="uid://i3a2mio6w412" path="res://Framework/Player/Effects/Tails.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://c5w0cr3qn8h3v" path="res://Assets/Sprites/spr_tails_tail_idle/sprite_frames.tres" id="2_idle"]
+[ext_resource type="SpriteFrames" uid="uid://8qp86kjp2hu6" path="res://Assets/Sprites/spr_tails_tail_fly/sprite_frames.tres" id="3_fly"]
+[ext_resource type="SpriteFrames" uid="uid://cwpp68svjk83i" path="res://Assets/Sprites/spr_tails_tail/sprite_frames.tres" id="4_body"]
+
+[node name="Tails" type="Node2D" unique_id=1813721283 node_paths=PackedStringArray("Sprite")]
+script = ExtResource("1_script")
+_idleFrames = ExtResource("2_idle")
+_flyFrames = ExtResource("3_fly")
+_bodyFrames = ExtResource("4_body")
+Sprite = NodePath("Sprite")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1364265399]
+use_parent_material = true

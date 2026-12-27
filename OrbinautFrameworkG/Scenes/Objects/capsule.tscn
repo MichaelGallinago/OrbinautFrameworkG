@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://rjo5v7e33lt"]
+
+[ext_resource type="Script" uid="uid://bnbqpsq8r68ka" path="res://Framework/Objects/Capsule/CapsuleNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://c7gay60n2vcir" path="res://Assets/Sprites/spr_capsule/sprite_frames.tres" id="2_frames"]
+[ext_resource type="PackedScene" uid="uid://7jvxjnen6rx0" path="res://Scenes/Objects/capsule_button.tscn" id="3_button"]
+[ext_resource type="PackedScene" uid="uid://cgphsmck5o2ps" path="res://Scenes/Objects/capsule_lock.tscn" id="4_lock"]
+[ext_resource type="PackedScene" uid="uid://w215fkxgtrfn" path="res://Scenes/Objects/capsule_gate.tscn" id="5_gate"]
+[ext_resource type="AudioStream" uid="uid://cbrn5k6vdh38c" path="res://Assets/Sounds/snd_destroy.wav" id="6_sound"]
+[ext_resource type="PackedScene" uid="uid://nx3txm44bfbo" path="res://Scenes/Objects/gui_results.tscn" id="7_results"]
+
+[node name="Capsule" type="AnimatedSprite2D" unique_id=1832848800 node_paths=PackedStringArray("_capsuleButton", "_capsuleGate", "_capsuleLock")]
+z_index = -40
+use_parent_material = true
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(0, 1)
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-32, -24, 64, 48)
+_destroySound = ExtResource("6_sound")
+_capsuleButton = NodePath("CapsuleButton")
+_capsuleGate = NodePath("CapsuleGate")
+_capsuleLock = NodePath("CapsuleLock")
+_lockPrefab = ExtResource("4_lock")
+_gatePrefab = ExtResource("5_gate")
+_resultsPrefab = ExtResource("7_results")
+
+[node name="CapsuleButton" parent="." unique_id=341689325 instance=ExtResource("3_button")]
+z_index = -1
+position = Vector2(0, -39)
+
+[node name="CapsuleLock" parent="." unique_id=756884003 instance=ExtResource("4_lock")]
+z_index = 1
+position = Vector2(0, -23)
+
+[node name="CapsuleGate" parent="." unique_id=1661292006 instance=ExtResource("5_gate")]
+z_index = 1
+position = Vector2(0, -3)

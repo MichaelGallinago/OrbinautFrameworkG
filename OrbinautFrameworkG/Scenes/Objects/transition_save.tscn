@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://btq788wllw0yw"]
+
+[ext_resource type="Script" uid="uid://bqgwie3c7bkqq" path="res://Framework/Objects/Transition/TransitionSave.cs" id="1_script"]
+
+[node name="TransitionSave" type="Node2D" unique_id=1270711762]
+script = ExtResource("1_script")

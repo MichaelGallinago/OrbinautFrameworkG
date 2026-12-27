@@ -1,0 +1,65 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://70psyb4o64me"]
+
+[ext_resource type="Texture2D" uid="uid://djbbsujti70al" path="res://Assets/Sprites/spr_font_digits_alt/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://cgud3p2lhsinn" path="res://Assets/Sprites/spr_font_digits_alt/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://di733yey6evup" path="res://Assets/Sprites/spr_font_digits_alt/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://1jyubip4xnff" path="res://Assets/Sprites/spr_font_digits_alt/frame_3.png" id="1_3"]
+[ext_resource type="Texture2D" uid="uid://beqgogdi2hwid" path="res://Assets/Sprites/spr_font_digits_alt/frame_4.png" id="1_4"]
+[ext_resource type="Texture2D" uid="uid://dd2r1hc026p8u" path="res://Assets/Sprites/spr_font_digits_alt/frame_5.png" id="1_5"]
+[ext_resource type="Texture2D" uid="uid://d0fmbaw6nj42d" path="res://Assets/Sprites/spr_font_digits_alt/frame_6.png" id="1_6"]
+[ext_resource type="Texture2D" uid="uid://dohc1huy73qcm" path="res://Assets/Sprites/spr_font_digits_alt/frame_7.png" id="1_7"]
+[ext_resource type="Texture2D" uid="uid://barumuffau8rv" path="res://Assets/Sprites/spr_font_digits_alt/frame_8.png" id="1_8"]
+[ext_resource type="Texture2D" uid="uid://bpifgcqonxpmw" path="res://Assets/Sprites/spr_font_digits_alt/frame_9.png" id="1_9"]
+[ext_resource type="Texture2D" uid="uid://chiyb7aok0hnh" path="res://Assets/Sprites/spr_font_digits_alt/frame_10.png" id="1_10"]
+[ext_resource type="Texture2D" uid="uid://c1t1bd0c7rid0" path="res://Assets/Sprites/spr_font_digits_alt/frame_11.png" id="1_11"]
+[ext_resource type="Texture2D" uid="uid://dnt7egy3eepd8" path="res://Assets/Sprites/spr_font_digits_alt/frame_12.png" id="1_12"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_12")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")
+CenterOffset = Vector2(0.5, 0.5)

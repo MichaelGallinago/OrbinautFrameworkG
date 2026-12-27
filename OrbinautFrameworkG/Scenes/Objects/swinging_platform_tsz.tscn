@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://crk6rd8lx3vg5"]
+
+[ext_resource type="Script" uid="uid://dkvpyx8ouho3r" path="res://Framework/Objects/SwingingPlatform/SwingingPlatformNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dkbt7mebnmh1o" path="res://Assets/Sprites/spr_platform_swing_tsz_platform/sprite_frames.tres" id="2_platform"]
+[ext_resource type="SpriteFrames" uid="uid://dohkfvvqx74by" path="res://Assets/Sprites/spr_platform_swing_tsz/sprite_frames.tres" id="3_pivot"]
+[ext_resource type="SpriteFrames" uid="uid://sat27mxygrtj" path="res://Assets/Sprites/spr_platform_swing_tsz_chain/sprite_frames.tres" id="4_chain"]
+
+[node name="SwingingPlatformTsz" type="Node2D" unique_id=345034254]
+z_index = -40
+use_parent_material = true
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-24, -6, 48, 13)
+PlatformFrames = ExtResource("2_platform")
+PivotFrames = ExtResource("3_pivot")
+ChainFrames = ExtResource("4_chain")
+Theme = 1

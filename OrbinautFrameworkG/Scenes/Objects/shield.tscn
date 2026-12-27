@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dxyoybrfhl3sn"]
+
+[ext_resource type="Script" uid="uid://bo0hbxtsw8vh7" path="res://Framework/Player/Effects/Shield.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dxv4njdhl1hix" path="res://Assets/Sprites/spr_shield_alpha/sprite_frames.tres" id="2_alpha"]
+[ext_resource type="SpriteFrames" uid="uid://c32yt56mmbrqf" path="res://Assets/Sprites/spr_shield_bubble/sprite_frames.tres" id="3_bubble"]
+[ext_resource type="SpriteFrames" uid="uid://p88qll6ni8q4" path="res://Assets/Sprites/spr_shield_bubble_drop/sprite_frames.tres" id="4_drop"]
+[ext_resource type="SpriteFrames" uid="uid://b0k1fqoxtgk2a" path="res://Assets/Sprites/spr_shield_bubble_bounce/sprite_frames.tres" id="5_bounce"]
+[ext_resource type="SpriteFrames" uid="uid://k6ml4dpwssw6" path="res://Assets/Sprites/spr_shield_fire/sprite_frames.tres" id="6_fire"]
+[ext_resource type="SpriteFrames" uid="uid://pjin3fsdnh4g" path="res://Assets/Sprites/spr_shield_fire_dash/sprite_frames.tres" id="7_fire_dash"]
+[ext_resource type="SpriteFrames" uid="uid://bliad3l5gm5kg" path="res://Assets/Sprites/spr_shield_lightning/sprite_frames.tres" id="8_lightning"]
+
+[node name="Shield" type="AnimatedSprite2D" unique_id=911053504]
+script = ExtResource("1_script")
+_alphaFrames = ExtResource("2_alpha")
+_bubbleFrames = ExtResource("3_bubble")
+_bubbleDropFrames = ExtResource("4_drop")
+_bubbleBounceFrames = ExtResource("5_bounce")
+_fireFrames = ExtResource("6_fire")
+_fireDashFrames = ExtResource("7_fire_dash")
+_lightningFrames = ExtResource("8_lightning")

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b5qqgieucdgts"]
+
+[ext_resource type="Script" uid="uid://or7w50kjse7v" path="res://Framework/Rooms/Room.cs" id="1_room"]
+[ext_resource type="PackedScene" uid="uid://dtqxyqk1gxk6x" path="res://Scenes/Objects/continue_room.tscn" id="3_continue"]
+
+[node name="rm_continue" type="Node2D" unique_id=466057682 node_paths=PackedStringArray("SystemContainer")]
+script = ExtResource("1_room")
+RoomWidth = 1366
+RoomHeight = 768
+BackgroundColour = Color(0, 0, 0, 1)
+SystemContainer = NodePath("System")
+
+[node name="System" type="Node2D" parent="." unique_id=1685350702]
+
+[node name="ContinueRoom" parent="System" unique_id=574970696 instance=ExtResource("3_continue")]
+
+[node name="Background" type="Node2D" parent="." unique_id=1171513797]
+z_index = -100

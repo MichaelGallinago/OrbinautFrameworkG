@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://by1su0t26yleh"]
+
+[ext_resource type="Script" uid="uid://bqdhkonp61qxc" path="res://Framework/Rooms/Stages/BonusStage.cs" id="1_bs"]
+[ext_resource type="AudioStream" uid="uid://d04d41javn5ns" path="res://Assets/Sounds/snd_bgm_bonus_stage.wav" id="2_bgm"]
+[ext_resource type="AudioStream" uid="uid://byl5kg30j4weq" path="res://Assets/Sounds/snd_continue.wav" id="3_continue"]
+[ext_resource type="AudioStream" uid="uid://q1j4ig2hpb58" path="res://Assets/Sounds/snd_shield.wav" id="4_shield"]
+[ext_resource type="AudioStream" uid="uid://boq01dtf3ps8j" path="res://Assets/Sounds/snd_shield_fire.wav" id="5_shield_fire"]
+[ext_resource type="AudioStream" uid="uid://bsevl4ixwp8eq" path="res://Assets/Sounds/snd_shield_bubble.wav" id="6_shield_bubble"]
+[ext_resource type="AudioStream" uid="uid://c8pqw68oouc1n" path="res://Assets/Sounds/snd_shield_lightning.wav" id="7_shield_lightning"]
+[ext_resource type="AudioStream" uid="uid://bupywhm05rk52" path="res://Assets/Sounds/snd_ring_left.wav" id="8_ring_left"]
+[ext_resource type="AudioStream" uid="uid://cb01tn8ysysry" path="res://Assets/Sounds/snd_ring_right.wav" id="9_ring_right"]
+[ext_resource type="FontFile" uid="uid://mv5rsrjlb5ei" path="res://Assets/Fonts/spr_font_small/spr_font_small.fnt" id="10_font"]
+
+[node name="BonusStage" type="Node2D" unique_id=408753672]
+script = ExtResource("1_bs")
+_bgmBonus = ExtResource("2_bgm")
+_sfxContinue = ExtResource("3_continue")
+_sfxShield = ExtResource("4_shield")
+_sfxShieldFire = ExtResource("5_shield_fire")
+_sfxShieldBubble = ExtResource("6_shield_bubble")
+_sfxShieldLightning = ExtResource("7_shield_lightning")
+_sfxRingLeft = ExtResource("8_ring_left")
+_sfxRingRight = ExtResource("9_ring_right")
+_smallFont = ExtResource("10_font")

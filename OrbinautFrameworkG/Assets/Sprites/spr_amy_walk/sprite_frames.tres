@@ -1,0 +1,45 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://b7788u4tdkhte"]
+
+[ext_resource type="Texture2D" uid="uid://4r5yelxkwmic" path="res://Assets/Sprites/spr_amy_walk/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://cngl1ftsd6p8k" path="res://Assets/Sprites/spr_amy_walk/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://dbrjedo4lmipn" path="res://Assets/Sprites/spr_amy_walk/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://b2xynbhfxhqpr" path="res://Assets/Sprites/spr_amy_walk/frame_3.png" id="1_3"]
+[ext_resource type="Texture2D" uid="uid://bggav6gk6uk1b" path="res://Assets/Sprites/spr_amy_walk/frame_4.png" id="1_4"]
+[ext_resource type="Texture2D" uid="uid://dgrmwq3fxhld7" path="res://Assets/Sprites/spr_amy_walk/frame_5.png" id="1_5"]
+[ext_resource type="Texture2D" uid="uid://dqi3vori66wcg" path="res://Assets/Sprites/spr_amy_walk/frame_6.png" id="1_6"]
+[ext_resource type="Texture2D" uid="uid://b0aipwg85r3re" path="res://Assets/Sprites/spr_amy_walk/frame_7.png" id="1_7"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")
+CenterOffset = Vector2(1.5, -1)

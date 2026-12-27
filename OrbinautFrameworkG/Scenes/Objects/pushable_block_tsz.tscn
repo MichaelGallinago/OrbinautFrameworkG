@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dwa0cmqx1jxnf"]
+
+[ext_resource type="Script" uid="uid://bb808jvnfyju" path="res://Framework/Objects/PushableBlock/PushableBlockNode.cs" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://c0xihq5kgrlfo" path="res://Assets/Sprites/spr_pushable_block_tsz/frame_0.png" id="2_texture"]
+[ext_resource type="AudioStream" uid="uid://bvr1d7bru3fs4" path="res://Assets/Sounds/snd_push.wav" id="3_sound"]
+
+[node name="PushableBlockTsz" type="Sprite2D" unique_id=3131205]
+z_index = -40
+texture = ExtResource("2_texture")
+script = ExtResource("1_script")
+_pushSound = ExtResource("3_sound")

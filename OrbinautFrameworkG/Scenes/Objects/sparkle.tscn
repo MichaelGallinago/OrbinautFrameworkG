@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://vvarhi05j5xu"]
+
+[ext_resource type="Script" uid="uid://davn4esuntq72" path="res://Framework/Objects/Sparkle/SparkleNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://d03fu22qjq64m" path="res://Assets/Sprites/spr_sparkle/sprite_frames.tres" id="2_frames"]
+
+[node name="Sparkle" type="AnimatedSprite2D" unique_id=407441430]
+z_index = -10
+use_parent_material = true
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

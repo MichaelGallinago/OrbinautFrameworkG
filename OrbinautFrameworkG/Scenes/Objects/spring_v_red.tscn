@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bt6hibe8i62y2"]
+
+[ext_resource type="Script" uid="uid://c4mnlg8pug6kh" path="res://Framework/Objects/Spring/SpringNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://capn8rk1rkn3i" path="res://Assets/Sprites/spr_spring_v_red/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://cudikfrn6ihws" path="res://Assets/Sounds/snd_spring.wav" id="3_sound"]
+
+[node name="SpringVRed" type="AnimatedSprite2D" unique_id=2004977713]
+z_index = -60
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(0, -8)
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-16, -8, 32, 16)
+Sound = ExtResource("3_sound")
+Kind = 1
+Color = 1
+LaunchForce = 16

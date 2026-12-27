@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://0j6rndla8gqk"]
+
+[ext_resource type="Script" uid="uid://6pu748jloef1" path="res://Framework/Objects/Bumper.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://b1c2f0rmy8ndv" path="res://Assets/Sprites/spr_bumper/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://cmx4vh4j4d140" path="res://Assets/Sounds/snd_bumper.wav" id="3_sound"]
+
+[node name="Bumper" type="AnimatedSprite2D" unique_id=108174152]
+z_index = -10
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-8, -8, 16, 16)
+_sound = ExtResource("3_sound")

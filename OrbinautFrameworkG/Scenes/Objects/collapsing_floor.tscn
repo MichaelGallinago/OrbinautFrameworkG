@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://1yfthvge8utp"]
+
+[ext_resource type="Script" uid="uid://nevhamfkfkas" path="res://Framework/Objects/CollapsingFloor/CollapsingFloorNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://di8oiglp35vhc" path="res://Assets/Sprites/spr_collapsing_floor/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://cc4ifmn3cg7be" path="res://Assets/Sounds/snd_break_ledge.wav" id="3_sound"]
+
+[node name="CollapsingFloor" type="AnimatedSprite2D" unique_id=2128761369]
+z_index = -50
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(0, 8)
+script = ExtResource("1_script")
+BoundsMode = 2
+BoundsLocal = Rect2(-32, -8, 64, 16)
+_sound = ExtResource("3_sound")

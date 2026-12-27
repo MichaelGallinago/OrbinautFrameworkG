@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://mv5rsrjlb5ei"
+path="res://.godot/imported/spr_font_small.fnt-e6b98154132654e7a54b902cdb828533.fontdata"
+
+[deps]
+
+source_file="res://Assets/Fonts/spr_font_small/spr_font_small.fnt"
+dest_files=["res://.godot/imported/spr_font_small.fnt-e6b98154132654e7a54b902cdb828533.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

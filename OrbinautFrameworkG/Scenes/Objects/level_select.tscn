@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://b266x02d46klu"]
+
+[ext_resource type="Script" uid="uid://dtr5av13mk2av" path="res://Framework/Rooms/LevelSelection/LevelSelect.cs" id="1_ls"]
+[ext_resource type="AudioStream" uid="uid://denw4dagsbu2a" path="res://Assets/Sounds/snd_bgm_tsz.wav" id="10_snd_bgm_tsz"]
+[ext_resource type="AudioStream" uid="uid://csal86vca51e3" path="res://Assets/Sounds/snd_bgm_super_character.wav" id="11_snd_bgm_super_character"]
+[ext_resource type="AudioStream" uid="uid://dmv2abvnh0hlv" path="res://Assets/Sounds/snd_bgm_special_stage.wav" id="12_snd_bgm_special_stage"]
+[ext_resource type="AudioStream" uid="uid://ws8uqr285r2y" path="res://Assets/Sounds/snd_bgm_level_select.wav" id="13_snd_bgm_level_select"]
+[ext_resource type="AudioStream" uid="uid://dw4lm7yp3hkrl" path="res://Assets/Sounds/snd_bgm_invincibility.wav" id="14_snd_bgm_invincibility"]
+[ext_resource type="AudioStream" uid="uid://bic7hdfml2ynr" path="res://Assets/Sounds/snd_bgm_high_speed.wav" id="15_snd_bgm_high_speed"]
+[ext_resource type="AudioStream" uid="uid://d3q66shwo6xnx" path="res://Assets/Sounds/snd_bgm_ghz.wav" id="16_snd_bgm_ghz"]
+[ext_resource type="AudioStream" uid="uid://cuyyvholug8j2" path="res://Assets/Sounds/snd_bgm_game_over.ogg" id="17_snd_bgm_game_over"]
+[ext_resource type="AudioStream" uid="uid://bkbpk4l102leb" path="res://Assets/Sounds/snd_bgm_extra_life.ogg" id="18_snd_bgm_extra_life"]
+[ext_resource type="AudioStream" uid="uid://d38th43knvt25" path="res://Assets/Sounds/snd_bgm_emerald.ogg" id="19_snd_bgm_emerald"]
+[ext_resource type="AudioStream" uid="uid://mwd3k4c2b3gg" path="res://Assets/Sounds/snd_bgm_ehz.wav" id="20_snd_bgm_ehz"]
+[ext_resource type="AudioStream" uid="uid://dj6um2w1e70n8" path="res://Assets/Sounds/snd_bgm_drowning.ogg" id="21_snd_bgm_drowning"]
+[ext_resource type="AudioStream" uid="uid://b51nayilvqmm2" path="res://Assets/Sounds/snd_bgm_continue.wav" id="22_snd_bgm_continue"]
+[ext_resource type="AudioStream" uid="uid://d3r6px2fhmvay" path="res://Assets/Sounds/snd_bgm_boss.wav" id="23_snd_bgm_boss"]
+[ext_resource type="AudioStream" uid="uid://d04d41javn5ns" path="res://Assets/Sounds/snd_bgm_bonus_stage.wav" id="24_snd_bgm_bonus_stage"]
+[ext_resource type="AudioStream" uid="uid://cgyyxnk6c640s" path="res://Assets/Sounds/snd_bgm_all_emeralds.ogg" id="25_snd_bgm_all_emeralds"]
+[ext_resource type="AudioStream" uid="uid://d04cfw1mecpx" path="res://Assets/Sounds/snd_bgm_act_clear.ogg" id="26_snd_bgm_act_clear"]
+[ext_resource type="AudioStream" uid="uid://4gcocyx5ts1n" path="res://Assets/Sounds/snd_alert.wav" id="27_snd_alert"]
+[ext_resource type="AudioStream" uid="uid://bw43hj0cwxelq" path="res://Assets/Sounds/snd_beep.wav" id="28_snd_beep"]
+[ext_resource type="AudioStream" uid="uid://bsl3rweo85rkw" path="res://Assets/Sounds/snd_boss_hit.wav" id="29_snd_boss_hit"]
+[ext_resource type="AudioStream" uid="uid://dhrlovsi4553i" path="res://Assets/Sounds/snd_break_block.wav" id="30_snd_break_block"]
+[ext_resource type="AudioStream" uid="uid://cc4ifmn3cg7be" path="res://Assets/Sounds/snd_break_ledge.wav" id="31_snd_break_ledge"]
+[ext_resource type="AudioStream" uid="uid://cly017202vy37" path="res://Assets/Sounds/snd_breathe.wav" id="32_snd_breathe"]
+[ext_resource type="AudioStream" uid="uid://cmx4vh4j4d140" path="res://Assets/Sounds/snd_bumper.wav" id="33_snd_bumper"]
+[ext_resource type="AudioStream" uid="uid://cythnhxodc6g" path="res://Assets/Sounds/snd_button.wav" id="34_snd_button"]
+[ext_resource type="AudioStream" uid="uid://kickm254vlav" path="res://Assets/Sounds/snd_collision.wav" id="35_snd_collision"]
+[ext_resource type="AudioStream" uid="uid://byl5kg30j4weq" path="res://Assets/Sounds/snd_continue.wav" id="36_snd_continue"]
+[ext_resource type="AudioStream" uid="uid://c2eo07dl11uwi" path="res://Assets/Sounds/snd_dash_charge.wav" id="37_snd_dash_charge"]
+[ext_resource type="AudioStream" uid="uid://omlswdhiwlt7" path="res://Assets/Sounds/snd_dash_release.wav" id="38_snd_dash_release"]
+[ext_resource type="AudioStream" uid="uid://cbrn5k6vdh38c" path="res://Assets/Sounds/snd_destroy.wav" id="39_snd_destroy"]
+[ext_resource type="AudioStream" uid="uid://bmaqotiw1y1ej" path="res://Assets/Sounds/snd_double_spin.wav" id="40_snd_double_spin"]
+[ext_resource type="AudioStream" uid="uid://blcx4403v81ky" path="res://Assets/Sounds/snd_drop_dash.wav" id="41_snd_drop_dash"]
+[ext_resource type="AudioStream" uid="uid://b3auulyu133yc" path="res://Assets/Sounds/snd_drown.wav" id="42_snd_drown"]
+[ext_resource type="AudioStream" uid="uid://didgq5dkgudsc" path="res://Assets/Sounds/snd_explosion.wav" id="43_snd_explosion"]
+[ext_resource type="AudioStream" uid="uid://8ik380efyoth" path="res://Assets/Sounds/snd_fail.wav" id="44_snd_fail"]
+[ext_resource type="AudioStream" uid="uid://dhwte2da2ho5k" path="res://Assets/Sounds/snd_fall.wav" id="45_snd_fall"]
+[ext_resource type="AudioStream" uid="uid://2ipdxutjqvjq" path="res://Assets/Sounds/snd_flight_2.wav" id="46_snd_flight_2"]
+[ext_resource type="AudioStream" uid="uid://rvkhoyl7o1s" path="res://Assets/Sounds/snd_flight.wav" id="47_snd_flight"]
+[ext_resource type="AudioStream" uid="uid://dgh1fyu8pwai" path="res://Assets/Sounds/snd_grab.wav" id="48_snd_grab"]
+[ext_resource type="AudioStream" uid="uid://bh0m2nc52mvkb" path="res://Assets/Sounds/snd_hammer.wav" id="49_snd_hammer"]
+[ext_resource type="AudioStream" uid="uid://81b61uv27m5h" path="res://Assets/Sounds/snd_hurt_spikes.wav" id="50_snd_hurt_spikes"]
+[ext_resource type="AudioStream" uid="uid://dt5fyhej3mytr" path="res://Assets/Sounds/snd_hurt.wav" id="51_snd_hurt"]
+[ext_resource type="AudioStream" uid="uid://bf8nihlj0whmj" path="res://Assets/Sounds/snd_jump.wav" id="52_snd_jump"]
+[ext_resource type="AudioStream" uid="uid://dhvqbndyih5c6" path="res://Assets/Sounds/snd_land.wav" id="53_snd_land"]
+[ext_resource type="AudioStream" uid="uid://dt3tr3sbm57h0" path="res://Assets/Sounds/snd_points.wav" id="54_snd_points"]
+[ext_resource type="AudioStream" uid="uid://bcs0tj361nd0j" path="res://Assets/Sounds/snd_projectile.wav" id="55_snd_projectile"]
+[ext_resource type="AudioStream" uid="uid://bvr1d7bru3fs4" path="res://Assets/Sounds/snd_push.wav" id="56_snd_push"]
+[ext_resource type="AudioStream" uid="uid://bhuccmudnt2nd" path="res://Assets/Sounds/snd_ring_giant.wav" id="57_snd_ring_giant"]
+[ext_resource type="AudioStream" uid="uid://bupywhm05rk52" path="res://Assets/Sounds/snd_ring_left.wav" id="58_snd_ring_left"]
+[ext_resource type="AudioStream" uid="uid://5yaeiiet4cgp" path="res://Assets/Sounds/snd_ring_loss.wav" id="59_snd_ring_loss"]
+[ext_resource type="AudioStream" uid="uid://cb01tn8ysysry" path="res://Assets/Sounds/snd_ring_right.wav" id="60_snd_ring_right"]
+[ext_resource type="AudioStream" uid="uid://ca8hnm8ph8y4x" path="res://Assets/Sounds/snd_roll.wav" id="61_snd_roll"]
+[ext_resource type="AudioStream" uid="uid://kwv26ass1ebi" path="res://Assets/Sounds/snd_shield_bubble_2.wav" id="62_snd_shield_bubble_2"]
+[ext_resource type="AudioStream" uid="uid://bsevl4ixwp8eq" path="res://Assets/Sounds/snd_shield_bubble.wav" id="63_snd_shield_bubble"]
+[ext_resource type="AudioStream" uid="uid://dsioqw3chvro7" path="res://Assets/Sounds/snd_shield_fire_2.wav" id="64_snd_shield_fire_2"]
+[ext_resource type="AudioStream" uid="uid://boq01dtf3ps8j" path="res://Assets/Sounds/snd_shield_fire.wav" id="65_snd_shield_fire"]
+[ext_resource type="AudioStream" uid="uid://mc7bgsw4i8td" path="res://Assets/Sounds/snd_shield_lightning_2.wav" id="66_snd_shield_lightning_2"]
+[ext_resource type="AudioStream" uid="uid://c8pqw68oouc1n" path="res://Assets/Sounds/snd_shield_lightning.wav" id="67_snd_shield_lightning"]
+[ext_resource type="AudioStream" uid="uid://q1j4ig2hpb58" path="res://Assets/Sounds/snd_shield.wav" id="68_snd_shield"]
+[ext_resource type="AudioStream" uid="uid://bj0xb2nhvghkm" path="res://Assets/Sounds/snd_sign_post.wav" id="69_snd_sign_post"]
+[ext_resource type="AudioStream" uid="uid://epspur2td2fr" path="res://Assets/Sounds/snd_skid.wav" id="70_snd_skid"]
+[ext_resource type="AudioStream" uid="uid://cgu7xinllwoks" path="res://Assets/Sounds/snd_slide.wav" id="71_snd_slide"]
+[ext_resource type="AudioStream" uid="uid://dobbqicjw0t2k" path="res://Assets/Sounds/snd_spikes.wav" id="72_snd_spikes"]
+[ext_resource type="AudioStream" uid="uid://c0xj15qt6ioy3" path="res://Assets/Sounds/snd_spin_charge.wav" id="73_snd_spin_charge"]
+[ext_resource type="AudioStream" uid="uid://nhsd6wg5i8jt" path="res://Assets/Sounds/snd_spin_release.wav" id="74_snd_spin_release"]
+[ext_resource type="AudioStream" uid="uid://b4i81m8qbq0dn" path="res://Assets/Sounds/snd_splash.wav" id="75_snd_splash"]
+[ext_resource type="AudioStream" uid="uid://cudikfrn6ihws" path="res://Assets/Sounds/snd_spring.wav" id="76_snd_spring"]
+[ext_resource type="AudioStream" uid="uid://dm0e4sjtuc4gf" path="res://Assets/Sounds/snd_star_post.wav" id="77_snd_star_post"]
+[ext_resource type="AudioStream" uid="uid://qch8htxu62mj" path="res://Assets/Sounds/snd_tally.wav" id="78_snd_tally"]
+[ext_resource type="AudioStream" uid="uid://b0pq85lc72tav" path="res://Assets/Sounds/snd_transform.wav" id="79_snd_transform"]
+[ext_resource type="AudioStream" uid="uid://b8kv6tew7e4m8" path="res://Assets/Sounds/snd_warp_enter.wav" id="80_snd_warp_enter"]
+[ext_resource type="AudioStream" uid="uid://bdgtc80mw6pj5" path="res://Assets/Sounds/snd_warp_exit.wav" id="81_snd_warp_exit"]
+[ext_resource type="AudioStream" uid="uid://yrvy4bvsr86q" path="res://Assets/Sounds/snd_water_trail.wav" id="82_snd_water_trail"]
+[ext_resource type="AudioStream" uid="uid://b36t7u4jbxec5" path="res://Assets/Sounds/snd_waterfall.wav" id="83_snd_waterfall"]
+[ext_resource type="FontFile" uid="uid://mv5rsrjlb5ei" path="res://Assets/Fonts/spr_font_small/spr_font_small.fnt" id="84_font"]
+[ext_resource type="Script" uid="uid://b3e2skwt2wv18" path="res://Framework/Rooms/LevelSelection/LevelSelectEntry.cs" id="85_entry"]
+
+[sub_resource type="Resource" id="entry_ghz"]
+script = ExtResource("85_entry")
+ScenePath = "uid://dog0ub8pdiawm"
+IconFrame = 4
+
+[sub_resource type="Resource" id="entry_ehz"]
+script = ExtResource("85_entry")
+EntryIndex = 4
+ScenePath = "uid://b8aqiy838ua17"
+IconFrame = 5
+
+[sub_resource type="Resource" id="entry_tsz"]
+script = ExtResource("85_entry")
+EntryIndex = 26
+ScenePath = "uid://dmir0bt6qkhwa"
+IconFrame = 6
+
+[sub_resource type="Resource" id="entry_special"]
+script = ExtResource("85_entry")
+EntryIndex = 29
+ScenePath = "uid://byjdagg12equi"
+IconFrame = 2
+
+[sub_resource type="Resource" id="entry_bonus"]
+script = ExtResource("85_entry")
+EntryIndex = 32
+ScenePath = "uid://b3df4aqn7noge"
+IconFrame = 3
+
+[node name="LevelSelect" type="Node2D" unique_id=219038298]
+script = ExtResource("1_ls")
+_bgmLevelSelect = ExtResource("13_snd_bgm_level_select")
+_bgmEmerald = ExtResource("19_snd_bgm_emerald")
+_continueSound = ExtResource("36_snd_continue")
+_ringRightSound = ExtResource("60_snd_ring_right")
+_ringLeftSound = ExtResource("58_snd_ring_left")
+_warpEnterSound = ExtResource("80_snd_warp_enter")
+_failSound = ExtResource("44_snd_fail")
+_soundTestStreams = [ExtResource("10_snd_bgm_tsz"), ExtResource("11_snd_bgm_super_character"), ExtResource("12_snd_bgm_special_stage"), ExtResource("13_snd_bgm_level_select"), ExtResource("14_snd_bgm_invincibility"), ExtResource("15_snd_bgm_high_speed"), ExtResource("16_snd_bgm_ghz"), ExtResource("17_snd_bgm_game_over"), ExtResource("18_snd_bgm_extra_life"), ExtResource("19_snd_bgm_emerald"), ExtResource("20_snd_bgm_ehz"), ExtResource("21_snd_bgm_drowning"), ExtResource("22_snd_bgm_continue"), ExtResource("23_snd_bgm_boss"), ExtResource("24_snd_bgm_bonus_stage"), ExtResource("25_snd_bgm_all_emeralds"), ExtResource("26_snd_bgm_act_clear"), ExtResource("27_snd_alert"), ExtResource("28_snd_beep"), ExtResource("29_snd_boss_hit"), ExtResource("30_snd_break_block"), ExtResource("31_snd_break_ledge"), ExtResource("32_snd_breathe"), ExtResource("33_snd_bumper"), ExtResource("34_snd_button"), ExtResource("35_snd_collision"), ExtResource("36_snd_continue"), ExtResource("37_snd_dash_charge"), ExtResource("38_snd_dash_release"), ExtResource("39_snd_destroy"), ExtResource("40_snd_double_spin"), ExtResource("41_snd_drop_dash"), ExtResource("42_snd_drown"), ExtResource("43_snd_explosion"), ExtResource("44_snd_fail"), ExtResource("45_snd_fall"), ExtResource("46_snd_flight_2"), ExtResource("47_snd_flight"), ExtResource("48_snd_grab"), ExtResource("49_snd_hammer"), ExtResource("50_snd_hurt_spikes"), ExtResource("51_snd_hurt"), ExtResource("52_snd_jump"), ExtResource("53_snd_land"), ExtResource("54_snd_points"), ExtResource("55_snd_projectile"), ExtResource("56_snd_push"), ExtResource("57_snd_ring_giant"), ExtResource("58_snd_ring_left"), ExtResource("59_snd_ring_loss"), ExtResource("60_snd_ring_right"), ExtResource("61_snd_roll"), ExtResource("62_snd_shield_bubble_2"), ExtResource("63_snd_shield_bubble"), ExtResource("64_snd_shield_fire_2"), ExtResource("65_snd_shield_fire"), ExtResource("66_snd_shield_lightning_2"), ExtResource("67_snd_shield_lightning"), ExtResource("68_snd_shield"), ExtResource("69_snd_sign_post"), ExtResource("70_snd_skid"), ExtResource("71_snd_slide"), ExtResource("72_snd_spikes"), ExtResource("73_snd_spin_charge"), ExtResource("74_snd_spin_release"), ExtResource("75_snd_splash"), ExtResource("76_snd_spring"), ExtResource("77_snd_star_post"), ExtResource("78_snd_tally"), ExtResource("79_snd_transform"), ExtResource("80_snd_warp_enter"), ExtResource("81_snd_warp_exit"), ExtResource("82_snd_water_trail"), ExtResource("83_snd_waterfall")]
+_soundTestBgmCount = 17
+_smallFont = ExtResource("84_font")
+_stageEntries = [SubResource("entry_ghz"), SubResource("entry_ehz"), SubResource("entry_tsz"), SubResource("entry_special"), SubResource("entry_bonus")]

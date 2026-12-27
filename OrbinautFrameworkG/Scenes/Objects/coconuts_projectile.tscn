@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bw0niouqib0pr"]
+
+[ext_resource type="Script" uid="uid://cmpnpk6lrv4eu" path="res://Framework/Objects/Coconuts/CoconutsProjectile.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://bp0kdbe3pjow4" path="res://Assets/Sprites/spr_cocontus_projectile/sprite_frames.tres" id="2_frames"]
+
+[node name="CoconutsProjectile" type="AnimatedSprite2D" unique_id=1784826230]
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-8, -8, 16, 16)

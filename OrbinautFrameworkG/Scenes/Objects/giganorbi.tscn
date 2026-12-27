@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://crt280a7x4ls4"]
+
+[ext_resource type="Script" uid="uid://byf370lsjlnip" path="res://Framework/Objects/Giganorbi/GiganorbiNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dowahvotnyti" path="res://Assets/Sprites/spr_giganorbi/sprite_frames.tres" id="2_frames"]
+[ext_resource type="Texture2D" uid="uid://darimm1rgteu7" path="res://Assets/Sprites/spr_pal_tsz_giganorbi/frame_0.png" id="3_pal"]
+[ext_resource type="AudioStream" uid="uid://bsl3rweo85rkw" path="res://Assets/Sounds/snd_boss_hit.wav" id="4_hit"]
+[ext_resource type="AudioStream" uid="uid://d3r6px2fhmvay" path="res://Assets/Sounds/snd_bgm_boss.wav" id="5_bgm"]
+[ext_resource type="AudioStream" uid="uid://c0xj15qt6ioy3" path="res://Assets/Sounds/snd_spin_charge.wav" id="6_charge"]
+[ext_resource type="AudioStream" uid="uid://kickm254vlav" path="res://Assets/Sounds/snd_collision.wav" id="7_col"]
+[ext_resource type="AudioStream" uid="uid://nhsd6wg5i8jt" path="res://Assets/Sounds/snd_spin_release.wav" id="8_release"]
+[ext_resource type="PackedScene" uid="uid://co0jpvuo7g5j2" path="res://Scenes/Objects/giganorbi_defeated.tscn" id="9_defeated"]
+[ext_resource type="PackedScene" uid="uid://gnbch723y4qy" path="res://Scenes/Objects/giganorbi_spike.tscn" id="10_spike"]
+
+[node name="Giganorbi" type="AnimatedSprite2D" unique_id=1190448349]
+z_index = -40
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+_paletteTexture = ExtResource("3_pal")
+_hitSound = ExtResource("4_hit")
+_bossBgm = ExtResource("5_bgm")
+_spinChargeSound = ExtResource("6_charge")
+_collisionSound = ExtResource("7_col")
+_spinReleaseSound = ExtResource("8_release")
+_defeatedPrefab = ExtResource("9_defeated")
+_spikePrefab = ExtResource("10_spike")
+BoundsMode = 1
+BoundsLocal = Rect2(-28, -28, 56, 56)

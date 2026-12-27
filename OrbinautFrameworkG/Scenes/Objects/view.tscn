@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://887edm117c7k"]
+
+[ext_resource type="Script" uid="uid://m52vt0ars73l" path="res://Framework/Camera/View.cs" id="1_view"]
+
+[node name="View" type="Node" unique_id=447844966 node_paths=PackedStringArray("Viewport", "World", "CameraNode", "RootCamera", "OverlayLayer", "Overlay")]
+script = ExtResource("1_view")
+Viewport = NodePath("Viewport")
+World = NodePath("Viewport/World")
+CameraNode = NodePath("Viewport/World/Camera")
+RootCamera = NodePath("RootCamera")
+OverlayLayer = NodePath("OverlayLayer")
+Overlay = NodePath("OverlayLayer/Overlay")
+
+[node name="Viewport" type="SubViewport" parent="." unique_id=1320066766]
+transparent_bg = true
+handle_input_locally = false
+canvas_item_default_texture_filter = 0
+render_target_update_mode = 0
+
+[node name="World" type="Node2D" parent="Viewport" unique_id=1000127464]
+
+[node name="Camera" type="Camera2D" parent="Viewport/World" unique_id=1997664881]
+
+[node name="RootCamera" type="Camera2D" parent="." unique_id=2014342283]
+
+[node name="OverlayLayer" type="CanvasLayer" parent="." unique_id=1991232937]
+layer = 0
+
+[node name="Overlay" type="Sprite2D" parent="OverlayLayer" unique_id=1991232938]
+visibility_layer = 2
+texture_filter = 1
+centered = false

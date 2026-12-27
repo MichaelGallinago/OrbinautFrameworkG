@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://chdmhmy0qlwrl"]
+
+[ext_resource type="Script" uid="uid://bg7rsetiqtaon" path="res://Framework/Objects/BuzzBomber/BuzzBomberNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://c6qm32funfkft" path="res://Assets/Sprites/spr_buzz_bomber_hover/sprite_frames.tres" id="2_hover"]
+[ext_resource type="SpriteFrames" uid="uid://cn6m4ido3erdn" path="res://Assets/Sprites/spr_buzz_bomber_roam/sprite_frames.tres" id="3_roam"]
+[ext_resource type="SpriteFrames" uid="uid://47j71tnwj83g" path="res://Assets/Sprites/spr_buzz_bomber_fire/sprite_frames.tres" id="4_fire"]
+[ext_resource type="AudioStream" uid="uid://cbrn5k6vdh38c" path="res://Assets/Sounds/snd_destroy.wav" id="5_destroy"]
+[ext_resource type="PackedScene" uid="uid://k5ygum6big8r" path="res://Scenes/Objects/buzz_bomber_projectile.tscn" id="6_proj"]
+
+[node name="BuzzBomber" type="AnimatedSprite2D" unique_id=1854384343]
+z_index = -40
+sprite_frames = ExtResource("2_hover")
+offset = Vector2(-2, -2.5)
+script = ExtResource("1_script")
+_hoverFrames = ExtResource("2_hover")
+_roamFrames = ExtResource("3_roam")
+_fireFrames = ExtResource("4_fire")
+_projectilePrefab = ExtResource("6_proj")
+BoundsMode = 1
+BoundsLocal = Rect2(-24, -12, 48, 24)
+DestroySound = ExtResource("5_destroy")

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b8cxdcsl7ul8i"]
+
+[ext_resource type="Script" uid="uid://q5mgymlexwiy" path="res://Framework/Rooms/LevelSelection/LevelSelectIcon.cs" id="1_lsi"]
+[ext_resource type="SpriteFrames" uid="uid://d1pwytncusdry" path="res://Assets/Sprites/spr_level_select_icon/sprite_frames.tres" id="2_frames"]
+[ext_resource type="Texture2D" uid="uid://b4hu4bno2l17c" path="res://Assets/Sprites/spr_level_select_icon_border/frame_0.png" id="3_border"]
+
+[node name="LevelSelectIcon" type="Node2D" unique_id=982304834]
+script = ExtResource("1_lsi")
+_iconFrames = ExtResource("2_frames")
+_borderTexture = ExtResource("3_border")

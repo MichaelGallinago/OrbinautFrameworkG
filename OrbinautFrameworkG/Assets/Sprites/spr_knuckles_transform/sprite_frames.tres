@@ -1,0 +1,55 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://dxgf6lehnscb8"]
+
+[ext_resource type="Texture2D" uid="uid://cdyytnle65bp" path="res://Assets/Sprites/spr_knuckles_transform/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://c5uamp75uukdq" path="res://Assets/Sprites/spr_knuckles_transform/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://dov01i4hxeenj" path="res://Assets/Sprites/spr_knuckles_transform/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://bony6e62poy2n" path="res://Assets/Sprites/spr_knuckles_transform/frame_3.png" id="1_3"]
+[ext_resource type="Texture2D" uid="uid://bbkd7laq1kqda" path="res://Assets/Sprites/spr_knuckles_transform/frame_4.png" id="1_4"]
+[ext_resource type="Texture2D" uid="uid://bd71wawr6v0ev" path="res://Assets/Sprites/spr_knuckles_transform/frame_5.png" id="1_5"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")
+CenterOffset = Vector2(-2.5, -1)

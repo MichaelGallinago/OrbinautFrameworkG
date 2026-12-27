@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://co0jpvuo7g5j2"]
+
+[ext_resource type="Script" uid="uid://cxcjl305gf3xn" path="res://Framework/Objects/Giganorbi/GiganorbiDefeated.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://qny3x6giumkp" path="res://Assets/Sprites/spr_giganorbi_defeated/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://didgq5dkgudsc" path="res://Assets/Sounds/snd_explosion.wav" id="3_sound"]
+[ext_resource type="PackedScene" uid="uid://x2ltjdlorweu" path="res://Scenes/Objects/explosion.tscn" id="4_explosion"]
+
+[node name="GiganorbiDefeated" type="AnimatedSprite2D" unique_id=1800473976]
+z_index = -20
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+_explosionSound = ExtResource("3_sound")
+_explosionPrefab = ExtResource("4_explosion")

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dw7ix485qu1sm"]
+
+[ext_resource type="Script" uid="uid://bmvn4i4jih02w" path="res://Framework/Objects/Water/WaterTrail.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cnfq1ecp0f3jy" path="res://Assets/Sprites/spr_water_trail/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://yrvy4bvsr86q" path="res://Assets/Sounds/snd_water_trail.wav" id="3_sound"]
+
+[node name="WaterTrail" type="AnimatedSprite2D" unique_id=317903092]
+z_index = -30
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+_sound = ExtResource("3_sound")

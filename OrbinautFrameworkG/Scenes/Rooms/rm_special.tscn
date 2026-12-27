@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://byjdagg12equi"]
+
+[ext_resource type="Script" uid="uid://or7w50kjse7v" path="res://Framework/Rooms/Room.cs" id="1_room"]
+[ext_resource type="PackedScene" uid="uid://bhj4chfmi52v5" path="res://Scenes/Objects/special_stage.tscn" id="3_special"]
+[ext_resource type="Script" uid="uid://j5ckx6at8gum" path="res://Framework/Background/BackgroundRoot.cs" id="ext_bg_root"]
+[ext_resource type="Script" uid="uid://cg3lrgypk8wdw" path="res://Framework/Background/Parallax.cs" id="ext_parallax"]
+[ext_resource type="SpriteFrames" uid="uid://dxlmxu2pe1rql" path="res://Assets/Sprites/spr_bg_special_1/sprite_frames.tres" id="ext_sprite_spr_bg_special_1"]
+[ext_resource type="SpriteFrames" uid="uid://dk6k3qchrgbmy" path="res://Assets/Sprites/spr_bg_special_2/sprite_frames.tres" id="ext_sprite_spr_bg_special_2"]
+[ext_resource type="SpriteFrames" uid="uid://8ctjaqlpy6ar" path="res://Assets/Sprites/spr_bg_special_3/sprite_frames.tres" id="ext_sprite_spr_bg_special_3"]
+
+[node name="rm_special" type="Node2D" unique_id=1329296769 node_paths=PackedStringArray("SystemContainer")]
+script = ExtResource("1_room")
+RoomWidth = 1366
+RoomHeight = 768
+BackgroundColour = Color(1, 1, 1, 1)
+SystemContainer = NodePath("System")
+
+[node name="System" type="Node2D" parent="." unique_id=276651384]
+
+[node name="SpecialStage" parent="System" unique_id=2127660215 instance=ExtResource("3_special")]
+
+[node name="Background" type="Node2D" parent="." unique_id=848819597]
+script = ExtResource("ext_bg_root")
+
+[node name="Reflection" type="Node2D" parent="Background" unique_id=497116433]
+z_index = -100
+position = Vector2(0, 144)
+script = ExtResource("ext_parallax")
+_scrollMultiplierX = -0.05
+Frames = ExtResource("ext_sprite_spr_bg_special_3")
+HorizontalTiled = true
+
+[node name="Close_Clouds" type="Node2D" parent="Background" unique_id=1044745278]
+z_index = -200
+position = Vector2(0, 113)
+script = ExtResource("ext_parallax")
+_scrollMultiplierX = -0.05
+Frames = ExtResource("ext_sprite_spr_bg_special_2")
+HorizontalTiled = true
+
+[node name="Far_Clouds" type="Node2D" parent="Background" unique_id=1127625361]
+z_index = -300
+script = ExtResource("ext_parallax")
+Frames = ExtResource("ext_sprite_spr_bg_special_1")
+HorizontalTiled = true
+
+[node name="Colour" type="Node2D" parent="Background" unique_id=801974761]
+z_index = -400

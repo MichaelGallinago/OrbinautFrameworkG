@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dpepinra6oihd"]
+
+[ext_resource type="Script" uid="uid://b2ysuv2npgla7" path="res://Framework/Player/Effects/SuperStar.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://b43xbfhqy6c83" path="res://Assets/Sprites/spr_super_star/sprite_frames.tres" id="2_frames"]
+
+[node name="SuperStar" type="AnimatedSprite2D" unique_id=1173101987]
+z_index = -10
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

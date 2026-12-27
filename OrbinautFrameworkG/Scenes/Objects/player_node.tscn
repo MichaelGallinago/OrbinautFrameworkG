@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://ibyjk3hs2eg2"]
+
+[ext_resource type="Script" uid="uid://d1ey06hx838rp" path="res://Framework/Player/PlayerNode.cs" id="1_script"]
+[ext_resource type="Resource" uid="uid://c8m38d16xy5u4" path="res://Assets/Player/player_sound_data.tres" id="2_sounds"]
+[ext_resource type="PackedScene" uid="uid://bpq765841i55x" path="res://Scenes/Objects/double_spin.tscn" id="3_doublespin"]
+[ext_resource type="PackedScene" uid="uid://5v4d21e1475d" path="res://Scenes/Objects/spin_dash_dust.tscn" id="4_spindashdust"]
+[ext_resource type="PackedScene" uid="uid://bc1xu1xfsph0m" path="res://Scenes/Objects/skid_dust.tscn" id="5_skiddust"]
+[ext_resource type="PackedScene" uid="uid://eae7udt80bpx" path="res://Scenes/Objects/drop_dash_dust.tscn" id="6_dropdashdust"]
+[ext_resource type="PackedScene" uid="uid://c3301ynb5qqsx" path="res://Scenes/Objects/shield_sparkle.tscn" id="7_shieldsparkle"]
+[ext_resource type="PackedScene" uid="uid://dpepinra6oihd" path="res://Scenes/Objects/super_star.tscn" id="8_superstar"]
+[ext_resource type="PackedScene" uid="uid://krp62mvkj6rr" path="res://Scenes/Objects/bubbles_player.tscn" id="9_bubbles"]
+[ext_resource type="PackedScene" uid="uid://dy2h6htiqqp8" path="res://Scenes/Objects/water_flash.tscn" id="10_waterflash"]
+[ext_resource type="PackedScene" uid="uid://cj4cdp3027cs1" path="res://Scenes/Objects/water_splash.tscn" id="11_watersplash"]
+[ext_resource type="PackedScene" uid="uid://dxyoybrfhl3sn" path="res://Scenes/Objects/shield.tscn" id="12_shield"]
+[ext_resource type="PackedScene" uid="uid://wgkabiamtedx" path="res://Scenes/Objects/tails.tscn" id="13_tails"]
+[ext_resource type="PackedScene" uid="uid://bqcw4gootp2bi" path="res://Scenes/Objects/gui_game_over.tscn" id="14_gameover"]
+
+[node name="PlayerNode" type="Node2D" unique_id=1921019696 node_paths=PackedStringArray("Sprite", "DebugSprite")]
+script = ExtResource("1_script")
+Sprite = NodePath("Sprite")
+DebugSprite = NodePath("DebugSprite")
+Sounds = ExtResource("2_sounds")
+DoubleSpinPrefab = ExtResource("3_doublespin")
+SpinDashDustPrefab = ExtResource("4_spindashdust")
+SkidDustPrefab = ExtResource("5_skiddust")
+DropDashDustPrefab = ExtResource("6_dropdashdust")
+ShieldSparklePrefab = ExtResource("7_shieldsparkle")
+SuperStarPrefab = ExtResource("8_superstar")
+BubblesPrefab = ExtResource("9_bubbles")
+WaterFlashPrefab = ExtResource("10_waterflash")
+WaterSplashPrefab = ExtResource("11_watersplash")
+ShieldPrefab = ExtResource("12_shield")
+TailsPrefab = ExtResource("13_tails")
+GameOverPrefab = ExtResource("14_gameover")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1786674119]
+use_parent_material = true
+
+[node name="DebugSprite" type="Sprite2D" parent="." unique_id=2074429191]
+visible = false
+use_parent_material = true

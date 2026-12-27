@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c618ec2h7nxlp"]
+
+[ext_resource type="Script" uid="uid://6341kt86jk4p" path="res://Framework/Objects/PathSwap/PathSwapNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cyqrvuuh6w31c" path="res://Assets/Sprites/spr_path_swap_v/sprite_frames.tres" id="2_frames"]
+
+[node name="PathSwapV" type="Node2D" unique_id=200975736]
+use_parent_material = true
+script = ExtResource("1_script")
+Frames = ExtResource("2_frames")
+Axis = 1

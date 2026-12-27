@@ -1,0 +1,64 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://t7aq7jfui5rq"]
+
+[ext_resource type="Texture2D" uid="uid://dw3w5hs0sdqnd" path="res://Assets/Sprites/spr_item_box_editor/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://ccbo5ttubmpnk" path="res://Assets/Sprites/spr_item_box_editor/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://of1pd5jt2ano" path="res://Assets/Sprites/spr_item_box_editor/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://bx3vnj37w62ud" path="res://Assets/Sprites/spr_item_box_editor/frame_3.png" id="1_3"]
+[ext_resource type="Texture2D" uid="uid://3fcsqhgswrls" path="res://Assets/Sprites/spr_item_box_editor/frame_4.png" id="1_4"]
+[ext_resource type="Texture2D" uid="uid://bm0g22fysgxe2" path="res://Assets/Sprites/spr_item_box_editor/frame_5.png" id="1_5"]
+[ext_resource type="Texture2D" uid="uid://dguws3pr4wp7l" path="res://Assets/Sprites/spr_item_box_editor/frame_6.png" id="1_6"]
+[ext_resource type="Texture2D" uid="uid://dhovubeb2k052" path="res://Assets/Sprites/spr_item_box_editor/frame_7.png" id="1_7"]
+[ext_resource type="Texture2D" uid="uid://dn510rfvub1lh" path="res://Assets/Sprites/spr_item_box_editor/frame_8.png" id="1_8"]
+[ext_resource type="Texture2D" uid="uid://crk3abm8o1aa8" path="res://Assets/Sprites/spr_item_box_editor/frame_9.png" id="1_9"]
+[ext_resource type="Texture2D" uid="uid://vb3fdbx68o8d" path="res://Assets/Sprites/spr_item_box_editor/frame_10.png" id="1_10"]
+[ext_resource type="Texture2D" uid="uid://tthn0xpxqyf6" path="res://Assets/Sprites/spr_item_box_editor/frame_11.png" id="1_11"]
+[ext_resource type="Texture2D" uid="uid://cnbm31g27p11d" path="res://Assets/Sprites/spr_item_box_editor/frame_12.png" id="1_12"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_12")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")

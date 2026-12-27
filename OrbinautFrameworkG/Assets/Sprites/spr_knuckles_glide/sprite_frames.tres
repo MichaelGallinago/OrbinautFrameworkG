@@ -1,0 +1,24 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://c1gm3kucr8wvo"]
+
+[ext_resource type="Texture2D" uid="uid://bnvl0yi2tmwgj" path="res://Assets/Sprites/spr_knuckles_glide/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://3laj8xobx3bj" path="res://Assets/Sprites/spr_knuckles_glide/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://cb4wwrktseskg" path="res://Assets/Sprites/spr_knuckles_glide/frame_2.png" id="1_2"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")

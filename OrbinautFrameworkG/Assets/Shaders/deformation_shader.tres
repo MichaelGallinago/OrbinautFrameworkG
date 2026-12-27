@@ -1,0 +1,60 @@
+[gd_resource type="Shader" format=3 uid="uid://c2df0rm4t10na"]
+
+[resource]
+code = "shader_type canvas_item;
+render_mode blend_premul_alpha, unshaded;
+
+uniform sampler2D screen_texture : hint_screen_texture, repeat_disable, filter_nearest;
+uniform vec4 u_context_rect;
+uniform float u_offset;
+uniform float u_width;
+uniform vec2 u_view_size;
+uniform float u_data_size_a;
+uniform float u_data_size_b;
+uniform sampler2D u_data_a : repeat_disable, filter_nearest;
+uniform sampler2D u_data_b : repeat_disable, filter_nearest;
+
+float get_context(vec2 p)
+{
+	return step(u_context_rect.x, p.x) * step(u_context_rect.y, p.y)
+		 * step(p.x, u_context_rect.z) * step(p.y, u_context_rect.w);
+}
+
+void fragment()
+{
+	vec2 uv = SCREEN_UV;
+	vec2 p = SCREEN_UV * u_view_size;
+	float y = p.y;
+	float shift = 0.0;
+
+	if (get_context(p) < 0.5)
+	{
+		if (u_data_size_a > 0.0)
+		{
+			float idx = mod(mod(u_offset + y, u_data_size_a) + u_data_size_a, u_data_size_a);
+			float u = (floor(idx) + 0.5) / u_data_size_a;
+			shift = texture(u_data_a, vec2(u, 0.5)).r;
+		}
+	}
+	else
+	{
+		if (u_data_size_b > 0.0)
+		{
+			float idx = mod(mod(u_offset + y, u_data_size_b) + u_data_size_b, u_data_size_b);
+			float u = (floor(idx) + 0.5) / u_data_size_b;
+			shift = texture(u_data_b, vec2(u, 0.5)).r;
+		}
+	}
+
+	uv.x -= shift / u_width;
+
+	if (uv.x < 0.0 || uv.x > 1.0)
+	{
+		COLOR = vec4(0.0);
+	}
+	else
+	{
+		COLOR = textureLod(screen_texture, uv, 0.0);
+	}
+}
+"

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dp80w70c1qbl7"]
+
+[ext_resource type="Script" uid="uid://7th45pqccat8" path="res://Framework/Objects/Countdown.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://c01lvho4dcl0a" path="res://Assets/Sprites/spr_countdown/sprite_frames.tres" id="2_frames"]
+
+[node name="Countdown" type="AnimatedSprite2D" unique_id=653220192]
+z_index = -50
+z_as_relative = false
+use_parent_material = true
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

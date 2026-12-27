@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://yveq6fb2x5qi"]
+
+[ext_resource type="Script" uid="uid://cqsi4od4gfktl" path="res://Framework/Objects/Newtron/NewtronProjectile.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://b6pda7gbqqj5g" path="res://Assets/Sprites/spr_badnik_projectile/sprite_frames.tres" id="2_frames"]
+
+[node name="NewtronProjectile" type="AnimatedSprite2D" unique_id=528884110]
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

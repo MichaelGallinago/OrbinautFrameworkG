@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://d3vqhsl5flgya"]
+
+[ext_resource type="Script" uid="uid://brpy810skk1x" path="res://Framework/Rooms/DeveloperMenu/DevMenu.cs" id="1_devm"]
+[ext_resource type="AudioStream" uid="uid://8ik380efyoth" path="res://Assets/Sounds/snd_fail.wav" id="2_fail"]
+[ext_resource type="AudioStream" uid="uid://d04cfw1mecpx" path="res://Assets/Sounds/snd_bgm_act_clear.ogg" id="3_act_clear"]
+[ext_resource type="AudioStream" uid="uid://cb01tn8ysysry" path="res://Assets/Sounds/snd_ring_right.wav" id="4_ring_right"]
+[ext_resource type="AudioStream" uid="uid://bupywhm05rk52" path="res://Assets/Sounds/snd_ring_left.wav" id="5_ring_left"]
+[ext_resource type="FontFile" uid="uid://b31oeawwr2x6v" path="res://Assets/Fonts/spr_font_system/spr_font_system.fnt" id="6_font"]
+[ext_resource type="Texture2D" uid="uid://b7hudatlas01a" path="res://Assets/Sprites/spr_gui_hud_atlas.png" id="7_hud_atlas"]
+[ext_resource type="Texture2D" uid="uid://c56iy2psc4ux7" path="res://Assets/Sprites/spr_ring/frame_0.png" id="8_ring_tex"]
+
+[node name="DevMenu" type="Node2D" unique_id=1255989175]
+script = ExtResource("1_devm")
+_failSound = ExtResource("2_fail")
+_actClearBgm = ExtResource("3_act_clear")
+_ringRightSound = ExtResource("4_ring_right")
+_ringLeftSound = ExtResource("5_ring_left")
+_systemFont = ExtResource("6_font")
+_hudAtlas = ExtResource("7_hud_atlas")
+_ringTexture = ExtResource("8_ring_tex")
+_roomScenes = PackedStringArray("uid://cjl52jwcm51b0", "uid://b47ox7s6iws45", "uid://dog0ub8pdiawm", "uid://b8aqiy838ua17", "uid://dmir0bt6qkhwa", "uid://b3df4aqn7noge", "uid://byjdagg12equi", "uid://b5qqgieucdgts", "uid://vp2a0052go1f")
+_defaultStageScene = "uid://dog0ub8pdiawm"
+_ghzNextStageScene = "uid://b8aqiy838ua17"
+_clearStageScene = "uid://cjl52jwcm51b0"

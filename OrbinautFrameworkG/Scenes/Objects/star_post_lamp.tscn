@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://loec7v3yjwxu"]
+
+[ext_resource type="Script" uid="uid://bg3ctkjsoesdb" path="res://Framework/Objects/StarPost/StarPostLamp.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cwnu2lnp2fhhd" path="res://Assets/Sprites/spr_star_post_lamp/sprite_frames.tres" id="2_frames"]
+
+[node name="StarPostLamp" type="AnimatedSprite2D" unique_id=1172413152]
+z_index = -59
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

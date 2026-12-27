@@ -1,0 +1,17 @@
+<Solution>
+    <Configurations>
+        <BuildType Name="Debug"/>
+        <BuildType Name="ExportDebug"/>
+        <BuildType Name="ExportRelease"/>
+    </Configurations>
+    <Project Path="GameObjectExportGenerator/GameObjectExportGenerator.csproj"/>
+    <Project Path="GameObjectGenerator/GameObjectGenerator.csproj"/>
+    <Project Path="LocalizationGenerator/LocalizationGenerator.csproj"/>
+    <Project Path="ShaderParamGenerator/ShaderParamGenerator.csproj"/>
+    <Project Path="OrbinautFrameworkG/OrbinautFrameworkG.csproj"/>
+    <Project Path="Utils/BuildTool/BuildTool.csproj"/>
+    <Project Path="OrbinautFrameworkG.web/OrbinautFrameworkG.web.csproj">
+        <BuildType Solution="Editor|*" Project="Debug"/>
+        <Build Project="false"/>
+    </Project>
+</Solution>

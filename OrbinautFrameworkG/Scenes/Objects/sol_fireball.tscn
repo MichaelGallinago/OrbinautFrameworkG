@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dk2f1swtkjd70"]
+
+[ext_resource type="Script" uid="uid://c0nxxpjy8pw3l" path="res://Framework/Objects/Sol/SolFireball.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cbja7xq7epgdm" path="res://Assets/Sprites/spr_sol_fireball/sprite_frames.tres" id="2_frames"]
+
+[node name="SolFireball" type="AnimatedSprite2D" unique_id=887691098]
+top_level = true
+z_index = -40
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-4, -4, 8, 8)

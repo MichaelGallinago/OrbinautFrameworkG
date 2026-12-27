@@ -1,0 +1,171 @@
+[gd_scene format=3 uid="uid://dfdvcibh2xosc"]
+
+[ext_resource type="Script" uid="uid://cdv77hg36n7by" path="res://Framework/Input/VirtualControls.cs" id="1_controls"]
+[ext_resource type="Script" uid="uid://ckhw0dow53yd5" path="res://Framework/Input/VirtualButton.cs" id="2_button"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_normal_base"]
+bg_color = Color(1, 1, 1, 0.12)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 0.35)
+corner_radius_top_left = 42
+corner_radius_top_right = 42
+corner_radius_bottom_right = 42
+corner_radius_bottom_left = 42
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pressed_base"]
+bg_color = Color(1, 1, 1, 0.2)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 0.65)
+corner_radius_top_left = 42
+corner_radius_top_right = 42
+corner_radius_bottom_right = 42
+corner_radius_bottom_left = 42
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_base"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_normal_tip"]
+bg_color = Color(1, 1, 1, 0.45)
+corner_radius_top_left = 21
+corner_radius_top_right = 21
+corner_radius_bottom_right = 21
+corner_radius_bottom_left = 21
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pressed_tip"]
+bg_color = Color(1, 1, 1, 0.85)
+corner_radius_top_left = 21
+corner_radius_top_right = 21
+corner_radius_bottom_right = 21
+corner_radius_bottom_left = 21
+
+[node name="VirtualControls" type="CanvasLayer" unique_id=658008276 node_paths=PackedStringArray("_buttons", "_startButton", "_joystick", "_joystickBase", "_touchRoot")]
+process_mode = 3
+layer = 90
+script = ExtResource("1_controls")
+_buttons = [NodePath("TouchRoot/ButtonA"), NodePath("TouchRoot/ButtonB"), NodePath("TouchRoot/ButtonC"), NodePath("TouchRoot/ButtonStart")]
+_startButton = NodePath("TouchRoot/ButtonStart")
+_joystick = NodePath("TouchRoot/VirtualJoystick")
+_joystickBase = NodePath("TouchRoot/VirtualJoystickBase")
+_joystickBaseNormalStyle = SubResource("StyleBoxFlat_normal_base")
+_joystickBasePressedStyle = SubResource("StyleBoxFlat_pressed_base")
+_touchRoot = NodePath("TouchRoot")
+
+[node name="TouchRoot" type="Control" parent="." unique_id=1927772688]
+visibility_layer = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="VirtualJoystickBase" type="Panel" parent="TouchRoot" unique_id=1498203101]
+visibility_layer = 3
+layout_mode = 0
+offset_left = 24.78
+offset_top = 143.4
+offset_right = 108.78
+offset_bottom = 227.4
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_normal_base")
+
+[node name="VirtualJoystick" type="VirtualJoystick" parent="TouchRoot" unique_id=1317841965]
+visibility_layer = 3
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_vertical = 2
+theme_override_styles/normal_joystick = SubResource("StyleBoxEmpty_base")
+theme_override_styles/normal_tip = SubResource("StyleBoxFlat_normal_tip")
+theme_override_styles/pressed_joystick = SubResource("StyleBoxEmpty_base")
+theme_override_styles/pressed_tip = SubResource("StyleBoxFlat_pressed_tip")
+joystick_size = 290.44
+tip_size = 42.0
+deadzone_ratio = 0.25
+clampzone_ratio = 0.289216
+initial_offset_ratio = Vector2(0.315, 0.7725)
+action_left = &"left"
+action_right = &"right"
+action_up = &"up"
+action_down = &"down"
+
+[node name="ButtonA" type="Control" parent="TouchRoot" unique_id=959376447]
+visibility_layer = 3
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -68.0
+offset_top = -68.0
+offset_right = -12.0
+offset_bottom = -12.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("2_button")
+Label = "A"
+Radius = 28.0
+Color = Color(0.55, 0.55, 0.55, 0.6)
+
+[node name="ButtonB" type="Control" parent="TouchRoot" unique_id=1746313004]
+visibility_layer = 3
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -124.0
+offset_top = -60.0
+offset_right = -76.0
+offset_bottom = -12.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("2_button")
+Action = 5
+Label = "B"
+Color = Color(0.55, 0.55, 0.55, 0.6)
+
+[node name="ButtonC" type="Control" parent="TouchRoot" unique_id=358269598]
+visibility_layer = 3
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -60.0
+offset_top = -124.0
+offset_right = -12.0
+offset_bottom = -76.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("2_button")
+Action = 6
+Label = "C"
+Color = Color(0.55, 0.55, 0.55, 0.6)
+
+[node name="ButtonStart" type="Control" parent="TouchRoot" unique_id=956323317]
+visibility_layer = 3
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -48.0
+offset_top = 10.0
+offset_right = -12.0
+offset_bottom = 46.0
+grow_horizontal = 0
+script = ExtResource("2_button")
+Action = 7
+Icon = 1
+Radius = 18.0
+Color = Color(0.85, 0.85, 0.85, 0.5)

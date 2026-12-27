@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://f7jwt8gglx7o"]
+
+[ext_resource type="Script" uid="uid://cuo3gtrvudwpo" path="res://Framework/Objects/Masher.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cjrabantsa4bp" path="res://Assets/Sprites/spr_masher/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://cbrn5k6vdh38c" path="res://Assets/Sounds/snd_destroy.wav" id="3_destroy"]
+
+[node name="Masher" type="AnimatedSprite2D" unique_id=1897617155]
+z_index = -50
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(0.5, 0)
+script = ExtResource("1_script")
+JumpVelocityY = -5.0
+BoundsMode = 1
+BoundsLocal = Rect2(-12, -16, 24, 32)
+DestroySound = ExtResource("3_destroy")

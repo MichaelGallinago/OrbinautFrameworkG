@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d230kjpm74ovy"]
+
+[ext_resource type="Script" uid="uid://b5c76nkffhjlx" path="res://Framework/Objects/Gui/GuiSave.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cguvu3hutl0se" path="res://Assets/Sprites/spr_gui_save_sonic/sprite_frames.tres" id="2_sonic"]
+[ext_resource type="SpriteFrames" uid="uid://d1g2a2x1uuw2" path="res://Assets/Sprites/spr_gui_save_tails/sprite_frames.tres" id="3_tails"]
+[ext_resource type="SpriteFrames" uid="uid://hwoykgi4n30e" path="res://Assets/Sprites/spr_gui_save_knuckles/sprite_frames.tres" id="4_knux"]
+[ext_resource type="SpriteFrames" uid="uid://co6d6354wxcs0" path="res://Assets/Sprites/spr_gui_save_amy/sprite_frames.tres" id="5_amy"]
+
+[node name="GuiSave" type="Node2D" unique_id=1187888040 node_paths=PackedStringArray("_icon")]
+z_index = 100
+z_as_relative = false
+script = ExtResource("1_script")
+_icon = NodePath("SaveIcon")
+_sonicFrames = ExtResource("2_sonic")
+_tailsFrames = ExtResource("3_tails")
+_knucklesFrames = ExtResource("4_knux")
+_amyFrames = ExtResource("5_amy")
+
+[node name="SaveIcon" type="Sprite2D" parent="." unique_id=1187888041]

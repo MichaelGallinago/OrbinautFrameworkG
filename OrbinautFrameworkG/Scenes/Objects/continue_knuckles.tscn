@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://360h45lr35ey"]
+
+[ext_resource type="Script" uid="uid://cdwdcb2kvm7tl" path="res://Framework/Objects/Continue/ContinueKnuckles.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cxdl02biiobd3" path="res://Assets/Sprites/spr_knuckles_continue/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://c0xj15qt6ioy3" path="res://Assets/Sounds/snd_spin_charge.wav" id="3_sound"]
+[ext_resource type="Resource" uid="uid://bh26meakmu18l" path="res://Assets/Player/knuckles_animation_data.tres" id="4_anim"]
+
+[node name="ContinueKnuckles" type="AnimatedSprite2D" unique_id=256438977]
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+_animations = ExtResource("4_anim")
+_spinChargeSound = ExtResource("3_sound")

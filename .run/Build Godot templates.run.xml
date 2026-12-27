@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+    <configuration default="false" name="Build Godot templates" type="RunDotNetFile" factoryName="RunDotNetFile">
+        <option name="filePath" value="$PROJECT_DIR$/Utils/Build/build-godot-templates.cs"/>
+        <option name="programParameters" value="-ProfileFile minimal_2d.py"/>
+        <option name="terminalMode" value="Auto"/>
+        <option name="workingDirectory" value="$PROJECT_DIR$/Utils/Build"/>
+        <method v="2">
+            <option name="BuildDotNetFile"/>
+        </method>
+    </configuration>
+</component>

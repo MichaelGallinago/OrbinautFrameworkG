@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bipceaooejlid"]
+
+[ext_resource type="Script" uid="uid://dtcqse137cp25" path="res://Framework/Game.cs" id="1_script"]
+
+[node name="Game" type="Node" unique_id=924429559]
+script = ExtResource("1_script")
+CatalogPath = "uid://d3mgx6psk1avu"

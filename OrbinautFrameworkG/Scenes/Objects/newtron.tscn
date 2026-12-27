@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dlxcfvxf8j67u"]
+
+[ext_resource type="Script" uid="uid://cq2sds81jp14m" path="res://Framework/Objects/Newtron/NewtronNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://u6icda5hu1g7" path="res://Assets/Sprites/spr_newtron_editor/sprite_frames.tres" id="2_editor"]
+[ext_resource type="SpriteFrames" uid="uid://c82pm8oyg1i3v" path="res://Assets/Sprites/spr_newtron_fall_blue/sprite_frames.tres" id="3_fall_blue"]
+[ext_resource type="SpriteFrames" uid="uid://da8qa1ysoglng" path="res://Assets/Sprites/spr_newtron_fall_green/sprite_frames.tres" id="4_fall_green"]
+[ext_resource type="SpriteFrames" uid="uid://dhpk50eqjkuym" path="res://Assets/Sprites/spr_newtron_fire_blue/sprite_frames.tres" id="5_fire_blue"]
+[ext_resource type="SpriteFrames" uid="uid://crsjv2h02ruve" path="res://Assets/Sprites/spr_newtron_fire_green/sprite_frames.tres" id="6_fire_green"]
+[ext_resource type="SpriteFrames" uid="uid://c5xcvswlwwffv" path="res://Assets/Sprites/spr_newtron_fly_blue/sprite_frames.tres" id="7_fly_blue"]
+[ext_resource type="SpriteFrames" uid="uid://cpagvogvwkryy" path="res://Assets/Sprites/spr_newtron_fly_green/sprite_frames.tres" id="8_fly_green"]
+[ext_resource type="AudioStream" uid="uid://cbrn5k6vdh38c" path="res://Assets/Sounds/snd_destroy.wav" id="9_destroy"]
+[ext_resource type="PackedScene" uid="uid://yveq6fb2x5qi" path="res://Scenes/Objects/newtron_projectile.tscn" id="10_proj"]
+
+[node name="Newtron" type="AnimatedSprite2D" unique_id=2094728562]
+z_index = -40
+sprite_frames = ExtResource("2_editor")
+offset = Vector2(0.5, -0.5)
+script = ExtResource("1_script")
+_fallBlue = ExtResource("3_fall_blue")
+_fallGreen = ExtResource("4_fall_green")
+_fireBlue = ExtResource("5_fire_blue")
+_fireGreen = ExtResource("6_fire_green")
+_flyBlue = ExtResource("7_fly_blue")
+_flyGreen = ExtResource("8_fly_green")
+_projectilePrefab = ExtResource("10_proj")
+DestroySound = ExtResource("9_destroy")

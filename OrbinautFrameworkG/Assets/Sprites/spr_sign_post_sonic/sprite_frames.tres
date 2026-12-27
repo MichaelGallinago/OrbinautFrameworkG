@@ -1,0 +1,28 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://famxhsowdumm"]
+
+[ext_resource type="Texture2D" uid="uid://df7inwdd3ss3r" path="res://Assets/Sprites/spr_sign_post_sonic/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://dfj44xqcfcke" path="res://Assets/Sprites/spr_sign_post_sonic/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://g5u7rj26c5xc" path="res://Assets/Sprites/spr_sign_post_sonic/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://ydgb0yeh8u45" path="res://Assets/Sprites/spr_sign_post_sonic/frame_3.png" id="1_3"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")

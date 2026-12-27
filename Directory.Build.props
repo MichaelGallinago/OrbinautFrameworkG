@@ -1,0 +1,25 @@
+<Project>
+    <PropertyGroup>
+        <GlobalTargetFramework>net10.0</GlobalTargetFramework>
+        <LangVersion>latest</LangVersion>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+        <BuildInParallel>true</BuildInParallel>
+        <UseSharedCompilation>true</UseSharedCompilation>
+    </PropertyGroup>
+    <ItemGroup>
+        <AdditionalFiles Include="$(MSBuildThisFileDirectory)CodeMetricsConfig.txt"/>
+    </ItemGroup>
+
+    <!-- The package versions every host references. `2dog update` rewrites this block, `2dog doctor` checks it;
+         the game project's Godot.NET.Sdk version stays in its csproj (SDK resolution runs before this file). -->
+    <PropertyGroup Label="2dog">
+        <TwoDogVersion>4.8.0.233</TwoDogVersion>
+        <TwoDogNativesVersion>4.8.0.232</TwoDogNativesVersion>
+        <TwoDogGodotVersion>4.8.0</TwoDogGodotVersion>
+        <TwoDogAvaloniaVersion>12.1.1</TwoDogAvaloniaVersion>
+        <TwoDogWindowsAppSdkVersion>2.4.0</TwoDogWindowsAppSdkVersion>
+        <TwoDogAspNetCoreVersion>10.0.11</TwoDogAspNetCoreVersion>
+        <GodotEditor Condition="'$(GodotEditor)' == '' And '$(GODOT_EXE)' != ''">$(GODOT_EXE)</GodotEditor>
+    </PropertyGroup>
+</Project>

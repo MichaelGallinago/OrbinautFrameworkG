@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b61o6l83tnaqk"]
+
+[ext_resource type="Script" uid="uid://d3t4v5m0o3ps" path="res://Framework/Objects/Coconuts/CoconutsNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://b3ay3gvhp3uf8" path="res://Assets/Sprites/spr_coconuts/sprite_frames.tres" id="2_frames"]
+[ext_resource type="SpriteFrames" uid="uid://bllhsb17lpisv" path="res://Assets/Sprites/spr_coconuts_hand/sprite_frames.tres" id="3_hand"]
+[ext_resource type="AudioStream" uid="uid://cbrn5k6vdh38c" path="res://Assets/Sounds/snd_destroy.wav" id="4_destroy"]
+[ext_resource type="PackedScene" uid="uid://bw0niouqib0pr" path="res://Scenes/Objects/coconuts_projectile.tscn" id="5_proj"]
+
+[node name="Coconuts" type="AnimatedSprite2D" unique_id=1981822777 node_paths=PackedStringArray("HandSprite")]
+z_index = -40
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(5, 8.5)
+script = ExtResource("1_script")
+_projectilePrefab = ExtResource("5_proj")
+HandSprite = NodePath("Hand")
+BoundsMode = 1
+BoundsLocal = Rect2(-12, -16, 24, 32)
+DestroySound = ExtResource("4_destroy")
+
+[node name="Hand" type="AnimatedSprite2D" parent="." unique_id=1981822778]
+sprite_frames = ExtResource("3_hand")

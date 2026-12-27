@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cjqp65bnw0l10"]
+
+[ext_resource type="Script" uid="uid://c30aqomv3e3wx" path="res://Framework/Objects/CollapsingFloor/LedgeGhz.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://c55cpb1f5kby1" path="res://Assets/Sprites/spr_ledge_ghz/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://cc4ifmn3cg7be" path="res://Assets/Sounds/snd_break_ledge.wav" id="3_sound"]
+
+[node name="LedgeGhz" type="AnimatedSprite2D" unique_id=967848406]
+z_index = -50
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(0, 16)
+script = ExtResource("1_script")
+BoundsMode = 2
+BoundsLocal = Rect2(-48, -16, 96, 16)
+_sound = ExtResource("3_sound")

@@ -1,0 +1,33 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://da8qa1ysoglng"]
+
+[ext_resource type="Texture2D" uid="uid://j0n4rjkfom1i" path="res://Assets/Sprites/spr_newtron_fall_green/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://6648ucexmaeq" path="res://Assets/Sprites/spr_newtron_fall_green/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://bcwfghx6gh7p7" path="res://Assets/Sprites/spr_newtron_fall_green/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://dw7nptalvq4wy" path="res://Assets/Sprites/spr_newtron_fall_green/frame_3.png" id="1_3"]
+[ext_resource type="Texture2D" uid="uid://c78otby2du0l3" path="res://Assets/Sprites/spr_newtron_fall_green/frame_4.png" id="1_4"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")
+CenterOffset = Vector2(0, -0.5)

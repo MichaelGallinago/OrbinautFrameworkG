@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dacl6uw3lkw3a"]
+
+[ext_resource type="Script" uid="uid://c26qv8eielfn4" path="res://Framework/Objects/Points.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dv6n5dj12en6" path="res://Assets/Sprites/spr_points/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://dt3tr3sbm57h0" path="res://Assets/Sounds/snd_points.wav" id="3_sound"]
+
+[node name="Points" type="AnimatedSprite2D" unique_id=1357625821]
+z_index = -50
+z_as_relative = false
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(0.5, 0.5)
+script = ExtResource("1_script")
+_sound = ExtResource("3_sound")

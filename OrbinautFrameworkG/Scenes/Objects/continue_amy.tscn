@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bjkdnmk57yt0q"]
+
+[ext_resource type="Script" uid="uid://c336cf4nuqe14" path="res://Framework/Objects/Continue/ContinueAmy.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://tg4gcdyn6egj" path="res://Assets/Sprites/spr_amy_continue/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://c0xj15qt6ioy3" path="res://Assets/Sounds/snd_spin_charge.wav" id="3_sound"]
+[ext_resource type="Resource" uid="uid://nbovdpesxtdc" path="res://Assets/Player/amy_animation_data.tres" id="4_anim"]
+
+[node name="ContinueAmy" type="AnimatedSprite2D" unique_id=1700135148]
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+_animations = ExtResource("4_anim")
+_spinChargeSound = ExtResource("3_sound")

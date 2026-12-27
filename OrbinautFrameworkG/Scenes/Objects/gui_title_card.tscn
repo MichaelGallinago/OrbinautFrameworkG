@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://xif5wacfi8i1"]
+
+[ext_resource type="Script" uid="uid://c16oewr862hdx" path="res://Framework/Objects/Gui/GuiTitleCard.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dfab0uyv0jf28" path="res://Assets/Sprites/spr_gui_card_banner/sprite_frames.tres" id="2_banner"]
+[ext_resource type="SpriteFrames" uid="uid://becl1ghanieto" path="res://Assets/Sprites/spr_gui_act/sprite_frames.tres" id="3_act"]
+[ext_resource type="FontFile" uid="uid://dn2dfj64v45q7" path="res://Assets/Fonts/spr_font_large/spr_font_large.fnt" id="4_large"]
+
+[node name="GuiTitleCard" type="Node2D" unique_id=500348291 node_paths=PackedStringArray("_canvasLayer", "_bannerIcon", "_actIcon", "_zoneNameText", "_zoneText")]
+z_index = 25
+z_as_relative = false
+script = ExtResource("1_script")
+_canvasLayer = NodePath("TitleCardCanvas")
+_bannerIcon = NodePath("TitleCardCanvas/BannerIcon")
+_actIcon = NodePath("TitleCardCanvas/ActIcon")
+_zoneNameText = NodePath("TitleCardCanvas/ZoneNameText")
+_zoneText = NodePath("TitleCardCanvas/ZoneText")
+_bannerFrames = ExtResource("2_banner")
+_actFrames = ExtResource("3_act")
+_largeFont = ExtResource("4_large")
+
+[node name="TitleCardCanvas" type="CanvasLayer" parent="." unique_id=500348292]
+layer = 110
+visible = false
+
+[node name="BannerIcon" type="Sprite2D" parent="TitleCardCanvas" unique_id=500348293]
+visibility_layer = 3
+centered = false
+offset = Vector2(-32, -152)
+
+[node name="ActIcon" type="Sprite2D" parent="TitleCardCanvas" unique_id=500348294]
+visibility_layer = 3
+centered = false
+offset = Vector2(-11, -16)
+
+[node name="ZoneNameText" type="Label" parent="TitleCardCanvas" unique_id=500348295]
+visibility_layer = 3
+horizontal_alignment = 2
+
+[node name="ZoneText" type="Label" parent="TitleCardCanvas" unique_id=500348296]
+visibility_layer = 3
+horizontal_alignment = 2

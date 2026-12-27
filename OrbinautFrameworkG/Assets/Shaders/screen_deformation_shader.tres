@@ -1,0 +1,46 @@
+[gd_resource type="Shader" format=3 uid="uid://drpxjvuofppgq"]
+
+[resource]
+code = "shader_type canvas_item;
+
+uniform sampler2D screen_texture : hint_screen_texture, filter_nearest;
+uniform vec4 u_context_rect;
+uniform float u_offset;
+uniform float u_width;
+uniform vec2 u_view_size;
+uniform float u_data_size_a;
+uniform float u_data_size_b;
+uniform sampler2D u_data_a : filter_nearest;
+uniform sampler2D u_data_b : filter_nearest;
+
+void fragment()
+{
+	vec2 uv = SCREEN_UV;
+	vec2 p = SCREEN_UV * u_view_size;
+	float y = p.y;
+
+	if (p.x >= u_context_rect.x && p.y >= u_context_rect.y &&
+		p.x <= u_context_rect.z && p.y <= u_context_rect.w)
+	{
+		if (u_data_size_b > 0.0)
+		{
+			float idx = mod(mod(u_offset + y, u_data_size_b) + u_data_size_b, u_data_size_b);
+			float u = (floor(idx) + 0.5) / u_data_size_b;
+			uv.x -= texture(u_data_b, vec2(u, 0.5)).r / u_width;
+			uv.x = clamp(uv.x, 0.0, 1.0);
+		}
+	}
+	else
+	{
+		if (u_data_size_a > 0.0)
+		{
+			float idx = mod(mod(u_offset + y, u_data_size_a) + u_data_size_a, u_data_size_a);
+			float u = (floor(idx) + 0.5) / u_data_size_a;
+			uv.x -= texture(u_data_a, vec2(u, 0.5)).r / u_width;
+			uv.x = clamp(uv.x, 0.0, 1.0);
+		}
+	}
+
+	COLOR = texture(screen_texture, uv);
+}
+"

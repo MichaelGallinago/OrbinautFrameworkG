@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata"
+                id="root"
+                xmlns="">
+        <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+        <xsd:element name="root" msdata:IsDataSet="true">
+            <xsd:complexType>
+                <xsd:choice maxOccurs="unbounded">
+                    <xsd:element name="metadata">
+                        <xsd:complexType>
+                            <xsd:sequence>
+                                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+                            </xsd:sequence>
+                            <xsd:attribute name="name" use="required" type="xsd:string"/>
+                            <xsd:attribute name="type" type="xsd:string"/>
+                            <xsd:attribute name="mimetype" type="xsd:string"/>
+                            <xsd:attribute ref="xml:space"/>
+                        </xsd:complexType>
+                    </xsd:element>
+                    <xsd:element name="assembly">
+                        <xsd:complexType>
+                            <xsd:attribute name="alias" type="xsd:string"/>
+                            <xsd:attribute name="name" type="xsd:string"/>
+                        </xsd:complexType>
+                    </xsd:element>
+                    <xsd:element name="data">
+                        <xsd:complexType>
+                            <xsd:sequence>
+                                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+                            </xsd:sequence>
+                            <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+                            <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+                            <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+                            <xsd:attribute ref="xml:space"/>
+                        </xsd:complexType>
+                    </xsd:element>
+                    <xsd:element name="resheader">
+                        <xsd:complexType>
+                            <xsd:sequence>
+                                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                            </xsd:sequence>
+                            <xsd:attribute name="name" type="xsd:string" use="required"/>
+                        </xsd:complexType>
+                    </xsd:element>
+                </xsd:choice>
+            </xsd:complexType>
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>2.0</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+            PublicKeyToken=b77a5c561934e089
+        </value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+            PublicKeyToken=b77a5c561934e089
+        </value>
+    </resheader>
+    <data name="Character.Amy" xml:space="preserve">
+    <value>AMY</value>
+  </data>
+    <data name="Character.Knuckles" xml:space="preserve">
+    <value>KNUCKLES</value>
+  </data>
+    <data name="Character.Sonic" xml:space="preserve">
+    <value>SONIC</value>
+  </data>
+    <data name="Character.Tails" xml:space="preserve">
+    <value>TAILS</value>
+  </data>
+    <data name="Gui.Zone" xml:space="preserve">
+    <value>ZONE</value>
+  </data>
+    <data name="GuiResults.Got" xml:space="preserve">
+    <value>GOT</value>
+  </data>
+    <data name="GuiResults.ThroughAct" xml:space="preserve">
+    <value>THROUGH ACT</value>
+  </data>
+    <data name="GuiResults.ThroughZone" xml:space="preserve">
+    <value>THROUGH ZONE</value>
+  </data>
+    <data name="GuiResultsSpecial.ChaosEmerald" xml:space="preserve">
+    <value>CHAOS EMERALD</value>
+  </data>
+    <data name="GuiResultsSpecial.ChaosEmeralds" xml:space="preserve">
+    <value>CHAOS EMERALDS</value>
+  </data>
+    <data name="GuiResultsSpecial.GotA" xml:space="preserve">
+    <value>{0} GOT A</value>
+  </data>
+    <data name="GuiResultsSpecial.HasAllThe" xml:space="preserve">
+    <value>{0} HAS ALL THE</value>
+  </data>
+    <data name="GuiResultsSpecial.NowCanBe" xml:space="preserve">
+    <value>NOW {0} CAN BE</value>
+  </data>
+    <data name="GuiResultsSpecial.SpecialStage" xml:space="preserve">
+    <value>SPECIAL STAGE</value>
+  </data>
+    <data name="GuiResultsSpecial.SuperName" xml:space="preserve">
+    <value>SUPER {0}</value>
+  </data>
+    <data name="Window.Title" xml:space="preserve">
+    <value>ORBINAUT FRAMEWORK GAME</value>
+  </data>
+    <data name="Window.TitleDevSuffix" xml:space="preserve">
+    <value> (Developer Mode)</value>
+  </data>
+    <data name="Discord.InMenus" xml:space="preserve">
+    <value>In Menus</value>
+  </data>
+    <data name="Discord.LevelSelect" xml:space="preserve">
+    <value>LEVEL SELECT</value>
+  </data>
+    <data name="Discord.BonusStage" xml:space="preserve">
+    <value>BONUS STAGE</value>
+  </data>
+    <data name="Discord.SpecialStage" xml:space="preserve">
+    <value>SPECIAL STAGE</value>
+  </data>
+    <data name="Discord.SingleAct" xml:space="preserve">
+    <value>Single Act</value>
+  </data>
+    <data name="Discord.Act" xml:space="preserve">
+    <value>Act {0}</value>
+  </data>
+    <data name="SpecialStage.Title" xml:space="preserve">
+    <value>* SPECIAL STAGE *</value>
+  </data>
+    <data name="SpecialStage.GotEmerald" xml:space="preserve">
+    <value>YOU GOT A CHAOS EMERALD!</value>
+  </data>
+    <data name="SpecialStage.GotAllEmeralds" xml:space="preserve">
+    <value>YOU GOT ALL CHAOS EMERALDS!</value>
+  </data>
+    <data name="SpecialStage.PressAction" xml:space="preserve">
+    <value>PRESS ACTION 1 TO GET A CHAOS EMERALD</value>
+  </data>
+    <data name="SpecialStage.PressStart" xml:space="preserve">
+    <value>PRESS START TO LEAVE</value>
+  </data>
+    <data name="BonusStage.Title" xml:space="preserve">
+    <value>* BONUS STAGE *</value>
+  </data>
+    <data name="BonusStage.PressAction1" xml:space="preserve">
+    <value>PRESS ACTION 1 TO RECEIVE 10 RINGS</value>
+  </data>
+    <data name="BonusStage.PressAction2" xml:space="preserve">
+    <value>PRESS ACTION 2 TO GET A RANDOM SHIELD</value>
+  </data>
+    <data name="BonusStage.PressStart" xml:space="preserve">
+    <value>PRESS START TO LEAVE</value>
+  </data>
+    <data name="ContinueRoom.Title" xml:space="preserve">
+    <value>CONTINUE</value>
+  </data>
+    <data name="DevMenu.MainMenuTitle" xml:space="preserve">
+    <value>ORBINAUT FRAMEWORK</value>
+  </data>
+    <data name="DevMenu.MainMenuSubtitle" xml:space="preserve">
+    <value>Default Menu</value>
+  </data>
+    <data name="DevMenu.StartGameTitle" xml:space="preserve">
+    <value>START GAME</value>
+  </data>
+    <data name="DevMenu.StartGameHint" xml:space="preserve">
+    <value>Press action 3 to delete a save file</value>
+  </data>
+    <data name="DevMenu.RoomSelectTitle" xml:space="preserve">
+    <value>ROOM SELECT</value>
+  </data>
+    <data name="DevMenu.SettingsTitle" xml:space="preserve">
+    <value>SETTINGS</value>
+  </data>
+    <data name="DevMenu.Player1SelectTitle" xml:space="preserve">
+    <value>PLAYER 1 SELECT</value>
+  </data>
+    <data name="DevMenu.Player2SelectTitle" xml:space="preserve">
+    <value>PLAYER 2 SELECT</value>
+  </data>
+    <data name="DevMenu.LanLobbyTitle" xml:space="preserve">
+    <value>NETWORK CO-OP LOBBY</value>
+  </data>
+    <data name="DevMenu.StartGame" xml:space="preserve">
+    <value>START GAME</value>
+  </data>
+    <data name="DevMenu.RoomSelect" xml:space="preserve">
+    <value>ROOM SELECT</value>
+  </data>
+    <data name="DevMenu.Settings" xml:space="preserve">
+    <value>SETTINGS</value>
+  </data>
+    <data name="DevMenu.NetworkCoOp" xml:space="preserve">
+    <value>NETWORK CO-OP</value>
+  </data>
+    <data name="DevMenu.CloseGame" xml:space="preserve">
+    <value>CLOSE GAME</value>
+  </data>
+    <data name="DevMenu.NoSave" xml:space="preserve">
+    <value>NO SAVE</value>
+  </data>
+    <data name="DevMenu.SaveSlot" xml:space="preserve">
+    <value>SAVE {0}</value>
+  </data>
+    <data name="DevMenu.SaveSlotHeader" xml:space="preserve">
+    <value>save slot: {0}</value>
+  </data>
+    <data name="DevMenu.NoPlayer2" xml:space="preserve">
+    <value>NO PLAYER 2</value>
+  </data>
+    <data name="DevMenu.You" xml:space="preserve">
+    <value>YOU</value>
+  </data>
+    <data name="DevMenu.CompletedGame" xml:space="preserve">
+    <value>COMPLETED GAME {0}</value>
+  </data>
+    <data name="DevMenu.SavedGame" xml:space="preserve">
+    <value>SAVED GAME {0}</value>
+  </data>
+    <data name="DevMenuSettings.Controls" xml:space="preserve">
+    <value>CONTROLS</value>
+  </data>
+    <data name="DevMenuSettings.GamepadRumble" xml:space="preserve">
+    <value>GAMEPAD RUMBLE</value>
+  </data>
+    <data name="DevMenuSettings.BgmVolume" xml:space="preserve">
+    <value>BGM VOLUME</value>
+  </data>
+    <data name="DevMenuSettings.SfxVolume" xml:space="preserve">
+    <value>SFX VOLUME</value>
+  </data>
+    <data name="DevMenuSettings.AspectRatio" xml:space="preserve">
+    <value>ASPECT RATIO</value>
+  </data>
+    <data name="DevMenuSettings.Auto" xml:space="preserve">
+    <value>AUTO</value>
+  </data>
+    <data name="DevMenuSettings.Borderless" xml:space="preserve">
+    <value>BORDERLESS</value>
+  </data>
+    <data name="DevMenuSettings.WindowScale" xml:space="preserve">
+    <value>WINDOW SCALE</value>
+  </data>
+    <data name="DevMenuSettings.ScaleMode" xml:space="preserve">
+    <value>SCALE MODE</value>
+  </data>
+    <data name="DevMenuSettings.ScaleModeStretch" xml:space="preserve">
+    <value>STRETCH</value>
+  </data>
+    <data name="DevMenuSettings.ScaleModeFit" xml:space="preserve">
+    <value>FIT</value>
+  </data>
+    <data name="DevMenuSettings.ScaleModeInteger" xml:space="preserve">
+    <value>INTEGER</value>
+  </data>
+    <data name="DevMenuSettings.WindowMode" xml:space="preserve">
+    <value>WINDOW MODE</value>
+  </data>
+    <data name="DevMenuSettings.Vsync" xml:space="preserve">
+    <value>VSYNC</value>
+  </data>
+    <data name="DevMenuSettings.FrameLimit" xml:space="preserve">
+    <value>FRAME LIMIT</value>
+  </data>
+    <data name="DevMenuSettings.SimulationRate" xml:space="preserve">
+    <value>SIMULATION RATE</value>
+  </data>
+    <data name="DevMenuSettings.TouchOpacity" xml:space="preserve">
+    <value>TOUCH OPACITY</value>
+  </data>
+    <data name="DevMenuSettings.True" xml:space="preserve">
+    <value>TRUE</value>
+  </data>
+    <data name="DevMenuSettings.False" xml:space="preserve">
+    <value>FALSE</value>
+  </data>
+    <data name="DevMenuSettings.Unlimited" xml:space="preserve">
+    <value>UNLIMITED</value>
+  </data>
+    <data name="DevMenuSettings.Sync" xml:space="preserve">
+    <value>SYNC</value>
+  </data>
+    <data name="DevMenuSettings.Fullscreen" xml:space="preserve">
+    <value>FULLSCREEN</value>
+  </data>
+    <data name="DevMenuSettings.Windowed" xml:space="preserve">
+    <value>WINDOWED</value>
+  </data>
+    <data name="DevMenuLan.ModeLan" xml:space="preserve">
+    <value>MODE: LAN</value>
+  </data>
+    <data name="DevMenuLan.ModeSteamSdr" xml:space="preserve">
+    <value>MODE: STEAM (SDR)</value>
+  </data>
+    <data name="DevMenuLan.ModeSteamNotRunning" xml:space="preserve">
+    <value>MODE: STEAM (NOT RUNNING)</value>
+  </data>
+    <data name="DevMenuLan.RoleHost" xml:space="preserve">
+    <value>ROLE: HOST</value>
+  </data>
+    <data name="DevMenuLan.RoleClient" xml:space="preserve">
+    <value>ROLE: CLIENT</value>
+  </data>
+    <data name="DevMenuLan.CharacterFormat" xml:space="preserve">
+    <value>CHARACTER: {0}</value>
+  </data>
+    <data name="DevMenuLan.StageFormat" xml:space="preserve">
+    <value>STAGE: {0}</value>
+  </data>
+    <data name="DevMenuLan.StageFromHost" xml:space="preserve">
+    <value>STAGE: FROM HOST</value>
+  </data>
+    <data name="DevMenuLan.StatusSteamOffline" xml:space="preserve">
+    <value>STATUS: STEAM OFFLINE</value>
+  </data>
+    <data name="DevMenuLan.SteamOffline" xml:space="preserve">
+    <value>STEAM OFFLINE</value>
+  </data>
+    <data name="DevMenuLan.StatusCreatingLobby" xml:space="preserve">
+    <value>STATUS: CREATING LOBBY...</value>
+  </data>
+    <data name="DevMenuLan.StartGame" xml:space="preserve">
+    <value>START GAME</value>
+  </data>
+    <data name="DevMenuLan.InviteFriends" xml:space="preserve">
+    <value>INVITE FRIENDS</value>
+  </data>
+    <data name="DevMenuLan.WaitingForHost" xml:space="preserve">
+    <value>WAITING FOR HOST...</value>
+  </data>
+    <data name="DevMenuLan.Cancel" xml:space="preserve">
+    <value>CANCEL</value>
+  </data>
+    <data name="DevMenuLan.JoinViaSteam" xml:space="preserve">
+    <value>JOIN VIA STEAM</value>
+  </data>
+    <data name="DevMenuLan.PortFormat" xml:space="preserve">
+    <value>PORT: {0}</value>
+  </data>
+    <data name="DevMenuLan.TargetAutoLan" xml:space="preserve">
+    <value>TARGET: AUTO (LAN)</value>
+  </data>
+    <data name="DevMenuLan.TargetFormat" xml:space="preserve">
+    <value>TARGET: {0}:{1}</value>
+  </data>
+    <data name="DevMenuLan.CancelHost" xml:space="preserve">
+    <value>CANCEL HOST</value>
+  </data>
+    <data name="DevMenuLan.StartHost" xml:space="preserve">
+    <value>START HOST</value>
+  </data>
+    <data name="DevMenuLan.CancelSearch" xml:space="preserve">
+    <value>CANCEL SEARCH</value>
+  </data>
+    <data name="DevMenuLan.Connect" xml:space="preserve">
+    <value>CONNECT</value>
+  </data>
+    <data name="DevMenuLan.StatusWaitingFormat" xml:space="preserve">
+    <value>STATUS: WAITING ({0}/4)...</value>
+  </data>
+    <data name="DevMenuLan.StatusSearching" xml:space="preserve">
+    <value>STATUS: SEARCHING...</value>
+  </data>
+    <data name="DevMenuLan.StatusConnectedHostFormat" xml:space="preserve">
+    <value>STATUS: CONNECTED ({0}/4)</value>
+  </data>
+    <data name="DevMenuLan.StatusConnectedClientFormat" xml:space="preserve">
+    <value>STATUS: CONNECTED (P{0})</value>
+  </data>
+    <data name="DevMenuLan.StatusIdle" xml:space="preserve">
+    <value>STATUS: IDLE</value>
+  </data>
+    <data name="DevMenuLan.AddressEditorTitle" xml:space="preserve">
+    <value>SET TARGET ADDRESS</value>
+  </data>
+    <data name="DevMenuLan.AddressEditorHint" xml:space="preserve">
+    <value>Action 3: Paste from Clipboard</value>
+  </data>
+    <data name="DevMenuLan.ResolvedFormat" xml:space="preserve">
+    <value>RESOLVED: {0}.{1}.{2}.{3}:{4}</value>
+  </data>
+    <data name="DevMenuControls.Title" xml:space="preserve">
+    <value>CONTROL SETTINGS</value>
+  </data>
+    <data name="DevMenuControls.DeviceKeyboard" xml:space="preserve">
+    <value>KEYBOARD</value>
+  </data>
+    <data name="DevMenuControls.DeviceMouse" xml:space="preserve">
+    <value>MOUSE</value>
+  </data>
+    <data name="DevMenuControls.DeviceGamepad" xml:space="preserve">
+    <value>GAMEPAD</value>
+  </data>
+    <data name="DevMenuControls.DeviceGamepadIndexFormat" xml:space="preserve">
+    <value>GAMEPAD {0}</value>
+  </data>
+    <data name="DevMenuControls.StatusConnected" xml:space="preserve">
+    <value>CONNECTED</value>
+  </data>
+    <data name="DevMenuControls.StatusDisconnected" xml:space="preserve">
+    <value>DISCONNECTED</value>
+  </data>
+    <data name="DevMenuControls.HeaderAction" xml:space="preserve">
+    <value>ACTION</value>
+  </data>
+    <data name="DevMenuControls.HeaderSlot1" xml:space="preserve">
+    <value>SLOT 1</value>
+  </data>
+    <data name="DevMenuControls.HeaderSlot2" xml:space="preserve">
+    <value>SLOT 2</value>
+  </data>
+    <data name="DevMenuControls.HeaderSlot3" xml:space="preserve">
+    <value>SLOT 3</value>
+  </data>
+    <data name="DevMenuControls.ActionUp" xml:space="preserve">
+    <value>UP</value>
+  </data>
+    <data name="DevMenuControls.ActionDown" xml:space="preserve">
+    <value>DOWN</value>
+  </data>
+    <data name="DevMenuControls.ActionLeft" xml:space="preserve">
+    <value>LEFT</value>
+  </data>
+    <data name="DevMenuControls.ActionRight" xml:space="preserve">
+    <value>RIGHT</value>
+  </data>
+    <data name="DevMenuControls.Action1" xml:space="preserve">
+    <value>ACTION 1</value>
+  </data>
+    <data name="DevMenuControls.Action2" xml:space="preserve">
+    <value>ACTION 2</value>
+  </data>
+    <data name="DevMenuControls.Action3" xml:space="preserve">
+    <value>ACTION 3</value>
+  </data>
+    <data name="DevMenuControls.ActionStart" xml:space="preserve">
+    <value>START</value>
+  </data>
+    <data name="DevMenuControls.PopupBind" xml:space="preserve">
+    <value>BIND</value>
+  </data>
+    <data name="DevMenuControls.PopupClear" xml:space="preserve">
+    <value>CLEAR</value>
+  </data>
+    <data name="DevMenuControls.PopupCancel" xml:space="preserve">
+    <value>CANCEL</value>
+  </data>
+    <data name="DevMenuControls.Apply" xml:space="preserve">
+    <value>APPLY</value>
+  </data>
+    <data name="DevMenuControls.Cancel" xml:space="preserve">
+    <value>CANCEL</value>
+  </data>
+    <data name="DevMenuControls.Default" xml:space="preserve">
+    <value>DEFAULT</value>
+  </data>
+    <data name="DevMenuControls.ListeningPromptFormat" xml:space="preserve">
+    <value>PRESS INPUT... ({0})</value>
+  </data>
+    <data name="DevMenuControls.ErrorMissingRequired" xml:space="preserve">
+    <value>BIND ALL ACTIONS ON KB/MOUSE</value>
+  </data>
+    <data name="DevMenuControls.ErrorGamepadDisconnected" xml:space="preserve">
+    <value>CONNECT A GAMEPAD TO BIND</value>
+  </data>
+</root>

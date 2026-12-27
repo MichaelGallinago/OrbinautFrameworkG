@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://iungc3nwwsls"]
+
+[ext_resource type="Script" uid="uid://dfw3qy7onkji3" path="res://Framework/Objects/Score/ScoreNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://bduc8ybl271ba" path="res://Assets/Sprites/spr_score/sprite_frames.tres" id="2_frames"]
+
+[node name="Score" type="AnimatedSprite2D" unique_id=1025397617]
+z_index = -10
+use_parent_material = true
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

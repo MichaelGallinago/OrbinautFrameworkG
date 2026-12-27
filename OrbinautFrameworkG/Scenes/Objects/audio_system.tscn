@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://kw5i25h5ym7o"]
+
+[ext_resource type="Script" uid="uid://bgiyikfnhjtxi" path="res://Framework/Audio/AudioSystem.cs" id="1_audio"]
+
+[node name="AudioSystem" type="Node" unique_id=458774395 node_paths=PackedStringArray("_bgmPlayers", "_jinglePlayer", "_sfxPlayers")]
+script = ExtResource("1_audio")
+_bgmPlayers = [NodePath("Bgm0"), NodePath("Bgm1"), NodePath("Bgm2")]
+_jinglePlayer = NodePath("Jingle")
+_sfxPlayers = [NodePath("Sfx1"), NodePath("Sfx2"), NodePath("Sfx3"), NodePath("Sfx4"), NodePath("Sfx5"), NodePath("Sfx6"), NodePath("Sfx7"), NodePath("Sfx8")]
+
+[node name="Bgm0" type="AudioStreamPlayer" parent="." unique_id=2081466441]
+bus = &"Music"
+
+[node name="Bgm1" type="AudioStreamPlayer" parent="." unique_id=1637248611]
+bus = &"Music"
+
+[node name="Bgm2" type="AudioStreamPlayer" parent="." unique_id=2089460605]
+bus = &"Music"
+
+[node name="Jingle" type="AudioStreamPlayer" parent="." unique_id=1368134417]
+bus = &"Jingle"
+
+[node name="Sfx1" type="AudioStreamPlayer" parent="." unique_id=1414915297]
+bus = &"SFX"
+
+[node name="Sfx2" type="AudioStreamPlayer" parent="." unique_id=1588002285]
+bus = &"SFX"
+
+[node name="Sfx3" type="AudioStreamPlayer" parent="." unique_id=1552304360]
+bus = &"SFX"
+
+[node name="Sfx4" type="AudioStreamPlayer" parent="." unique_id=1919787076]
+bus = &"SFX"
+
+[node name="Sfx5" type="AudioStreamPlayer" parent="." unique_id=234547516]
+bus = &"SFX"
+
+[node name="Sfx6" type="AudioStreamPlayer" parent="." unique_id=643104413]
+bus = &"SFX"
+
+[node name="Sfx7" type="AudioStreamPlayer" parent="." unique_id=137380517]
+bus = &"SFX"
+
+[node name="Sfx8" type="AudioStreamPlayer" parent="." unique_id=1338934718]
+bus = &"SFX"

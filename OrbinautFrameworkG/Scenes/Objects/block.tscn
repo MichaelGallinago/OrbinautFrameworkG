@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://db4e8wqicfsm6"]
+
+[ext_resource type="Script" uid="uid://xnbwcixlpwlo" path="res://Framework/Objects/Block/BlockNode.cs" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://da6hlawu2jl07" path="res://Assets/Sprites/spr_block/frame_0.png" id="2_texture"]
+[ext_resource type="AudioStream" uid="uid://dhrlovsi4553i" path="res://Assets/Sounds/snd_break_block.wav" id="3_sound"]
+
+[node name="Block" type="Sprite2D" unique_id=522725495]
+z_index = -40
+texture = ExtResource("2_texture")
+script = ExtResource("1_script")
+_sound = ExtResource("3_sound")

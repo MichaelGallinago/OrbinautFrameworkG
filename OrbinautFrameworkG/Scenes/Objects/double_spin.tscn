@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bpq765841i55x"]
+
+[ext_resource type="Script" uid="uid://c4hokxcd0ahvu" path="res://Framework/Player/Effects/DoubleSpin.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://traa18wbwnhl" path="res://Assets/Sprites/spr_double_spin/sprite_frames.tres" id="2_frames"]
+
+[node name="DoubleSpin" type="AnimatedSprite2D" unique_id=898066320]
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")

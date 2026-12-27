@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cd6rnp4f58aiy"]
+
+[ext_resource type="Script" uid="uid://bcayanmgbb1h2" path="res://Framework/Objects/SpiralPath/SpiralPathNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://bfrcin8lga5d1" path="res://Assets/Sprites/spr_spiral_path/sprite_frames.tres" id="2_frames"]
+
+[node name="SpiralPath" type="Node2D" unique_id=1158384168]
+use_parent_material = true
+script = ExtResource("1_script")
+Frames = ExtResource("2_frames")

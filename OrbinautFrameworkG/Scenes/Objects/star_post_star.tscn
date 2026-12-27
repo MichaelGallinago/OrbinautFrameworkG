@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b68jpo023v8b7"]
+
+[ext_resource type="Script" uid="uid://ctth7q8hr4msn" path="res://Framework/Objects/StarPost/StarPostStar.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://rbnh1c6fq1cx" path="res://Assets/Sprites/spr_star_post_star/sprite_frames.tres" id="2_frames"]
+
+[node name="StarPostStar" type="AnimatedSprite2D" unique_id=2126987391]
+z_index = -58
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(0.5, 0.5)
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-4, -4, 9, 9)

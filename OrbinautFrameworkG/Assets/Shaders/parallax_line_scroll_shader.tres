@@ -1,0 +1,38 @@
+[gd_resource type="Shader" format=3 uid="uid://c8prlx1nscrl0"]
+
+[resource]
+code = "shader_type canvas_item;
+render_mode unshaded;
+
+uniform vec4 u_atlas_params = vec4(0.5, 0.5, 1.0, 1.0);
+uniform vec4 u_sprite_params = vec4(1.0, 1.0, 1.0, 1.0);
+uniform vec4 u_quad_params = vec4(0.0, 1.0, 0.0, 1.0);
+uniform vec4 u_scroll_params = vec4(0.0, 0.0, 0.0, 0.0);
+
+varying vec4 v_colour;
+varying vec2 v_local_pos;
+
+void vertex()
+{
+    v_colour = COLOR;
+    v_local_pos = vec2(
+        u_quad_params.x + UV.x * u_quad_params.y,
+        u_quad_params.z + UV.y * u_quad_params.w
+    );
+}
+
+void fragment()
+{
+    float sprite_y = clamp(v_local_pos.y, 0.0, u_sprite_params.y - 0.001);
+    float line_index = floor(sprite_y * u_sprite_params.w);
+    float anchor_x = floor(u_scroll_params.x + line_index * u_scroll_params.y)
+                   + u_scroll_params.z
+                   + floor(line_index * u_scroll_params.w);
+
+    float fx = floor(v_local_pos.x - anchor_x);
+    float pixel_x = clamp(fx - u_sprite_params.x * floor((fx + 0.5) * u_sprite_params.z), 0.0, u_sprite_params.x - 1.0);
+    float pixel_y = clamp(floor(sprite_y), 0.0, u_sprite_params.y - 1.0);
+    vec2 atlas_uv = u_atlas_params.xy + vec2(pixel_x, pixel_y) * u_atlas_params.zw;
+    COLOR = texture(TEXTURE, atlas_uv) * v_colour;
+}
+"

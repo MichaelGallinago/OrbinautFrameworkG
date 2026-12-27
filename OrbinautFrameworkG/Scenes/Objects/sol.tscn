@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://ds8t8bwm3rl1q"]
+
+[ext_resource type="Script" uid="uid://bv8mupmnyvr1l" path="res://Framework/Objects/Sol/SolNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cxfr02yvwhts3" path="res://Assets/Sprites/spr_sol/sprite_frames.tres" id="2_frames"]
+[ext_resource type="AudioStream" uid="uid://cbrn5k6vdh38c" path="res://Assets/Sounds/snd_destroy.wav" id="3_destroy"]
+[ext_resource type="PackedScene" uid="uid://dk2f1swtkjd70" path="res://Scenes/Objects/sol_fireball.tscn" id="6_fireball"]
+
+[node name="Sol" type="AnimatedSprite2D" unique_id=1532900521 node_paths=PackedStringArray("_embeddedFireballs")]
+z_index = -40
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+_embeddedFireballs = [NodePath("SolFireball1"), NodePath("SolFireball2"), NodePath("SolFireball3"), NodePath("SolFireball4")]
+_fireballPrefab = ExtResource("6_fireball")
+BoundsMode = 1
+BoundsLocal = Rect2(-6, -6, 12, 12)
+DestroySound = ExtResource("3_destroy")
+
+[node name="SolFireball1" parent="." unique_id=1520895014 instance=ExtResource("6_fireball")]
+visible = false
+
+[node name="SolFireball2" parent="." unique_id=57675708 instance=ExtResource("6_fireball")]
+visible = false
+
+[node name="SolFireball3" parent="." unique_id=841849137 instance=ExtResource("6_fireball")]
+visible = false
+
+[node name="SolFireball4" parent="." unique_id=133982439 instance=ExtResource("6_fireball")]
+visible = false

@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://4ynvsnttuprd"]
+
+[ext_resource type="Script" uid="uid://d2yktwp5d0ryb" path="res://Framework/Objects/Gui/GuiHud.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://hey2u0sbh7u" path="res://Assets/Sprites/spr_gui_hud_score/sprite_frames.tres" id="2_score"]
+[ext_resource type="SpriteFrames" uid="uid://clnwwlx1rv65r" path="res://Assets/Sprites/spr_gui_hud_time/sprite_frames.tres" id="3_time"]
+[ext_resource type="SpriteFrames" uid="uid://bx00iwi7vxsob" path="res://Assets/Sprites/spr_gui_hud_rings/sprite_frames.tres" id="4_rings"]
+[ext_resource type="SpriteFrames" uid="uid://dfcoce0wfef6g" path="res://Assets/Sprites/spr_gui_hud_lives/sprite_frames.tres" id="5_lives"]
+[ext_resource type="FontFile" uid="uid://eokplesrcyx" path="res://Assets/Fonts/spr_font_digits/spr_font_digits.fnt" id="6_digits"]
+[ext_resource type="FontFile" uid="uid://cc2dhdgm77d8w" path="res://Assets/Fonts/spr_font_digits_small/spr_font_digits_small.fnt" id="7_digits_small"]
+
+[node name="GuiHud" type="Node2D" unique_id=620457716 node_paths=PackedStringArray("_scoreIcon", "_timeIcon", "_ringsIcon", "_livesIcon", "_scoreText", "_timeText", "_ringsText", "_livesText")]
+z_index = -25
+z_as_relative = false
+script = ExtResource("1_script")
+_scoreFrames = ExtResource("2_score")
+_timeFrames = ExtResource("3_time")
+_ringsFrames = ExtResource("4_rings")
+_livesFrames = ExtResource("5_lives")
+_digitsFont = ExtResource("6_digits")
+_digitsSmallFont = ExtResource("7_digits_small")
+_scoreIcon = NodePath("ScoreIcon")
+_timeIcon = NodePath("TimeIcon")
+_ringsIcon = NodePath("RingsIcon")
+_livesIcon = NodePath("LivesIcon")
+_scoreText = NodePath("ScoreText")
+_timeText = NodePath("TimeText")
+_ringsText = NodePath("RingsText")
+_livesText = NodePath("LivesText")
+
+[node name="ScoreIcon" type="Sprite2D" parent="." unique_id=365422945]
+
+[node name="TimeIcon" type="Sprite2D" parent="." unique_id=342102353]
+
+[node name="RingsIcon" type="Sprite2D" parent="." unique_id=497944080]
+
+[node name="LivesIcon" type="Sprite2D" parent="." unique_id=1494228736]
+
+[node name="ScoreText" type="Label" parent="." unique_id=1643261506]
+
+[node name="TimeText" type="Label" parent="." unique_id=1650786453]
+
+[node name="RingsText" type="Label" parent="." unique_id=1186694613]
+
+[node name="LivesText" type="Label" parent="." unique_id=1538218246]

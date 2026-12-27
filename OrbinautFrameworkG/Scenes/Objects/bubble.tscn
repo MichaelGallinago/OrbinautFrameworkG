@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cji7j4s6s1dvy"]
+
+[ext_resource type="Script" uid="uid://cg0ljfev07bxn" path="res://Framework/Objects/Bubble/BubbleNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dumduufkl6jfa" path="res://Assets/Sprites/spr_bubble/sprite_frames.tres" id="2_frames"]
+[ext_resource type="SpriteFrames" uid="uid://bt2kxeg3ohipe" path="res://Assets/Sprites/spr_bubble_burst/sprite_frames.tres" id="3_burst"]
+[ext_resource type="SpriteFrames" uid="uid://dnchraaja6u7q" path="res://Assets/Sprites/spr_countdown_bubble/sprite_frames.tres" id="4_countdown"]
+[ext_resource type="AudioStream" uid="uid://cly017202vy37" path="res://Assets/Sounds/snd_breathe.wav" id="5_breathe"]
+[ext_resource type="PackedScene" uid="uid://dp80w70c1qbl7" path="res://Scenes/Objects/countdown.tscn" id="6_countdown_prefab"]
+
+[node name="Bubble" type="AnimatedSprite2D" unique_id=129170234]
+z_index = -10
+use_parent_material = true
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-16, 0, 32, 16)
+_frames = ExtResource("2_frames")
+_burstFrames = ExtResource("3_burst")
+_countdownFrames = ExtResource("4_countdown")
+_countdownPrefab = ExtResource("6_countdown_prefab")
+_breatheSound = ExtResource("5_breathe")

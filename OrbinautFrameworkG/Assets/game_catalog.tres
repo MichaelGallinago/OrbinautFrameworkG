@@ -1,0 +1,44 @@
+[gd_resource type="Resource" script_class="GameCatalog" format=3 uid="uid://d3mgx6psk1avu"]
+
+[ext_resource type="Script" uid="uid://d0wc52oysbdje" path="res://Framework/Core/GameCatalog.cs" id="1_script"]
+[ext_resource type="AudioStream" uid="uid://bkbpk4l102leb" path="res://Assets/Sounds/snd_bgm_extra_life.ogg" id="2_extra_life"]
+[ext_resource type="PackedScene" uid="uid://ibyjk3hs2eg2" path="res://Scenes/Objects/player_node.tscn" id="3_player"]
+[ext_resource type="PackedScene" uid="uid://kw5i25h5ym7o" path="res://Scenes/Objects/audio_system.tscn" id="4_audio"]
+[ext_resource type="PackedScene" uid="uid://mcoya02piuuc" path="res://Scenes/Objects/fade_layer.tscn" id="5_fade"]
+[ext_resource type="Resource" uid="uid://cvos6nunxhqme" path="res://Assets/Player/sonic_animation_data.tres" id="6_sonic_anim"]
+[ext_resource type="Resource" uid="uid://c1fod2e0tattd" path="res://Assets/Player/tails_animation_data.tres" id="7_tails_anim"]
+[ext_resource type="Resource" uid="uid://bh26meakmu18l" path="res://Assets/Player/knuckles_animation_data.tres" id="8_knux_anim"]
+[ext_resource type="Resource" uid="uid://nbovdpesxtdc" path="res://Assets/Player/amy_animation_data.tres" id="9_amy_anim"]
+[ext_resource type="Resource" uid="uid://bb4kjfxn1cf4t" path="res://Assets/Debug/default_debug_spawn.tres" id="11_debug"]
+[ext_resource type="Resource" uid="uid://df4xpjeayqf63" path="res://Assets/Collision/default_collision_database.tres" id="12_colldb"]
+[ext_resource type="PackedScene" uid="uid://d230kjpm74ovy" path="res://Scenes/Objects/gui_save.tscn" id="13_save"]
+[ext_resource type="PackedScene" uid="uid://drb30s1jqgbbp" path="res://Scenes/Objects/gui_pause.tscn" id="14_pause"]
+[ext_resource type="PackedScene" uid="uid://887edm117c7k" path="res://Scenes/Objects/view.tscn" id="15_view"]
+[ext_resource type="PackedScene" uid="uid://dfdvcibh2xosc" path="res://Scenes/Objects/virtual_controls.tscn" id="23_virtual_controls"]
+[ext_resource type="Shader" path="res://Assets/Shaders/parallax_line_scroll_shader.tres" id="24_line_scroll"]
+[ext_resource type="Shader" path="res://Assets/Shaders/parallax_line_scroll_palette_shader.tres" id="25_line_scroll_palette"]
+
+[resource]
+script = ExtResource("1_script")
+BootScene = "uid://vp2a0052go1f"
+LevelSelectScene = "uid://cjl52jwcm51b0"
+DevMenuScene = "uid://vp2a0052go1f"
+SpecialStageScene = "uid://byjdagg12equi"
+StartRoomScene = "uid://vp2a0052go1f"
+BonusStageScene = "uid://b3df4aqn7noge"
+ExtraLifeBgm = ExtResource("2_extra_life")
+PlayerPrefab = ExtResource("3_player")
+AudioPrefab = ExtResource("4_audio")
+FadeLayerPrefab = ExtResource("5_fade")
+VirtualControlsPrefab = ExtResource("23_virtual_controls")
+SonicAnimations = ExtResource("6_sonic_anim")
+TailsAnimations = ExtResource("7_tails_anim")
+KnucklesAnimations = ExtResource("8_knux_anim")
+AmyAnimations = ExtResource("9_amy_anim")
+DefaultDebugSpawnResource = ExtResource("11_debug")
+CollisionDatabase = ExtResource("12_colldb")
+SavePrefab = ExtResource("13_save")
+PausePrefab = ExtResource("14_pause")
+ViewPrefab = ExtResource("15_view")
+ParallaxLineScrollShader = ExtResource("24_line_scroll")
+ParallaxLineScrollPaletteShader = ExtResource("25_line_scroll_palette")

@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://e1tcq3cjvheo"]
+
+[ext_resource type="Script" uid="uid://cqclrpqjogvy" path="res://Framework/Objects/StarPost/StarPostNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dn6teluxjq2ah" path="res://Assets/Sprites/spr_star_post/sprite_frames.tres" id="2_frames"]
+[ext_resource type="PackedScene" uid="uid://loec7v3yjwxu" path="res://Scenes/Objects/star_post_lamp.tscn" id="3_lamp"]
+[ext_resource type="PackedScene" uid="uid://b68jpo023v8b7" path="res://Scenes/Objects/star_post_star.tscn" id="4_star"]
+[ext_resource type="AudioStream" uid="uid://dm0e4sjtuc4gf" path="res://Assets/Sounds/snd_star_post.wav" id="5_sound"]
+
+[node name="StarPost" type="AnimatedSprite2D" unique_id=1039565002 node_paths=PackedStringArray("_starPostLamp", "_starNodes")]
+z_index = -60
+sprite_frames = ExtResource("2_frames")
+offset = Vector2(0, -8)
+script = ExtResource("1_script")
+BoundsMode = 2
+BoundsLocal = Rect2(-8, -64, 16, 104)
+_sound = ExtResource("5_sound")
+_starPostLamp = NodePath("StarPostLamp")
+_starNodes = [NodePath("StarPostStar1"), NodePath("StarPostStar2"), NodePath("StarPostStar3"), NodePath("StarPostStar4")]
+
+[node name="StarPostLamp" parent="." unique_id=569076230 instance=ExtResource("3_lamp")]
+position = Vector2(0, -32)
+
+[node name="StarPostStar1" parent="." unique_id=1503130708 instance=ExtResource("4_star")]
+visible = false
+position = Vector2(0, -50)
+
+[node name="StarPostStar2" parent="." unique_id=2139283137 instance=ExtResource("4_star")]
+visible = false
+position = Vector2(0, -50)
+
+[node name="StarPostStar3" parent="." unique_id=1276263229 instance=ExtResource("4_star")]
+visible = false
+position = Vector2(0, -50)
+
+[node name="StarPostStar4" parent="." unique_id=1460566885 instance=ExtResource("4_star")]
+visible = false
+position = Vector2(0, -50)

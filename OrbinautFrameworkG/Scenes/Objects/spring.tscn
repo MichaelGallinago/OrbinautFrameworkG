@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b76m8p44pe1jj"]
+
+[ext_resource type="Script" uid="uid://c4mnlg8pug6kh" path="res://Framework/Objects/Spring/SpringNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://dcgbbyhcf00ge" path="res://Assets/Sprites/spr_spring_h_yellow/sprite_frames.tres" id="2_h_yellow"]
+[ext_resource type="SpriteFrames" uid="uid://dntk03p0swfg4" path="res://Assets/Sprites/spr_spring_h_red/sprite_frames.tres" id="3_h_red"]
+[ext_resource type="SpriteFrames" uid="uid://bmtgqyfhrghqd" path="res://Assets/Sprites/spr_spring_v_yellow/sprite_frames.tres" id="4_v_yellow"]
+[ext_resource type="SpriteFrames" uid="uid://capn8rk1rkn3i" path="res://Assets/Sprites/spr_spring_v_red/sprite_frames.tres" id="5_v_red"]
+[ext_resource type="SpriteFrames" uid="uid://hq3tdyu3ksmi" path="res://Assets/Sprites/spr_spring_d_yellow/sprite_frames.tres" id="6_d_yellow"]
+[ext_resource type="SpriteFrames" uid="uid://biqsrnujw8unb" path="res://Assets/Sprites/spr_spring_d_red/sprite_frames.tres" id="7_d_red"]
+[ext_resource type="AudioStream" uid="uid://cudikfrn6ihws" path="res://Assets/Sounds/snd_spring.wav" id="8_sound"]
+
+[node name="Spring" type="AnimatedSprite2D" unique_id=948650839]
+z_index = -60
+sprite_frames = ExtResource("2_h_yellow")
+offset = Vector2(8, 0)
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-8, -14, 16, 28)
+_horizontalYellowFrames = ExtResource("2_h_yellow")
+_horizontalRedFrames = ExtResource("3_h_red")
+_verticalYellowFrames = ExtResource("4_v_yellow")
+_verticalRedFrames = ExtResource("5_v_red")
+_diagonalYellowFrames = ExtResource("6_d_yellow")
+_diagonalRedFrames = ExtResource("7_d_red")
+Sound = ExtResource("8_sound")

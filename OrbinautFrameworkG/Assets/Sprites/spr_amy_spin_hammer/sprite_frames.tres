@@ -1,0 +1,45 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://c1dyy0t3uyw5j"]
+
+[ext_resource type="Texture2D" uid="uid://b2uumeti7t10j" path="res://Assets/Sprites/spr_amy_spin_hammer/frame_0.png" id="1_0"]
+[ext_resource type="Texture2D" uid="uid://bpiy24wejy1sd" path="res://Assets/Sprites/spr_amy_spin_hammer/frame_1.png" id="1_1"]
+[ext_resource type="Texture2D" uid="uid://cd814qprks1av" path="res://Assets/Sprites/spr_amy_spin_hammer/frame_2.png" id="1_2"]
+[ext_resource type="Texture2D" uid="uid://cworg0mbfj6q3" path="res://Assets/Sprites/spr_amy_spin_hammer/frame_3.png" id="1_3"]
+[ext_resource type="Texture2D" uid="uid://cpacgf8ffnaw6" path="res://Assets/Sprites/spr_amy_spin_hammer/frame_4.png" id="1_4"]
+[ext_resource type="Texture2D" uid="uid://cd35n1k3yh3w5" path="res://Assets/Sprites/spr_amy_spin_hammer/frame_5.png" id="1_5"]
+[ext_resource type="Texture2D" uid="uid://r7u17jaaph32" path="res://Assets/Sprites/spr_amy_spin_hammer/frame_6.png" id="1_6"]
+[ext_resource type="Texture2D" uid="uid://dx1d3k8aasovi" path="res://Assets/Sprites/spr_amy_spin_hammer/frame_7.png" id="1_7"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")
+CenterOffset = Vector2(0.5, 0.5)

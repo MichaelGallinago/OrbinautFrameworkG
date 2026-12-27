@@ -1,0 +1,16 @@
+[gd_resource type="SpriteFrames" script_class="OriginSpriteFrames" format=3 uid="uid://ctag52ag75u2a"]
+
+[ext_resource type="Texture2D" uid="uid://di4aace8f7b0h" path="res://Assets/Sprites/spr_platform_swing_ghz/frame_0.png" id="1_0"]
+[ext_resource type="Script" uid="uid://b2qhi27irob07" path="res://Framework/OriginSpriteFrames.cs" id="1_s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+script = ExtResource("1_s")

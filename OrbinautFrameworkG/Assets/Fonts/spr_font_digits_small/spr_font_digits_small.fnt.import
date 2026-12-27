@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://cc2dhdgm77d8w"
+path="res://.godot/imported/spr_font_digits_small.fnt-3402eb0fd2e1f57a3699d9fdbc47bc2e.fontdata"
+
+[deps]
+
+source_file="res://Assets/Fonts/spr_font_digits_small/spr_font_digits_small.fnt"
+dest_files=["res://.godot/imported/spr_font_digits_small.fnt-3402eb0fd2e1f57a3699d9fdbc47bc2e.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

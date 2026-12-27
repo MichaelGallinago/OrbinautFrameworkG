@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c6gpa1a8qsnmo"]
+
+[ext_resource type="Script" uid="uid://dkvpyx8ouho3r" path="res://Framework/Objects/SwingingPlatform/SwingingPlatformNode.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://8n0a8o866wq3" path="res://Assets/Sprites/spr_platform_swing_ghz_platform/sprite_frames.tres" id="2_platform"]
+[ext_resource type="SpriteFrames" uid="uid://ctag52ag75u2a" path="res://Assets/Sprites/spr_platform_swing_ghz/sprite_frames.tres" id="3_pivot"]
+[ext_resource type="SpriteFrames" uid="uid://bipyqtd7vvh02" path="res://Assets/Sprites/spr_platform_swing_ghz_chain/sprite_frames.tres" id="4_chain"]
+
+[node name="SwingingPlatformGhz" type="Node2D" unique_id=2017530337]
+z_index = -40
+use_parent_material = true
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-32, -8, 64, 16)
+PlatformFrames = ExtResource("2_platform")
+PivotFrames = ExtResource("3_pivot")
+ChainFrames = ExtResource("4_chain")
+Theme = 2

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://yrmmkqv2imaw"]
+
+[ext_resource type="Script" uid="uid://cnw01awhm5ge8" path="res://Framework/Background/BackgroundToggle.cs" id="1_script"]
+
+[node name="BackgroundToggle" type="Sprite2D" unique_id=1361830404]
+script = ExtResource("1_script")

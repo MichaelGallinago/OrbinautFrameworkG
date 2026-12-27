@@ -1,0 +1,12 @@
+<linker>
+  <assembly fullname="GodotSharp">
+    <type fullname="Godot.Bridge.*" preserve="all" />
+    <type fullname="Godot.NativeInterop.*" preserve="all" />
+    <type fullname="Godot.DisposablesTracker" preserve="all" />
+    <type fullname="Godot.SignalAwaiter" preserve="all" />
+    <type fullname="Godot.GD" preserve="all" />
+    <type fullname="Godot.GodotObject" preserve="all" />
+    <type fullname="Godot.Dispatcher" preserve="all" />
+    <type fullname="Godot.*" preserve="fields" />
+  </assembly>
+</linker>

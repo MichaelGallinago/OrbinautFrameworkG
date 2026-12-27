@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://gnbch723y4qy"]
+
+[ext_resource type="Script" uid="uid://dsud8rwvjn5db" path="res://Framework/Objects/Giganorbi/GiganorbiSpike.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://bm8lkpy1sfa3a" path="res://Assets/Sprites/spr_giganorbi_spike/sprite_frames.tres" id="2_frames"]
+
+[node name="GiganorbiSpike" type="AnimatedSprite2D" unique_id=737324158]
+z_index = -30
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
+BoundsMode = 1
+BoundsLocal = Rect2(-10, -10, 20, 20)

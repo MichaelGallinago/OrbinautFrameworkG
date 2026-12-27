@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cjl52jwcm51b0"]
+
+[ext_resource type="Script" uid="uid://or7w50kjse7v" path="res://Framework/Rooms/Room.cs" id="1_room"]
+[ext_resource type="PackedScene" uid="uid://b266x02d46klu" path="res://Scenes/Objects/level_select.tscn" id="3_levelselect"]
+[ext_resource type="PackedScene" uid="uid://b8cxdcsl7ul8i" path="res://Scenes/Objects/level_select_icon.tscn" id="4_icon"]
+[ext_resource type="Script" uid="uid://j5ckx6at8gum" path="res://Framework/Background/BackgroundRoot.cs" id="ext_bg_root"]
+[ext_resource type="Script" uid="uid://cg3lrgypk8wdw" path="res://Framework/Background/Parallax.cs" id="ext_parallax"]
+[ext_resource type="SpriteFrames" uid="uid://clikkfc0ha54g" path="res://Assets/Sprites/spr_level_select_bg/sprite_frames.tres" id="ext_sprite_spr_level_select_bg"]
+
+[node name="rm_level_select" type="Node2D" unique_id=1878387633 node_paths=PackedStringArray("SystemContainer", "ObjectsContainer")]
+script = ExtResource("1_room")
+RoomWidth = 1366
+RoomHeight = 768
+SystemContainer = NodePath("System")
+ObjectsContainer = NodePath("Objects")
+
+[node name="System" type="Node2D" parent="." unique_id=94061465]
+
+[node name="LevelSelect" parent="System" unique_id=1102691072 instance=ExtResource("3_levelselect")]
+_backgroundParallax = NodePath("../../Background/BackgroundParallax")
+
+[node name="Objects" type="Node2D" parent="." unique_id=504672176]
+z_index = -100
+
+[node name="LevelSelectIcon" parent="Objects" unique_id=1398936540 node_paths=PackedStringArray("_levelSelect") instance=ExtResource("4_icon")]
+position = Vector2(48, 32)
+_levelSelect = NodePath("../../System/LevelSelect")
+
+[node name="Background" type="Node2D" parent="." unique_id=1859221303]
+z_index = -200
+script = ExtResource("ext_bg_root")
+
+[node name="BackgroundParallax" type="Node2D" parent="Background" unique_id=1583738077]
+z_index = -200
+script = ExtResource("ext_parallax")
+Frames = ExtResource("ext_sprite_spr_level_select_bg")
+HorizontalTiled = true
+VerticalTiled = true

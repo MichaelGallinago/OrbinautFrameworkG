@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cj4cdp3027cs1"]
+
+[ext_resource type="Script" uid="uid://cu17gycpp4ar5" path="res://Framework/Objects/Water/WaterSplash.cs" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cio75nfjr688m" path="res://Assets/Sprites/spr_water_splash/sprite_frames.tres" id="2_frames"]
+
+[node name="WaterSplash" type="AnimatedSprite2D" unique_id=554515706]
+sprite_frames = ExtResource("2_frames")
+script = ExtResource("1_script")
